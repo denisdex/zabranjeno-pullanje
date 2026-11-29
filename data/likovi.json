@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-28T22:32:28Z",
+ "azurirano": "2026-11-29T00:32:23Z",
  "likovi": {
   "Saman Saulic": {
    "level": 53,
@@ -778,9 +778,9 @@
   },
   "Melee Kitic": {
    "level": 47,
-   "xp": 90785,
+   "xp": 110621,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-28T16:55:01Z",
+   "zadnjiLogin": "2026-11-28T23:34:51Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -996,7 +996,7 @@
    "profesije": [
     {
      "name": "Mining",
-     "skill": 227,
+     "skill": 228,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -1037,9 +1037,9 @@
     "armor": 2546,
     "ap": 569,
     "spellPower": 0,
-    "crit": 14.31,
+    "crit": 14.35,
     "spellCrit": 0.0,
-    "rangedCrit": 0.75,
+    "rangedCrit": 0.83,
     "dodge": 9.23,
     "parry": 4.88,
     "block": 4.88,
@@ -1049,49 +1049,49 @@
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 9275,
+     "vrijednost": 9293,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 5547,
+     "vrijednost": 5622,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 2831,
+     "vrijednost": 2850,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 1867,
+     "vrijednost": 1886,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 4452,
+     "vrijednost": 4552,
      "max": 6000
     },
     {
      "ime": "Gadgetzan",
      "status": "Friendly",
-     "vrijednost": 3453,
+     "vrijednost": 3653,
+     "max": 6000
+    },
+    {
+     "ime": "Powderfuse",
+     "status": "Friendly",
+     "vrijednost": 3428,
      "max": 6000
     },
     {
      "ime": "Gelkis Clan Centaur",
      "status": "Friendly",
      "vrijednost": 3380,
-     "max": 6000
-    },
-    {
-     "ime": "Powderfuse",
-     "status": "Friendly",
-     "vrijednost": 3328,
      "max": 6000
     }
    ],
@@ -1104,7 +1104,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 132
+     "n": 134
     },
     {
      "kat": "Consumables",
@@ -1115,12 +1115,17 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 31
+     "n": 33
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Elixirs consumed",
+     "n": 1
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 79
+     "n": 81
     },
     {
      "kat": "Consumables",
@@ -1140,7 +1145,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 19
+     "n": 20
     },
     {
      "kat": "Gear",
@@ -1245,17 +1250,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 9502
+     "n": 9553
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 7657
+     "n": 7684
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 9415
+     "n": 9466
     },
     {
      "kat": "Creatures",
@@ -1265,7 +1270,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5745,
+     "n": 5750,
      "opis": "Humanoid"
     },
     {
@@ -1292,17 +1297,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 4911
+     "n": 4962
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 3723
+     "n": 3774
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 1900,
+     "n": 1951,
      "opis": "Kalimdor"
     },
     {
@@ -1358,7 +1363,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 532
+     "n": 537
     },
     {
      "kat": "Quests",
@@ -1438,7 +1443,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 226
+     "n": 227
     },
     {
      "kat": "Professions",
@@ -1448,12 +1453,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 121
+     "n": 123
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 65
+     "n": 66
     },
     {
      "kat": "Social",
@@ -1466,6 +1471,8 @@
      "Troll Temper",
      "Solution to Doom",
      "Satyr Hooves",
+     "The Spider God",
+     "An'she's Radiance",
      "Necklace Recovery",
      "The Prophecy of Mosh'aru",
      "Lost for Words",
@@ -1474,19 +1481,17 @@
      "Dragonmaw Shinbones",
      "Source of Power",
      "Craftsman's Writ: Quickdraw Quiver",
-     "Consult Master Gadrin",
      "Improved Quality",
-     "Noxious Lair Investigation",
      "Power Stones",
+     "The Scrimshank Redemption",
      "Shady Saltseers",
      "The Offense of Grom'gol",
      "The Grave Knight",
      "Find OOX-22/FE!",
-     "Sprinkle's Secret Ingredient",
-     "Cuergo's Gold",
+     "Fragment of the Firelands",
      "Shadowshard Fragments"
     ],
-    "zavrseno": 595
+    "zavrseno": 600
    },
    "mountovi": [
     "Brown Wolf"
@@ -1498,7 +1503,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg",
-   "azurirano": "2026-11-28T18:32:56Z"
+   "azurirano": "2026-11-29T00:32:23Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -3499,7 +3504,7 @@
    "azurirano": "2026-11-28T16:32:59Z"
   }
  },
- "provjereno": "2026-11-28T22:32:28Z",
+ "provjereno": "2026-11-29T00:32:23Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3536,7 +3541,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-28T16:55:01Z",
+    "zadnjiLogin": "2026-11-28T23:34:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg"
    },
    {
@@ -3558,7 +3563,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-28T15:59:24Z",
+    "zadnjiLogin": "2026-11-28T22:59:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/176/12362928-avatar.jpg"
    },
    {
@@ -4220,6 +4225,11 @@
     "2026-11-28T18:32:56Z",
     47,
     90785
+   ],
+   [
+    "2026-11-29T00:32:23Z",
+    47,
+    110621
    ]
   ],
   "Janica Frostelich": [

@@ -33,7 +33,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 227,
+          "skill": 228,
           "phase": "stalno"
         },
         {
@@ -1654,6 +1654,12 @@
       "character": "shaman",
       "profession": "Cooking",
       "skill": 300
+    },
+    {
+      "date": "2026-11-29",
+      "character": "warrior",
+      "profession": "Mining",
+      "skill": 228
     }
   ],
   "flows": [
