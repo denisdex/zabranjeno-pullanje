@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-29T18:28:55Z",
+ "azurirano": "2026-11-29T20:28:15Z",
  "likovi": {
   "Saman Saulic": {
    "level": 55,
@@ -2164,9 +2164,9 @@
   },
   "Nikola Roguevic": {
    "level": 51,
-   "xp": 98984,
+   "xp": 126036,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T15:34:31Z",
+   "zadnjiLogin": "2026-11-29T18:52:01Z",
    "izvor": "Blizzard API",
    "talenti": [
     7,
@@ -2390,14 +2390,16 @@
      "ime": "Mugg's Jabber",
      "kvaliteta": "rare",
      "wowhead": 275007,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
+     "enchant": "Instant Poison IV (82 |4Charge:Charges;)"
     },
     {
      "slot": "Off Hand",
      "ime": "Mugg's Crosser",
      "kvaliteta": "rare",
      "wowhead": 275008,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
+     "enchant": "Instant Poison IV (110 |4Charge:Charges;)"
     },
     {
      "slot": "Ranged",
@@ -2416,7 +2418,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 290,
+     "skill": 295,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -2451,11 +2453,11 @@
     "armor": 1256,
     "ap": 507,
     "spellPower": 24,
-    "crit": 12.45,
+    "crit": 12.49,
     "spellCrit": 3.5,
-    "rangedCrit": 6.17,
-    "dodge": 18.68,
-    "parry": 10.68,
+    "rangedCrit": 11.17,
+    "dodge": 18.72,
+    "parry": 10.72,
     "block": 0.0,
     "dps": 67.8
    },
@@ -2518,18 +2520,18 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 80
+     "n": 83
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 41,
+     "n": 44,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 62
+     "n": 63
     },
     {
      "kat": "Consumables",
@@ -2544,7 +2546,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 121
+     "n": 122
     },
     {
      "kat": "Reputation",
@@ -2564,7 +2566,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 21
+     "n": 19
     },
     {
      "kat": "Gear",
@@ -2669,17 +2671,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12254
+     "n": 12301
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9337
+     "n": 9374
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12150
+     "n": 12197
     },
     {
      "kat": "Creatures",
@@ -2716,12 +2718,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6558
+     "n": 6598
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4903
+     "n": 4943
     },
     {
      "kat": "Killing Blows",
@@ -2732,7 +2734,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 49
+     "n": 50
     },
     {
      "kat": "Dungeons and Raids",
@@ -2772,12 +2774,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 685
+     "n": 689
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 38.05555555555556
+     "n": 38.27777777777778
     },
     {
      "kat": "Quests",
@@ -2872,7 +2874,7 @@
     {
      "kat": "Social",
      "ime": "Total times LOL'd",
-     "n": 99
+     "n": 100
     },
     {
      "kat": "Social",
@@ -2888,7 +2890,6 @@
      "Jammal'an the Prophet",
      "Roll the Bones",
      "An'she's Radiance",
-     "Lost!",
      "Lost Thunderbrew Recipe",
      "Un'Goro Soil",
      "Expedition Salvation",
@@ -2898,6 +2899,7 @@
      "Uncanny Crystal",
      "The Pariah's Instructions",
      "Seeping Corruption",
+     "Chasing A-Me 01",
      "Unstable Magic",
      "Summoning the Princess",
      "Consult Master Gadrin",
@@ -2907,7 +2909,6 @@
      "It's a Secret to Everybody",
      "The Fare of Lar'korwi",
      "Shady Saltseers",
-     "Chasing A-Me 01",
      "Alien Ecology",
      "Fragment of the Firelands",
      "A Simple Request",
@@ -2915,7 +2916,7 @@
      "Larion and Muigin",
      "Shadowshard Fragments"
     ],
-    "zavrseno": 767
+    "zavrseno": 771
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -2934,7 +2935,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg",
-   "azurirano": "2026-11-29T16:28:56Z"
+   "azurirano": "2026-11-29T20:28:15Z"
   },
   "Arsen Deadic": {
    "level": 45,
@@ -3658,7 +3659,7 @@
    "azurirano": "2026-11-29T12:29:19Z"
   }
  },
- "provjereno": "2026-11-29T18:28:55Z",
+ "provjereno": "2026-11-29T20:28:15Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3684,7 +3685,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T15:34:31Z",
+    "zadnjiLogin": "2026-11-29T18:52:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg"
    },
    {
@@ -3750,7 +3751,7 @@
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T12:09:20Z",
+    "zadnjiLogin": "2026-11-29T19:25:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/33/21412897-avatar.jpg"
    },
    {
@@ -4733,6 +4734,11 @@
     "2026-11-29T16:28:56Z",
     51,
     98984
+   ],
+   [
+    "2026-11-29T20:28:15Z",
+    51,
+    126036
    ]
   ],
   "Arsen Deadic": [
