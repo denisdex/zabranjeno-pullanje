@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-29T10:29:54Z",
+ "azurirano": "2026-11-29T12:29:19Z",
  "likovi": {
   "Saman Saulic": {
    "level": 54,
@@ -910,7 +910,7 @@
    "level": 48,
    "xp": 29898,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T08:53:03Z",
+   "zadnjiLogin": "2026-11-29T10:58:29Z",
    "izvor": "Blizzard API",
    "talenti": [
     1,
@@ -1138,7 +1138,7 @@
     },
     {
      "name": "Blacksmithing",
-     "skill": 129,
+     "skill": 185,
      "max": 225,
      "vrsta": "primarna"
     },
@@ -1569,12 +1569,12 @@
     {
      "kat": "Professions",
      "ime": "Highest Blacksmithing skill",
-     "n": 129
+     "n": 178
     },
     {
      "kat": "Professions",
      "ime": "Blacksmithing Plans learned",
-     "n": 66
+     "n": 80
     },
     {
      "kat": "Professions",
@@ -1637,7 +1637,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg",
-   "azurirano": "2026-11-29T10:29:54Z"
+   "azurirano": "2026-11-29T12:29:19Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -2911,9 +2911,9 @@
   },
   "Arsen Deadic": {
    "level": 45,
-   "xp": 92135,
+   "xp": 92493,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T02:24:00Z",
+   "zadnjiLogin": "2026-11-29T12:08:32Z",
    "izvor": "Blizzard API",
    "talenti": [
     5,
@@ -2962,7 +2962,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 84 to 88 Holy damage, 168 to 176 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 88 to 93 Holy damage, 176 to 185 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3101,23 +3101,16 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Sword of Omen",
+     "ime": "Mograine's Might",
      "kvaliteta": "rare",
-     "wowhead": 6802,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg"
-    },
-    {
-     "slot": "Off Hand",
-     "ime": "Wall of Water",
-     "kvaliteta": "rare",
-     "wowhead": 274652,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134962.jpg"
+     "wowhead": 7723,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133488.jpg"
     }
    ],
    "profesije": [
     {
      "name": "Mining",
-     "skill": 86,
+     "skill": 101,
      "max": 150,
      "vrsta": "primarna"
     },
@@ -3147,24 +3140,24 @@
     }
    ],
    "statovi": {
-    "hp": 2816,
-    "resurs": 1967,
+    "hp": 2916,
+    "resurs": 2207,
     "resursIme": "Mana",
-    "str": 125,
-    "agi": 61,
-    "sta": 221,
-    "int": 74,
+    "str": 124,
+    "agi": 58,
+    "sta": 231,
+    "int": 90,
     "spi": 57,
-    "armor": 4437,
-    "ap": 365,
-    "spellPower": 70,
-    "crit": 10.72,
-    "spellCrit": 11.16,
-    "rangedCrit": 1.6,
-    "dodge": 5.84,
+    "armor": 2755,
+    "ap": 363,
+    "spellPower": 66,
+    "crit": 10.52,
+    "spellCrit": 11.52,
+    "rangedCrit": 1.4,
+    "dodge": 5.64,
     "parry": 11.97,
     "block": 6.04,
-    "dps": 55.8
+    "dps": 68.6
    },
    "reputacije": [
     {
@@ -3194,25 +3187,25 @@
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 2642,
+     "vrijednost": 2645,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 2327,
+     "vrijednost": 2330,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 1995,
+     "vrijednost": 2000,
      "max": 6000
     },
     {
      "ime": "Gadgetzan",
      "status": "Friendly",
-     "vrijednost": 1835,
+     "vrijednost": 1837,
      "max": 6000
     }
    ],
@@ -3361,17 +3354,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 9322
+     "n": 9344
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8142
+     "n": 8143
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 9262
+     "n": 9284
     },
     {
      "kat": "Creatures",
@@ -3381,7 +3374,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5407,
+     "n": 5411,
      "opis": "Humanoid"
     },
     {
@@ -3408,17 +3401,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 3582
+     "n": 3604
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 2929
+     "n": 2951
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 1984,
+     "n": 2003,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -3559,12 +3552,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 145
+     "n": 146
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 21
+     "n": 22
     },
     {
      "kat": "Social",
@@ -3635,10 +3628,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg",
-   "azurirano": "2026-11-29T02:32:23Z"
+   "azurirano": "2026-11-29T12:29:19Z"
   }
  },
- "provjereno": "2026-11-29T10:29:54Z",
+ "provjereno": "2026-11-29T12:29:19Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3675,7 +3668,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T08:53:03Z",
+    "zadnjiLogin": "2026-11-29T10:58:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg"
    },
    {
@@ -3686,7 +3679,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T02:24:00Z",
+    "zadnjiLogin": "2026-11-29T12:08:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg"
    },
    {
@@ -3724,13 +3717,13 @@
    },
    {
     "ime": "Mate Bullic",
-    "level": 28,
+    "level": 29,
     "klasa": "Shaman",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T01:37:42Z",
+    "zadnjiLogin": "2026-11-29T12:09:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/33/21412897-avatar.jpg"
    },
    {
@@ -4935,6 +4928,11 @@
     "2026-11-29T02:32:23Z",
     45,
     92135
+   ],
+   [
+    "2026-11-29T12:29:19Z",
+    45,
+    92493
    ]
   ]
  }
