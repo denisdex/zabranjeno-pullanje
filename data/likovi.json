@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-29T02:32:23Z",
+ "azurirano": "2026-11-29T04:31:46Z",
  "likovi": {
   "Saman Saulic": {
    "level": 54,
@@ -2139,12 +2139,12 @@
   },
   "Nikola Roguevic": {
    "level": 50,
-   "xp": 694,
+   "xp": 100344,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-28T14:46:09Z",
+   "zadnjiLogin": "2026-11-29T02:50:41Z",
    "izvor": "Blizzard API",
    "talenti": [
-    5,
+    6,
     35,
     0
    ],
@@ -2161,6 +2161,12 @@
      "rang": 3,
      "stablo": "Assassination",
      "opis": "Increases your critical strike chance with all attacks and Poisons by 3%."
+    },
+    {
+     "ime": "Improved Slice and Dice",
+     "rang": 1,
+     "stablo": "Assassination",
+     "opis": "Increases the duration of your Slice and Dice ability by 15%."
     },
     {
      "ime": "Coup de Grace",
@@ -2300,10 +2306,10 @@
     },
     {
      "slot": "Feet",
-     "ime": "Nightscape Boots",
-     "kvaliteta": "uncommon",
-     "wowhead": 8197,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+     "ime": "Sandstalker Ankleguards",
+     "kvaliteta": "rare",
+     "wowhead": 12470,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132603.jpg",
      "enchant": "Enchanted: Stamina +4 and Armor +32"
     },
     {
@@ -2344,10 +2350,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Transformative Cocoon",
+     "ime": "Carrot on a Stick",
      "kvaliteta": "uncommon",
-     "wowhead": 276895,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/237431.jpg"
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Back",
@@ -2362,7 +2368,7 @@
      "kvaliteta": "rare",
      "wowhead": 275007,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
-     "enchant": "Instant Poison IV (84 |4Charge:Charges;)"
+     "enchant": "Instant Poison IV (112 |4Charge:Charges;)"
     },
     {
      "slot": "Off Hand",
@@ -2370,7 +2376,7 @@
      "kvaliteta": "rare",
      "wowhead": 275008,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
-     "enchant": "Instant Poison IV (115 |4Charge:Charges;)"
+     "enchant": "Instant Poison IV (120 |4Charge:Charges;)"
     },
     {
      "slot": "Ranged",
@@ -2389,7 +2395,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 288,
+     "skill": 289,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -2416,45 +2422,45 @@
     "hp": 2468,
     "resurs": 100,
     "resursIme": "Energy",
-    "str": 85,
-    "agi": 195,
+    "str": 91,
+    "agi": 200,
     "sta": 158,
     "int": 30,
-    "spi": 55,
-    "armor": 1236,
-    "ap": 454,
+    "spi": 58,
+    "armor": 1254,
+    "ap": 465,
     "spellPower": 0,
-    "crit": 11.09,
+    "crit": 11.54,
     "spellCrit": 3.0,
-    "rangedCrit": 5.01,
-    "dodge": 17.23,
-    "parry": 10.56,
+    "rangedCrit": 5.34,
+    "dodge": 17.86,
+    "parry": 10.76,
     "block": 0.0,
-    "dps": 64.0
+    "dps": 64.8
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 548,
+     "vrijednost": 598,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5243,
+     "vrijednost": 5368,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 2621,
+     "vrijednost": 2746,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 1783,
+     "vrijednost": 1833,
      "max": 12000
     },
     {
@@ -2517,7 +2523,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 117
+     "n": 119
     },
     {
      "kat": "Reputation",
@@ -2537,7 +2543,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 20
+     "n": 19
     },
     {
      "kat": "Gear",
@@ -2562,7 +2568,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 36
+     "n": 37
     },
     {
      "kat": "Dungeons & Raids",
@@ -2642,17 +2648,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 11665
+     "n": 11918
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8819
+     "n": 9061
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 11562
+     "n": 11814
     },
     {
      "kat": "Creatures",
@@ -2662,7 +2668,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6787,
+     "n": 6972,
      "opis": "Humanoid"
     },
     {
@@ -2673,12 +2679,12 @@
     {
      "kat": "Honorable Kills",
      "ime": "Total Honorable Kills",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Honorable Kills",
      "ime": "World Honorable Kills",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Honorable Kills",
@@ -2689,17 +2695,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6269
+     "n": 6409
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4645
+     "n": 4754
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3151,
+     "n": 3260,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -2745,12 +2751,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 653
+     "n": 663
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 38.411764705882355
+     "n": 39
     },
     {
      "kat": "Quests",
@@ -2830,7 +2836,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 204
+     "n": 206
     },
     {
      "kat": "Travel",
@@ -2845,7 +2851,7 @@
     {
      "kat": "Social",
      "ime": "Total times LOL'd",
-     "n": 98
+     "n": 99
     },
     {
      "kat": "Social",
@@ -2855,39 +2861,34 @@
    ],
    "questovi": {
     "uLogu": [
-     "Avenging the Fallen",
      "WANTED: Vile Priestess Hexx and Her Minions",
      "... and a Batch of Ooze",
      "The Only Good Brinescale...",
-     "Troll Temper",
      "The Lost Fragments",
-     "Stalking the Stalkers",
+     "Ripple Delivery",
      "An'she's Radiance",
      "Kidnapped Elder Torntusk!",
-     "The Prophecy of Mosh'aru",
-     "Lard Lost His Lunch",
      "Un'Goro Soil",
+     "The Ancient Egg",
      "Necklace Recovery, Take 2",
      "A Sample of Slime...",
      "The Pariah's Instructions",
      "Seeping Corruption",
      "Unstable Magic",
-     "Cannibalistic Cousins",
      "Message to the Wildhammer",
-     "Vilebranch Hooligans",
+     "Venom Bottles",
+     "Rin'ji's Secret",
      "Witch Doctor Ti'ik",
      "Shady Saltseers",
      "Separation Anxiety",
-     "Gahz'rilla",
      "Grim Message",
      "Dark Vessels",
      "Hunt the Savages",
      "Fragment of the Firelands",
-     "A Sticky Situation",
      "Job Opening: Guard Captain of Revantusk Village",
      "Shadowshard Fragments"
     ],
-    "zavrseno": 735
+    "zavrseno": 745
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -2901,12 +2902,12 @@
     "Zergling"
    ],
    "pvp": {
-    "hk": 9,
+    "hk": 10,
     "rang": 0
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg",
-   "azurirano": "2026-11-28T16:32:59Z"
+   "azurirano": "2026-11-29T04:31:46Z"
   },
   "Arsen Deadic": {
    "level": 45,
@@ -3637,7 +3638,7 @@
    "azurirano": "2026-11-29T02:32:23Z"
   }
  },
- "provjereno": "2026-11-29T02:32:23Z",
+ "provjereno": "2026-11-29T04:31:46Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3663,7 +3664,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-28T14:46:09Z",
+    "zadnjiLogin": "2026-11-29T02:50:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg"
    },
    {
@@ -4687,6 +4688,11 @@
     "2026-11-28T16:32:59Z",
     50,
     694
+   ],
+   [
+    "2026-11-29T04:31:46Z",
+    50,
+    100344
    ]
   ],
   "Arsen Deadic": [
