@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-29T06:31:07Z",
+ "azurirano": "2026-11-29T10:29:54Z",
  "likovi": {
   "Saman Saulic": {
    "level": 54,
@@ -910,15 +910,21 @@
    "level": 48,
    "xp": 29898,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T01:28:48Z",
+   "zadnjiLogin": "2026-11-29T08:53:03Z",
    "izvor": "Blizzard API",
    "talenti": [
-    0,
+    1,
     38,
     0
    ],
    "specka": "Fury",
    "talentiPopis": [
+    {
+     "ime": "Improved Rend",
+     "rang": 1,
+     "stablo": "Arms",
+     "opis": "Increases the Bleed damage done by your Rend ability by 12%."
+    },
     {
      "ime": "Cruelty",
      "rang": 5,
@@ -1053,10 +1059,10 @@
     },
     {
      "slot": "Wrist",
-     "ime": "Darkspear Armsplints",
+     "ime": "Heavy Lamellar Vambraces of the Tiger",
      "kvaliteta": "uncommon",
-     "wowhead": 4132,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg"
+     "wowhead": 10239,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132602.jpg"
     },
     {
      "slot": "Hands",
@@ -1117,10 +1123,10 @@
     },
     {
      "slot": "Ranged",
-     "ime": "Orwin's Axe",
-     "kvaliteta": "uncommon",
-     "wowhead": 287073,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135419.jpg"
+     "ime": "Skypierce Javelin",
+     "kvaliteta": "rare",
+     "wowhead": 287070,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135128.jpg"
     }
    ],
    "profesije": [
@@ -1133,7 +1139,7 @@
     {
      "name": "Blacksmithing",
      "skill": 129,
-     "max": 150,
+     "max": 225,
      "vrsta": "primarna"
     },
     {
@@ -1156,21 +1162,21 @@
     }
    ],
    "statovi": {
-    "hp": 2141,
+    "hp": 2081,
     "resurs": 100,
     "resursIme": "Rage",
     "str": 198,
-    "agi": 145,
-    "sta": 134,
+    "agi": 153,
+    "sta": 128,
     "int": 24,
     "spi": 41,
-    "armor": 2548,
+    "armor": 2682,
     "ap": 576,
     "spellPower": 0,
-    "crit": 14.1,
-    "spellCrit": 0.0,
-    "rangedCrit": 0.5,
-    "dodge": 8.94,
+    "crit": 15.1,
+    "spellCrit": 0.5,
+    "rangedCrit": 1.5,
+    "dodge": 9.44,
     "parry": 4.76,
     "block": 4.76,
     "dps": 74.5
@@ -1568,7 +1574,7 @@
     {
      "kat": "Professions",
      "ime": "Blacksmithing Plans learned",
-     "n": 64
+     "n": 66
     },
     {
      "kat": "Professions",
@@ -1631,7 +1637,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg",
-   "azurirano": "2026-11-29T02:32:23Z"
+   "azurirano": "2026-11-29T10:29:54Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -3632,7 +3638,7 @@
    "azurirano": "2026-11-29T02:32:23Z"
   }
  },
- "provjereno": "2026-11-29T08:30:32Z",
+ "provjereno": "2026-11-29T10:29:54Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3669,7 +3675,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T01:28:48Z",
+    "zadnjiLogin": "2026-11-29T08:53:03Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg"
    },
    {
@@ -3691,7 +3697,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T02:25:06Z",
+    "zadnjiLogin": "2026-11-29T09:31:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -3713,7 +3719,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-28T22:33:42Z",
+    "zadnjiLogin": "2026-11-29T09:34:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/15576678-avatar.jpg"
    },
    {
