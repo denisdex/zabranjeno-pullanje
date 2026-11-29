@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-29T20:28:15Z",
+ "azurirano": "2026-11-29T22:28:07Z",
  "likovi": {
   "Saman Saulic": {
    "level": 55,
@@ -926,18 +926,24 @@
    "azurirano": "2026-11-29T16:28:56Z"
   },
   "Melee Kitic": {
-   "level": 48,
-   "xp": 39598,
+   "level": 49,
+   "xp": 15403,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T16:26:30Z",
+   "zadnjiLogin": "2026-11-29T22:14:38Z",
    "izvor": "Blizzard API",
    "talenti": [
-    1,
+    2,
     38,
     0
    ],
    "specka": "Fury",
    "talentiPopis": [
+    {
+     "ime": "Deflection",
+     "rang": 1,
+     "stablo": "Arms",
+     "opis": "Increases your Parry chance by 1%."
+    },
     {
      "ime": "Improved Rend",
      "rang": 1,
@@ -1100,10 +1106,10 @@
     },
     {
      "slot": "Finger 2",
-     "ime": "Masons Fraternity Ring",
+     "ime": "Blackstone Ring",
      "kvaliteta": "rare",
-     "wowhead": 9533,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+     "wowhead": 17713,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -1114,10 +1120,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Dog Whistle",
-     "kvaliteta": "rare",
-     "wowhead": 3456,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132161.jpg"
+     "ime": "Mark of the Chosen",
+     "kvaliteta": "uncommon",
+     "wowhead": 17774,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg"
     },
     {
      "slot": "Back",
@@ -1128,10 +1134,10 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "The Hand of Antu'sul",
+     "ime": "Thrash Blade",
      "kvaliteta": "rare",
-     "wowhead": 9639,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133486.jpg"
+     "wowhead": 17705,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Off Hand",
@@ -1151,7 +1157,7 @@
    "profesije": [
     {
      "name": "Mining",
-     "skill": 228,
+     "skill": 234,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -1181,48 +1187,48 @@
     }
    ],
    "statovi": {
-    "hp": 2081,
+    "hp": 2159,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 198,
-    "agi": 153,
-    "sta": 128,
-    "int": 24,
-    "spi": 41,
-    "armor": 2682,
-    "ap": 576,
+    "str": 200,
+    "agi": 140,
+    "sta": 131,
+    "int": 25,
+    "spi": 42,
+    "armor": 2656,
+    "ap": 603,
     "spellPower": 0,
-    "crit": 15.1,
+    "crit": 13.61,
     "spellCrit": 0.5,
-    "rangedCrit": 1.5,
-    "dodge": 9.44,
-    "parry": 4.76,
-    "block": 4.76,
-    "dps": 74.5
+    "rangedCrit": 0.5,
+    "dodge": 8.35,
+    "parry": 5.6,
+    "block": 4.6,
+    "dps": 78.3
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 9481,
+     "vrijednost": 9531,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 5922,
+     "vrijednost": 5972,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 3037,
+     "vrijednost": 3237,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 2073,
+     "vrijednost": 2123,
      "max": 12000
     },
     {
@@ -1254,7 +1260,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 65
+     "n": 79
     },
     {
      "kat": "Consumables",
@@ -1280,7 +1286,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 83
+     "n": 87
     },
     {
      "kat": "Consumables",
@@ -1300,7 +1306,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 19
+     "n": 20
     },
     {
      "kat": "Gear",
@@ -1340,7 +1346,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 31
+     "n": 33
     },
     {
      "kat": "Dungeons & Raids",
@@ -1403,35 +1409,40 @@
      "n": 1
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Princess Theradras kills (Maraudon)",
+     "n": 2
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 9708
+     "n": 10096
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 7824
+     "n": 8195
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 9621
+     "n": 10006
     },
     {
      "kat": "Creatures",
      "ime": "Different creature types killed",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5863,
+     "n": 5877,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 86
+     "n": 89
     },
     {
      "kat": "Honorable Kills",
@@ -1452,17 +1463,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5012
+     "n": 5119
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 3775
+     "n": 3791
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 1952,
+     "n": 1968,
      "opis": "Kalimdor"
     },
     {
@@ -1518,7 +1529,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 544
+     "n": 551
     },
     {
      "kat": "Quests",
@@ -1588,7 +1599,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Blacksmithing skill",
-     "n": 185
+     "n": 191
     },
     {
      "kat": "Professions",
@@ -1598,7 +1609,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 228
+     "n": 234
     },
     {
      "kat": "Professions",
@@ -1608,7 +1619,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 127
+     "n": 128
     },
     {
      "kat": "Travel",
@@ -1625,10 +1636,10 @@
     "uLogu": [
      "Solution to Doom",
      "Satyr Hooves",
-     "An'she's Radiance",
      "Necklace Recovery",
      "Lost for Words",
      "Reclaimed Treasures",
+     "Seed of Life",
      "The Ancient Egg",
      "A Grim Discovery",
      "Dragonmaw Shinbones",
@@ -1644,7 +1655,7 @@
      "Fragment of the Firelands",
      "Shadowshard Fragments"
     ],
-    "zavrseno": 607
+    "zavrseno": 617
    },
    "mountovi": [
     "Brown Wolf"
@@ -1656,7 +1667,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg",
-   "azurirano": "2026-11-29T16:28:56Z"
+   "azurirano": "2026-11-29T22:28:07Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -3659,7 +3670,7 @@
    "azurirano": "2026-11-29T12:29:19Z"
   }
  },
- "provjereno": "2026-11-29T20:28:15Z",
+ "provjereno": "2026-11-29T22:28:07Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3690,13 +3701,13 @@
    },
    {
     "ime": "Melee Kitic",
-    "level": 48,
+    "level": 49,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T16:26:30Z",
+    "zadnjiLogin": "2026-11-29T22:14:38Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg"
    },
    {
@@ -3712,13 +3723,13 @@
    },
    {
     "ime": "Divlji Druid",
-    "level": 53,
+    "level": 54,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T18:21:37Z",
+    "zadnjiLogin": "2026-11-29T21:49:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/176/12362928-avatar.jpg"
    },
    {
@@ -3734,13 +3745,13 @@
    },
    {
     "ime": "Jebothe Dan",
-    "level": 44,
+    "level": 45,
     "klasa": "Hunter",
     "rasa": "Troll",
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T12:42:27Z",
+    "zadnjiLogin": "2026-11-29T22:24:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/15576678-avatar.jpg"
    },
    {
@@ -4405,6 +4416,11 @@
     "2026-11-29T16:28:56Z",
     48,
     39598
+   ],
+   [
+    "2026-11-29T22:28:07Z",
+    49,
+    15403
    ]
   ],
   "Janica Frostelich": [
