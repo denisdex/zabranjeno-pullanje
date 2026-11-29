@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-29T04:31:46Z",
+ "azurirano": "2026-11-29T06:31:07Z",
  "likovi": {
   "Saman Saulic": {
    "level": 54,
@@ -2138,13 +2138,13 @@
    "azurirano": "2026-11-08T21:54:18Z"
   },
   "Nikola Roguevic": {
-   "level": 50,
-   "xp": 100344,
+   "level": 51,
+   "xp": 21722,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T02:50:41Z",
+   "zadnjiLogin": "2026-11-29T05:37:49Z",
    "izvor": "Blizzard API",
    "talenti": [
-    6,
+    7,
     35,
     0
    ],
@@ -2164,9 +2164,9 @@
     },
     {
      "ime": "Improved Slice and Dice",
-     "rang": 1,
+     "rang": 2,
      "stablo": "Assassination",
-     "opis": "Increases the duration of your Slice and Dice ability by 15%."
+     "opis": "Increases the duration of your Slice and Dice ability by 30%."
     },
     {
      "ime": "Coup de Grace",
@@ -2283,11 +2283,10 @@
     },
     {
      "slot": "Chest",
-     "ime": "Raptor Hunter Tunic",
+     "ime": "Profane Ritual Robes",
      "kvaliteta": "uncommon",
-     "wowhead": 4119,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
-     "enchant": "Enchanted: Stamina +4 and Armor +32"
+     "wowhead": 281299,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132646.jpg"
     },
     {
      "slot": "Waist",
@@ -2367,16 +2366,14 @@
      "ime": "Mugg's Jabber",
      "kvaliteta": "rare",
      "wowhead": 275007,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
-     "enchant": "Instant Poison IV (112 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Mugg's Crosser",
      "kvaliteta": "rare",
      "wowhead": 275008,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg",
-     "enchant": "Instant Poison IV (120 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135593.jpg"
     },
     {
      "slot": "Ranged",
@@ -2395,7 +2392,7 @@
     },
     {
      "name": "Skinning",
-     "skill": 289,
+     "skill": 290,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -2419,48 +2416,48 @@
     }
    ],
    "statovi": {
-    "hp": 2468,
+    "hp": 2411,
     "resurs": 100,
     "resursIme": "Energy",
-    "str": 91,
-    "agi": 200,
-    "sta": 158,
+    "str": 88,
+    "agi": 216,
+    "sta": 148,
     "int": 30,
-    "spi": 58,
-    "armor": 1254,
-    "ap": 465,
+    "spi": 59,
+    "armor": 1268,
+    "ap": 480,
     "spellPower": 0,
-    "crit": 11.54,
+    "crit": 11.99,
     "spellCrit": 3.0,
-    "rangedCrit": 5.34,
-    "dodge": 17.86,
-    "parry": 10.76,
+    "rangedCrit": 5.67,
+    "dodge": 18.72,
+    "parry": 10.64,
     "block": 0.0,
-    "dps": 64.8
+    "dps": 65.8
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 598,
+     "vrijednost": 623,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5368,
+     "vrijednost": 5468,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 2746,
+     "vrijednost": 2771,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 1833,
+     "vrijednost": 1858,
      "max": 12000
     },
     {
@@ -2492,7 +2489,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 94
+     "n": 95
     },
     {
      "kat": "Consumables",
@@ -2508,7 +2505,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 60
+     "n": 61
     },
     {
      "kat": "Consumables",
@@ -2523,7 +2520,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 119
+     "n": 120
     },
     {
      "kat": "Reputation",
@@ -2648,17 +2645,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 11918
+     "n": 12150
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9061
+     "n": 9293
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 11814
+     "n": 12046
     },
     {
      "kat": "Creatures",
@@ -2668,7 +2665,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6972,
+     "n": 7174,
      "opis": "Humanoid"
     },
     {
@@ -2695,23 +2692,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6409
+     "n": 6454
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4754
+     "n": 4799
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3260,
+     "n": 3305,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 46
+     "n": 49
     },
     {
      "kat": "Dungeons and Raids",
@@ -2731,7 +2728,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 4
+     "n": 5
     },
     {
      "kat": "Resurrection",
@@ -2751,12 +2748,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 663
+     "n": 669
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 39
+     "n": 39.35294117647059
     },
     {
      "kat": "Quests",
@@ -2831,22 +2828,22 @@
     {
      "kat": "Professions",
      "ime": "Highest Skinning skill",
-     "n": 288
+     "n": 290
     },
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 206
+     "n": 207
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 42
+     "n": 43
     },
     {
      "kat": "Social",
@@ -2864,10 +2861,9 @@
      "WANTED: Vile Priestess Hexx and Her Minions",
      "... and a Batch of Ooze",
      "The Only Good Brinescale...",
+     "Return to Primal Torntusk",
      "The Lost Fragments",
-     "Ripple Delivery",
      "An'she's Radiance",
-     "Kidnapped Elder Torntusk!",
      "Un'Goro Soil",
      "The Ancient Egg",
      "Necklace Recovery, Take 2",
@@ -2875,20 +2871,18 @@
      "The Pariah's Instructions",
      "Seeping Corruption",
      "Unstable Magic",
-     "Message to the Wildhammer",
      "Venom Bottles",
      "Rin'ji's Secret",
-     "Witch Doctor Ti'ik",
      "Shady Saltseers",
      "Separation Anxiety",
      "Grim Message",
      "Dark Vessels",
-     "Hunt the Savages",
+     "Another Message to the Wildhammer",
      "Fragment of the Firelands",
      "Job Opening: Guard Captain of Revantusk Village",
      "Shadowshard Fragments"
     ],
-    "zavrseno": 745
+    "zavrseno": 751
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -2907,7 +2901,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg",
-   "azurirano": "2026-11-29T04:31:46Z"
+   "azurirano": "2026-11-29T06:31:07Z"
   },
   "Arsen Deadic": {
    "level": 45,
@@ -3638,7 +3632,7 @@
    "azurirano": "2026-11-29T02:32:23Z"
   }
  },
- "provjereno": "2026-11-29T04:31:46Z",
+ "provjereno": "2026-11-29T06:31:07Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3658,13 +3652,13 @@
    },
    {
     "ime": "Nikola Roguevic",
-    "level": 50,
+    "level": 51,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T02:50:41Z",
+    "zadnjiLogin": "2026-11-29T05:37:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg"
    },
    {
@@ -4693,6 +4687,11 @@
     "2026-11-29T04:31:46Z",
     50,
     100344
+   ],
+   [
+    "2026-11-29T06:31:07Z",
+    51,
+    21722
    ]
   ],
   "Arsen Deadic": [

@@ -136,7 +136,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 289,
+          "skill": 290,
           "phase": "stalno"
         }
       ],
@@ -1666,6 +1666,12 @@
       "character": "rogue",
       "profession": "Skinning",
       "skill": 289
+    },
+    {
+      "date": "2026-11-29",
+      "character": "rogue",
+      "profession": "Skinning",
+      "skill": 290
     }
   ],
   "flows": [
