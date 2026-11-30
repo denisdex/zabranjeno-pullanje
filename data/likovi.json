@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-11-30T08:26:31Z",
+ "azurirano": "2026-11-30T10:26:06Z",
  "likovi": {
   "Saman Saulic": {
    "level": 56,
-   "xp": 69744,
+   "xp": 88034,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-30T07:32:20Z",
+   "zadnjiLogin": "2026-11-30T08:58:35Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -294,12 +294,12 @@
     "armor": 1454,
     "ap": 806,
     "spellPower": 81,
-    "crit": 10.58,
+    "crit": 10.62,
     "spellCrit": 10.78,
     "rangedCrit": 5.5,
-    "dodge": 6.84,
-    "parry": 4.68,
-    "block": 4.68,
+    "dodge": 6.88,
+    "parry": 4.72,
+    "block": 4.72,
     "dps": 107.3
    },
    "reputacije": [
@@ -376,12 +376,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 687
+     "n": 692
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 164
+     "n": 168
     },
     {
      "kat": "Reputation",
@@ -571,17 +571,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15367
+     "n": 15407
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11128
+     "n": 11168
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15004
+     "n": 15044
     },
     {
      "kat": "Creatures",
@@ -591,7 +591,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7526,
+     "n": 7562,
      "opis": "Humanoid"
     },
     {
@@ -649,17 +649,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6543
+     "n": 6578
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5056
+     "n": 5091
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2671,
+     "n": 2706,
      "opis": "Kalimdor"
     },
     {
@@ -691,7 +691,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 182
+     "n": 183
     },
     {
      "kat": "Battlegrounds",
@@ -930,7 +930,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg",
-   "azurirano": "2026-11-30T08:26:31Z"
+   "azurirano": "2026-11-30T10:26:06Z"
   },
   "Melee Kitic": {
    "level": 49,
@@ -2959,7 +2959,7 @@
    "level": 46,
    "xp": 54673,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-30T02:29:55Z",
+   "zadnjiLogin": "2026-11-30T09:34:13Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -3589,7 +3589,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Blacksmithing skill",
-     "n": 135
+     "n": 140
     },
     {
      "kat": "Professions",
@@ -3604,7 +3604,7 @@
     {
      "kat": "Professions",
      "ime": "Smelting Recipes learned",
-     "n": 19
+     "n": 18
     },
     {
      "kat": "Travel",
@@ -3684,10 +3684,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg",
-   "azurirano": "2026-11-30T04:27:43Z"
+   "azurirano": "2026-11-30T10:26:06Z"
   }
  },
- "provjereno": "2026-11-30T08:26:31Z",
+ "provjereno": "2026-11-30T10:26:06Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3702,7 +3702,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T07:32:20Z",
+    "zadnjiLogin": "2026-11-30T08:58:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg"
    },
    {
@@ -3735,7 +3735,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T02:29:55Z",
+    "zadnjiLogin": "2026-11-30T09:34:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg"
    },
    {
@@ -3751,13 +3751,13 @@
    },
    {
     "ime": "Venos Xx",
-    "level": 53,
+    "level": 54,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T00:29:24Z",
+    "zadnjiLogin": "2026-11-30T09:15:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -4101,6 +4101,11 @@
     "2026-11-30T02:27:42Z",
     56,
     69744
+   ],
+   [
+    "2026-11-30T10:26:06Z",
+    56,
+    88034
    ]
   ],
   "Melee Kitic": [
