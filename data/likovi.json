@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-30T10:41:00Z",
+ "azurirano": "2026-11-30T14:40:35Z",
  "likovi": {
   "Saman Saulic": {
    "level": 56,
@@ -3687,15 +3687,15 @@
    "azurirano": "2026-11-30T10:26:06Z"
   },
   "Venos Xx": {
-   "level": 54,
-   "xp": 18432,
+   "level": 55,
+   "xp": 11336,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-30T09:15:43Z",
+   "zadnjiLogin": "2026-11-30T13:45:36Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
     31,
-    5
+    6
    ],
    "specka": "Feral Combat",
    "talentiPopis": [
@@ -3793,13 +3793,19 @@
      "ime": "Shifting Power",
      "rang": 1,
      "stablo": "Feral Combat",
-     "opis": "Instantly convert 586 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
+     "opis": "Instantly convert 595 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
     },
     {
      "ime": "Heart of the Wild",
      "rang": 5,
      "stablo": "Restoration",
      "opis": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
+    },
+    {
+     "ime": "Naturalist",
+     "rang": 1,
+     "stablo": "Restoration",
+     "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.1 sec and increases all damage you deal by 2%."
     }
    ],
    "oprema": [
@@ -3886,10 +3892,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Seed of Renewal",
-     "kvaliteta": "rare",
-     "wowhead": 219326,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/236155.jpg"
+     "ime": "Carrot on a Stick",
+     "kvaliteta": "uncommon",
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -3923,7 +3929,7 @@
    "profesije": [
     {
      "name": "Leatherworking",
-     "skill": 236,
+     "skill": 239,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -3953,24 +3959,24 @@
     }
    ],
    "statovi": {
-    "hp": 2381,
-    "resurs": 2239,
+    "hp": 2439,
+    "resurs": 2284,
     "resursIme": "Mana",
-    "str": 146,
-    "agi": 165,
-    "sta": 124,
-    "int": 92,
-    "spi": 105,
-    "armor": 1249,
-    "ap": 292,
+    "str": 147,
+    "agi": 166,
+    "sta": 125,
+    "int": 94,
+    "spi": 107,
+    "armor": 1251,
+    "ap": 294,
     "spellPower": 8,
-    "crit": 4.87,
+    "crit": 4.56,
     "spellCrit": 8.04,
     "rangedCrit": 4.5,
-    "dodge": 13.97,
+    "dodge": 13.74,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 67.3
+    "dps": 68.8
    },
    "reputacije": [
     {
@@ -4000,25 +4006,25 @@
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 2018,
+     "vrijednost": 2118,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 1974,
+     "vrijednost": 2074,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 1144,
+     "vrijednost": 1344,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Honored",
-     "vrijednost": 807,
+     "vrijednost": 907,
      "max": 12000
     }
    ],
@@ -4026,28 +4032,28 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 99
+     "n": 100
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 133
+     "n": 146
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 87,
+     "n": 100,
      "opis": "Heavy Mageweave Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 66
+     "n": 72
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 42
+     "n": 46
     },
     {
      "kat": "Consumables",
@@ -4057,12 +4063,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 454
+     "n": 463
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 197
+     "n": 201
     },
     {
      "kat": "Reputation",
@@ -4167,17 +4173,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10034
+     "n": 10191
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8346
+     "n": 8503
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 9982
+     "n": 10139
     },
     {
      "kat": "Creatures",
@@ -4198,23 +4204,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 4969
+     "n": 5126
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4224
+     "n": 4381
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2355,
+     "n": 2512,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 96
+     "n": 100
     },
     {
      "kat": "Dungeons and Raids",
@@ -4254,7 +4260,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 673
+     "n": 697
     },
     {
      "kat": "Quests",
@@ -4324,7 +4330,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 236
+     "n": 238
     },
     {
      "kat": "Professions",
@@ -4339,7 +4345,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 223
+     "n": 224
     },
     {
      "kat": "Travel",
@@ -4349,7 +4355,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 65
+     "n": 67
     },
     {
      "kat": "Social",
@@ -4366,39 +4372,33 @@
     "uLogu": [
      "... and a Batch of Ooze",
      "Yuka Screwspigot",
-     "Beware of Pterrordax",
      "Spectral Iron Ore",
      "Jammal'an the Prophet",
-     "Roll the Bones",
-     "Crystals of Power",
+     "Hol'anyee's Big Book of Big Lizards",
+     "Marvon's Workshop",
+     "The Mighty U'cha",
      "Lost!",
-     "Bloodpetal Poison",
      "Lost Thunderbrew Recipe",
      "Un'Goro Soil",
-     "Expedition Salvation",
      "Stealing Knowledge",
      "A Sample of Slime...",
-     "Uncanny Crystal",
      "Seeping Corruption",
+     "Chasing A-Me 01",
      "Unstable Magic",
-     "Super Sticky",
      "The Strength of Corruption",
      "Into the Depths",
-     "The Apes of Un'Goro",
      "The God Hakkar",
-     "The Fare of Lar'korwi",
-     "Chasing A-Me 01",
-     "Alien Ecology",
+     "It's a Secret to Everybody",
+     "Toxic Test",
+     "Pawn Captures Queen",
      "Fragment of the Firelands",
-     "Shizzle's Flyer",
-     "Larion and Muigin",
      "Secret of the Circle",
      "A Plague Upon Thee",
      "Blackmaw Magic",
      "Volcanic Activity",
-     "Bungle in the Jungle"
+     "The New Springs"
     ],
-    "zavrseno": 768
+    "zavrseno": 792
    },
    "mountovi": [
     "White Kodo"
@@ -4413,10 +4413,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg",
-   "azurirano": "2026-11-30T10:41:00Z"
+   "azurirano": "2026-11-30T14:40:35Z"
   }
  },
- "provjereno": "2026-11-30T12:40:49Z",
+ "provjereno": "2026-11-30T14:40:35Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4468,6 +4468,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg"
    },
    {
+    "ime": "Venos Xx",
+    "level": 55,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 4,
+    "slug": "venos-xx",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-30T13:45:36Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
+   },
+   {
     "ime": "Divlji Druid",
     "level": 54,
     "klasa": "Druid",
@@ -4479,36 +4490,25 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/176/12362928-avatar.jpg"
    },
    {
-    "ime": "Venos Xx",
-    "level": 54,
-    "klasa": "Druid",
-    "rasa": "Tauren",
-    "rang": 4,
-    "slug": "venos-xx",
-    "ilvl": null,
-    "zadnjiLogin": "2026-11-30T09:15:43Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
-   },
-   {
     "ime": "Jebothe Dan",
-    "level": 45,
+    "level": 46,
     "klasa": "Hunter",
     "rasa": "Troll",
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T01:24:40Z",
+    "zadnjiLogin": "2026-11-30T13:39:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/15576678-avatar.jpg"
    },
    {
     "ime": "Mate Bullic",
-    "level": 30,
+    "level": 31,
     "klasa": "Shaman",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T22:50:47Z",
+    "zadnjiLogin": "2026-11-30T13:53:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/33/21412897-avatar.jpg"
    },
    {
@@ -5770,6 +5770,11 @@
     "2026-11-30T10:41:00Z",
     54,
     18432
+   ],
+   [
+    "2026-11-30T14:40:35Z",
+    55,
+    11336
    ]
   ]
  }

@@ -101,7 +101,7 @@
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 236,
+          "skill": 239,
           "phase": "stalno"
         },
         {
@@ -1712,6 +1712,12 @@
       "character": "venos",
       "profession": "First Aid",
       "skill": 300
+    },
+    {
+      "date": "2026-11-30",
+      "character": "venos",
+      "profession": "Leatherworking",
+      "skill": 239
     }
   ],
   "flows": [
