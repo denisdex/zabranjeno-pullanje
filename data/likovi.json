@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-11-30T00:28:09Z",
+ "azurirano": "2026-11-30T02:27:42Z",
  "likovi": {
   "Saman Saulic": {
-   "level": 55,
-   "xp": 89032,
+   "level": 56,
+   "xp": 69744,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-29T16:21:24Z",
+   "zadnjiLogin": "2026-11-30T01:19:24Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -194,24 +194,24 @@
     },
     {
      "slot": "Hands",
-     "ime": "Rustler Gloves",
-     "kvaliteta": "uncommon",
-     "wowhead": 9704,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg"
+     "ime": "Stonerender Gauntlets",
+     "kvaliteta": "epic",
+     "wowhead": 17007,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg"
     },
     {
      "slot": "Finger 1",
+     "ime": "White Bone Band",
+     "kvaliteta": "uncommon",
+     "wowhead": 11862,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133722.jpg"
+    },
+    {
+     "slot": "Finger 2",
      "ime": "Serpentine Loop of the Gorilla",
      "kvaliteta": "uncommon",
      "wowhead": 11977,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133354.jpg"
-    },
-    {
-     "slot": "Finger 2",
-     "ime": "Wrex's Pinky Ring",
-     "kvaliteta": "rare",
-     "wowhead": 276734,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -283,24 +283,24 @@
     }
    ],
    "statovi": {
-    "hp": 1785,
-    "resurs": 2615,
+    "hp": 2522,
+    "resurs": 3564,
     "resursIme": "Mana",
-    "str": 137,
-    "agi": 40,
-    "sta": 89,
-    "int": 100,
-    "spi": 23,
-    "armor": 318,
-    "ap": 566,
-    "spellPower": 54,
-    "crit": 9.28,
-    "spellCrit": 9.66,
+    "str": 213,
+    "agi": 64,
+    "sta": 159,
+    "int": 162,
+    "spi": 96,
+    "armor": 1454,
+    "ap": 806,
+    "spellPower": 81,
+    "crit": 10.58,
+    "spellCrit": 10.78,
     "rangedCrit": 5.5,
-    "dodge": 5.7,
-    "parry": 4.8,
-    "block": 4.8,
-    "dps": 22.5
+    "dodge": 6.84,
+    "parry": 4.68,
+    "block": 4.68,
+    "dps": 107.3
    },
    "reputacije": [
     {
@@ -330,25 +330,25 @@
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 1065,
+     "vrijednost": 1102,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 405,
+     "vrijednost": 442,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 87,
+     "vrijednost": 125,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 5792,
+     "vrijednost": 5830,
      "max": 6000
     }
    ],
@@ -356,7 +356,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 185
+     "n": 202
     },
     {
      "kat": "Consumables",
@@ -376,12 +376,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 659
+     "n": 687
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 148
+     "n": 164
     },
     {
      "kat": "Reputation",
@@ -401,12 +401,12 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 28
+     "n": 29
     },
     {
      "kat": "Gear",
      "ime": "Equipped epic items in item slots",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Gear",
@@ -431,7 +431,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Battlegrounds played",
-     "n": 4
+     "n": 5
     },
     {
      "kat": "Battlegrounds",
@@ -441,7 +441,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Alterac Valley battles",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Battlegrounds",
@@ -476,12 +476,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 46
+     "n": 50
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Boss Kills",
@@ -561,22 +561,27 @@
     {
      "kat": "Boss Kills",
      "ime": "Princess Theradras kills (Maraudon)",
+     "n": 3
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Shade of Eranikus kills (Sunken Temple)",
      "n": 1
     },
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14272
+     "n": 15367
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10201
+     "n": 11128
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13952
+     "n": 15004
     },
     {
      "kat": "Creatures",
@@ -586,18 +591,18 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7355,
+     "n": 7526,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 117
+     "n": 133
     },
     {
      "kat": "Honorable Kills",
      "ime": "Total Honorable Kills",
-     "n": 203
+     "n": 230
     },
     {
      "kat": "Honorable Kills",
@@ -613,7 +618,7 @@
     {
      "kat": "Honorable Kills",
      "ime": "Battleground Honorable Kills",
-     "n": 160
+     "n": 187
     },
     {
      "kat": "Honorable Kills",
@@ -624,7 +629,7 @@
     {
      "kat": "Honorable Kills",
      "ime": "Alterac Valley Honorable Kills",
-     "n": 24
+     "n": 51
     },
     {
      "kat": "Honorable Kills",
@@ -644,23 +649,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6254
+     "n": 6543
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5037
+     "n": 5056
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2656,
+     "n": 2671,
      "opis": "Kalimdor"
     },
     {
      "kat": "Killing Blows",
      "ime": "Battleground Killing Blows",
-     "n": 16
+     "n": 17
     },
     {
      "kat": "Killing Blows",
@@ -671,7 +676,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Alterac Valley Killing Blows",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Killing Blows",
@@ -686,12 +691,12 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 173
+     "n": 182
     },
     {
      "kat": "Battlegrounds",
      "ime": "Deaths in Alterac Valley",
-     "n": 8
+     "n": 14
     },
     {
      "kat": "Battlegrounds",
@@ -709,19 +714,24 @@
      "n": 14
     },
     {
+     "kat": "Battlegrounds",
+     "ime": "Deaths from Vanndar Stormpike",
+     "n": 1
+    },
+    {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 28
+     "n": 31
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 21
+     "n": 22
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 7
+     "n": 9
     },
     {
      "kat": "World",
@@ -751,7 +761,7 @@
     {
      "kat": "Resurrection",
      "ime": "Spirit returned to body by shamans",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Resurrection",
@@ -761,17 +771,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 750
+     "n": 762
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 75
+     "n": 69.27272727272727
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 92
+     "n": 96
     },
     {
      "kat": "Skills",
@@ -801,7 +811,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "Cooking Recipes known",
-     "n": 42
+     "n": 44
     },
     {
      "kat": "Secondary Skills",
@@ -846,7 +856,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 325
+     "n": 337
     },
     {
      "kat": "Travel",
@@ -867,37 +877,26 @@
    "questovi": {
     "uLogu": [
      "Deadwood Ritual Totem",
-     "Jammal'an the Prophet",
+     "The Essence of Eranikus",
      "Ribbly Screwspigot",
      "Winterfall Ritual Totem",
      "Desert Recipe",
      "The Twilight Mystery",
      "Winterfall Activity",
+     "Crystalline Elements",
      "KILL ON SIGHT: Dark Iron Dwarves",
-     "Capture a Mine",
-     "Mystery Goo",
      "Seeping Corruption",
      "Conflict at Darkspear Islands",
-     "Unstable Magic",
-     "The Graveyards of Alterac",
-     "Da Voodoo",
-     "Zapper Fuel",
-     "Into the Depths",
-     "The God Hakkar",
      "The Scent of Lar'korwi",
-     "Legends of Maraudon",
      "Conquering Arathi Basin",
      "Noggle's Last Hope",
      "Stepping Up Security",
      "Elven Legends",
-     "Towers and Bunkers",
      "The Spirits of Southwind",
      "WANTED: Deathclasp, Terror of the Sands",
      "Fragment of the Firelands",
      "More Valuable Than Gold",
      "Rot and Regret",
-     "Secret of the Circle",
-     "Proving Grounds",
      "Blackmaw Magic",
      "Lethtendris's Web",
      "Threat of the Winterfall",
@@ -905,9 +904,11 @@
      "For Great Honor",
      "Strange Sources",
      "It's Dangerous to Go Alone",
+     "Shadowshard Fragments",
+     "Toxic Horrors",
      "The Battle for Darkspear Islands!"
     ],
-    "zavrseno": 869
+    "zavrseno": 881
    },
    "mountovi": [
     "Black Wolf",
@@ -918,12 +919,12 @@
     "Sprite Darter Hatchling"
    ],
    "pvp": {
-    "hk": 203,
+    "hk": 230,
     "rang": 0
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg",
-   "azurirano": "2026-11-29T16:28:56Z"
+   "azurirano": "2026-11-30T02:27:42Z"
   },
   "Melee Kitic": {
    "level": 49,
@@ -3670,7 +3671,7 @@
    "azurirano": "2026-11-29T12:29:19Z"
   }
  },
- "provjereno": "2026-11-30T00:28:09Z",
+ "provjereno": "2026-11-30T02:27:42Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -3679,13 +3680,13 @@
   "roster": [
    {
     "ime": "Saman Saulic",
-    "level": 55,
+    "level": 56,
     "klasa": "Shaman",
     "rasa": "Orc",
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T16:21:24Z",
+    "zadnjiLogin": "2026-11-30T01:19:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg"
    },
    {
@@ -3740,7 +3741,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T18:21:16Z",
+    "zadnjiLogin": "2026-11-30T00:29:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -3751,7 +3752,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T22:24:33Z",
+    "zadnjiLogin": "2026-11-30T01:24:40Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/15576678-avatar.jpg"
    },
    {
@@ -4079,6 +4080,11 @@
     "2026-11-29T16:28:56Z",
     55,
     89032
+   ],
+   [
+    "2026-11-30T02:27:42Z",
+    56,
+    69744
    ]
   ],
   "Melee Kitic": [
