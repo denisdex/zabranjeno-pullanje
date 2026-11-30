@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-30T10:26:06Z",
+ "azurirano": "2026-11-30T10:41:00Z",
  "likovi": {
   "Saman Saulic": {
    "level": 56,
@@ -3685,9 +3685,738 @@
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg",
    "azurirano": "2026-11-30T10:26:06Z"
+  },
+  "Venos Xx": {
+   "level": 54,
+   "xp": 18432,
+   "guild": "Kafana na Balkanu",
+   "zadnjiLogin": "2026-11-30T09:15:43Z",
+   "izvor": "Blizzard API",
+   "talenti": [
+    9,
+    31,
+    5
+   ],
+   "specka": "Feral Combat",
+   "talentiPopis": [
+    {
+     "ime": "Genesis",
+     "rang": 5,
+     "stablo": "Balance",
+     "opis": "Increases the periodic damage and healing done by your spells and abilities by 10%."
+    },
+    {
+     "ime": "Nature's Majesty",
+     "rang": 2,
+     "stablo": "Balance",
+     "opis": "Increases your critical strike chance with spells and melee attacks by 4%."
+    },
+    {
+     "ime": "Nature's Reach",
+     "rang": 2,
+     "stablo": "Balance",
+     "opis": "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%."
+    },
+    {
+     "ime": "Ferocity",
+     "rang": 4,
+     "stablo": "Feral Combat",
+     "opis": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 4 Rage or Energy."
+    },
+    {
+     "ime": "Furor",
+     "rang": 5,
+     "stablo": "Feral Combat",
+     "opis": "Gives you a 100% chance to gain 10 Rage when shapeshifting into Bear Form or Dire Bear Form. Shapeshifting into Cat Form restores 100% of the Energy you had when last in Cat Form, plus 10 Energy per second spent outside Bear Form or Dire Bear Form, up to 100 Energy."
+    },
+    {
+     "ime": "Feral Swiftness",
+     "rang": 2,
+     "stablo": "Feral Combat",
+     "opis": "Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%."
+    },
+    {
+     "ime": "Savage Fury",
+     "rang": 2,
+     "stablo": "Feral Combat",
+     "opis": "Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by 10%."
+    },
+    {
+     "ime": "Feral Charge",
+     "rang": 1,
+     "stablo": "Feral Combat",
+     "opis": "Requires Bear Form, Dire Bear Form\r\nCharge an enemy, immobilizing them and interrupting any spell they are casting for 4 sec.\r\n\r\n"
+    },
+    {
+     "ime": "Sharpened Claws",
+     "rang": 2,
+     "stablo": "Feral Combat",
+     "opis": "Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by 6%."
+    },
+    {
+     "ime": "Predatory Strikes",
+     "rang": 3,
+     "stablo": "Feral Combat",
+     "opis": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
+    },
+    {
+     "ime": "Predatory Discipline",
+     "rang": 1,
+     "stablo": "Feral Combat",
+     "opis": "Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy."
+    },
+    {
+     "ime": "Blood Frenzy",
+     "rang": 2,
+     "stablo": "Feral Combat",
+     "opis": "Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 100% chance to add an additional Combo Point."
+    },
+    {
+     "ime": "Leader of the Pack",
+     "rang": 1,
+     "stablo": "Feral Combat",
+     "opis": "While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the Critical Strike chance of all party or raid members within 45 yards by 3%."
+    },
+    {
+     "ime": "Natural Instinct",
+     "rang": 2,
+     "stablo": "Feral Combat",
+     "opis": "Increases the critical strike damage bonus of your melee abilities by 20% and increases your spell healing by 25% of your Intellect."
+    },
+    {
+     "ime": "Rend and Tear",
+     "rang": 5,
+     "stablo": "Feral Combat",
+     "opis": "Increases damage done by your melee abilities on Bleeding targets by 15%."
+    },
+    {
+     "ime": "Shifting Power",
+     "rang": 1,
+     "stablo": "Feral Combat",
+     "opis": "Instantly convert 586 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
+    },
+    {
+     "ime": "Heart of the Wild",
+     "rang": 5,
+     "stablo": "Restoration",
+     "opis": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
+    }
+   ],
+   "oprema": [
+    {
+     "slot": "Head",
+     "ime": "Tracker's Headband of the Tiger",
+     "kvaliteta": "uncommon",
+     "wowhead": 9921,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133119.jpg"
+    },
+    {
+     "slot": "Neck",
+     "ime": "Woven Ivy Necklace",
+     "kvaliteta": "rare",
+     "wowhead": 19159,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134196.jpg"
+    },
+    {
+     "slot": "Shoulder",
+     "ime": "Failed Flying Experiment",
+     "kvaliteta": "uncommon",
+     "wowhead": 9647,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg"
+    },
+    {
+     "slot": "Chest",
+     "ime": "Grimtotem Naturalist's Tunic",
+     "kvaliteta": "uncommon",
+     "wowhead": 277221,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132721.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
+    },
+    {
+     "slot": "Waist",
+     "ime": "Kolkar Hunter's Belt",
+     "kvaliteta": "uncommon",
+     "wowhead": 6788,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg"
+    },
+    {
+     "slot": "Legs",
+     "ime": "Forest Troll Leggings",
+     "kvaliteta": "uncommon",
+     "wowhead": 270111,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
+    },
+    {
+     "slot": "Feet",
+     "ime": "Skulker's Leather Shoes",
+     "kvaliteta": "rare",
+     "wowhead": 252531,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
+    },
+    {
+     "slot": "Wrist",
+     "ime": "Projectile Redirectors",
+     "kvaliteta": "uncommon",
+     "wowhead": 270102,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
+    },
+    {
+     "slot": "Hands",
+     "ime": "Jangdor's Handcrafted Gloves",
+     "kvaliteta": "uncommon",
+     "wowhead": 9632,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
+    },
+    {
+     "slot": "Finger 1",
+     "ime": "Blackstone Ring",
+     "kvaliteta": "rare",
+     "wowhead": 17713,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg"
+    },
+    {
+     "slot": "Finger 2",
+     "ime": "Masons Fraternity Ring",
+     "kvaliteta": "rare",
+     "wowhead": 9533,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+    },
+    {
+     "slot": "Trinket 1",
+     "ime": "Seed of Renewal",
+     "kvaliteta": "rare",
+     "wowhead": 219326,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/236155.jpg"
+    },
+    {
+     "slot": "Trinket 2",
+     "ime": "Jewel of the Guard Captain",
+     "kvaliteta": "uncommon",
+     "wowhead": 270225,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg"
+    },
+    {
+     "slot": "Back",
+     "ime": "Serpentskin Cloak",
+     "kvaliteta": "uncommon",
+     "wowhead": 8259,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133769.jpg"
+    },
+    {
+     "slot": "Main Hand",
+     "ime": "Princess Theradras' Scepter",
+     "kvaliteta": "rare",
+     "wowhead": 17766,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg"
+    },
+    {
+     "slot": "Ranged",
+     "ime": "Idol of Shifting Tides",
+     "kvaliteta": "uncommon",
+     "wowhead": 263411,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134914.jpg"
+    }
+   ],
+   "profesije": [
+    {
+     "name": "Leatherworking",
+     "skill": 236,
+     "max": 300,
+     "vrsta": "primarna"
+    },
+    {
+     "name": "Skinning",
+     "skill": 300,
+     "max": 300,
+     "vrsta": "primarna"
+    },
+    {
+     "name": "Cooking",
+     "skill": 300,
+     "max": 300,
+     "vrsta": "sekundarna"
+    },
+    {
+     "name": "Fishing",
+     "skill": 260,
+     "max": 300,
+     "vrsta": "sekundarna"
+    },
+    {
+     "name": "First Aid",
+     "skill": 300,
+     "max": 300,
+     "vrsta": "sekundarna"
+    }
+   ],
+   "statovi": {
+    "hp": 2381,
+    "resurs": 2239,
+    "resursIme": "Mana",
+    "str": 146,
+    "agi": 165,
+    "sta": 124,
+    "int": 92,
+    "spi": 105,
+    "armor": 1249,
+    "ap": 292,
+    "spellPower": 8,
+    "crit": 4.87,
+    "spellCrit": 8.04,
+    "rangedCrit": 4.5,
+    "dodge": 13.97,
+    "parry": 0.0,
+    "block": 0.0,
+    "dps": 67.3
+   },
+   "reputacije": [
+    {
+     "ime": "Thunder Bluff",
+     "status": "Honored",
+     "vrijednost": 11160,
+     "max": 12000
+    },
+    {
+     "ime": "Orgrimmar",
+     "status": "Honored",
+     "vrijednost": 5335,
+     "max": 12000
+    },
+    {
+     "ime": "Gelkis Clan Centaur",
+     "status": "Honored",
+     "vrijednost": 5115,
+     "max": 12000
+    },
+    {
+     "ime": "Darkspear Trolls",
+     "status": "Honored",
+     "vrijednost": 4025,
+     "max": 12000
+    },
+    {
+     "ime": "Ratchet",
+     "status": "Honored",
+     "vrijednost": 2018,
+     "max": 12000
+    },
+    {
+     "ime": "Booty Bay",
+     "status": "Honored",
+     "vrijednost": 1974,
+     "max": 12000
+    },
+    {
+     "ime": "Gadgetzan",
+     "status": "Honored",
+     "vrijednost": 1144,
+     "max": 12000
+    },
+    {
+     "ime": "Powderfuse",
+     "status": "Honored",
+     "vrijednost": 807,
+     "max": 12000
+    }
+   ],
+   "statistika": [
+    {
+     "kat": "Character",
+     "ime": "Times camped",
+     "n": 99
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Bandages used",
+     "n": 133
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Bandage used most",
+     "n": 87,
+     "opis": "Heavy Mageweave Bandage"
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Health potions consumed",
+     "n": 66
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Mana potions consumed",
+     "n": 42
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Elixirs consumed",
+     "n": 6
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Beverages consumed",
+     "n": 454
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Food eaten",
+     "n": 197
+    },
+    {
+     "kat": "Reputation",
+     "ime": "Most factions at Honored or higher",
+     "n": 9
+    },
+    {
+     "kat": "Reputation",
+     "ime": "Most Horde factions at Exalted",
+     "n": 4
+    },
+    {
+     "kat": "Reputation",
+     "ime": "Total factions encountered",
+     "n": 20
+    },
+    {
+     "kat": "Gear",
+     "ime": "Epic items acquired",
+     "n": 1
+    },
+    {
+     "kat": "Gear",
+     "ime": "Epic items looted",
+     "n": 1
+    },
+    {
+     "kat": "Gear",
+     "ime": "Mounts owned",
+     "n": 1
+    },
+    {
+     "kat": "Player vs. Player",
+     "ime": "Total deaths from other players",
+     "n": 1
+    },
+    {
+     "kat": "Player vs. Player",
+     "ime": "Total deaths from opposite faction",
+     "n": 1
+    },
+    {
+     "kat": "Dungeons & Raids",
+     "ime": "Total 5-player dungeons entered",
+     "n": 30
+    },
+    {
+     "kat": "Dungeons & Raids",
+     "ime": "Total 10-player raids entered",
+     "n": 2
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Scarlet Commander Mograine kills (Scarlet Monastery)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Shade of the Archmage Kills (City of Dalaran)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Mutanus the Devourer kills (Wailing Caverns)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Aku'mai kills (Blackfathom Deeps)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Charlga Razorflank kills (Razorfen Kraul)",
+     "n": 3
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Amnennar the Coldbringer kills (Razorfen Downs)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "High Inquisitor Whitemane kills (Scarlet Monastery)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Archaedas kills (Uldaman)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Chief Ukorz Sandscalp kills (Zul'Farrak)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Princess Theradras kills (Maraudon)",
+     "n": 3
+    },
+    {
+     "kat": "Kills",
+     "ime": "Total kills",
+     "n": 10034
+    },
+    {
+     "kat": "Kills",
+     "ime": "Total kills that grant experience or honor",
+     "n": 8346
+    },
+    {
+     "kat": "Creatures",
+     "ime": "Creatures killed",
+     "n": 9982
+    },
+    {
+     "kat": "Creatures",
+     "ime": "Different creature types killed",
+     "n": 9
+    },
+    {
+     "kat": "Creatures",
+     "ime": "Creature type killed the most",
+     "n": 5867,
+     "opis": "Humanoid"
+    },
+    {
+     "kat": "Creatures",
+     "ime": "Critters killed",
+     "n": 52
+    },
+    {
+     "kat": "Killing Blows",
+     "ime": "Total Killing Blows",
+     "n": 4969
+    },
+    {
+     "kat": "Killing Blows",
+     "ime": "World Killing Blows",
+     "n": 4224
+    },
+    {
+     "kat": "Killing Blows",
+     "ime": "Continent with the most Killing Blows",
+     "n": 2355,
+     "opis": "Kalimdor"
+    },
+    {
+     "kat": "Deaths",
+     "ime": "Total deaths",
+     "n": 96
+    },
+    {
+     "kat": "Dungeons and Raids",
+     "ime": "Total raid and dungeon deaths",
+     "n": 18
+    },
+    {
+     "kat": "Dungeons and Raids",
+     "ime": "Total deaths in 5-player dungeons",
+     "n": 14
+    },
+    {
+     "kat": "Dungeons and Raids",
+     "ime": "Total deaths in 10-player raids",
+     "n": 4
+    },
+    {
+     "kat": "World",
+     "ime": "Deaths from drowning",
+     "n": 1
+    },
+    {
+     "kat": "World",
+     "ime": "Deaths from falling",
+     "n": 5
+    },
+    {
+     "kat": "Resurrection",
+     "ime": "Spirit returned to body by shamans",
+     "n": 3
+    },
+    {
+     "kat": "Resurrection",
+     "ime": "Redeemed by paladins",
+     "n": 1
+    },
+    {
+     "kat": "Quests",
+     "ime": "Quests completed",
+     "n": 673
+    },
+    {
+     "kat": "Quests",
+     "ime": "Average quests completed per day",
+     "n": 0
+    },
+    {
+     "kat": "Quests",
+     "ime": "Quests abandoned",
+     "n": 26
+    },
+    {
+     "kat": "Skills",
+     "ime": "Professions learned",
+     "n": 2
+    },
+    {
+     "kat": "Skills",
+     "ime": "Professions at maximum skill",
+     "n": 2
+    },
+    {
+     "kat": "Skills",
+     "ime": "Secondary skills at maximum skill",
+     "n": 3
+    },
+    {
+     "kat": "Skills",
+     "ime": "Weapon skills at maximum skill",
+     "n": 7
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "Cooking skill",
+     "n": 300
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "Cooking Recipes known",
+     "n": 78
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "First Aid skill",
+     "n": 300
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "First Aid Manuals learned",
+     "n": 40
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "Fishing skill",
+     "n": 260
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "Fish caught",
+     "n": 946
+    },
+    {
+     "kat": "Secondary Skills",
+     "ime": "Fish and other things caught",
+     "n": 946
+    },
+    {
+     "kat": "Professions",
+     "ime": "Highest Leatherworking skill",
+     "n": 236
+    },
+    {
+     "kat": "Professions",
+     "ime": "Leatherworking Patterns learned",
+     "n": 176
+    },
+    {
+     "kat": "Professions",
+     "ime": "Highest Skinning skill",
+     "n": 300
+    },
+    {
+     "kat": "Travel",
+     "ime": "Flight paths taken",
+     "n": 223
+    },
+    {
+     "kat": "Travel",
+     "ime": "Summons accepted",
+     "n": 1
+    },
+    {
+     "kat": "Travel",
+     "ime": "Number of times hearthed",
+     "n": 65
+    },
+    {
+     "kat": "Social",
+     "ime": "Total cheers",
+     "n": 1
+    },
+    {
+     "kat": "Social",
+     "ime": "Total waves",
+     "n": 4
+    }
+   ],
+   "questovi": {
+    "uLogu": [
+     "... and a Batch of Ooze",
+     "Yuka Screwspigot",
+     "Beware of Pterrordax",
+     "Spectral Iron Ore",
+     "Jammal'an the Prophet",
+     "Roll the Bones",
+     "Crystals of Power",
+     "Lost!",
+     "Bloodpetal Poison",
+     "Lost Thunderbrew Recipe",
+     "Un'Goro Soil",
+     "Expedition Salvation",
+     "Stealing Knowledge",
+     "A Sample of Slime...",
+     "Uncanny Crystal",
+     "Seeping Corruption",
+     "Unstable Magic",
+     "Super Sticky",
+     "The Strength of Corruption",
+     "Into the Depths",
+     "The Apes of Un'Goro",
+     "The God Hakkar",
+     "The Fare of Lar'korwi",
+     "Chasing A-Me 01",
+     "Alien Ecology",
+     "Fragment of the Firelands",
+     "Shizzle's Flyer",
+     "Larion and Muigin",
+     "Secret of the Circle",
+     "A Plague Upon Thee",
+     "Blackmaw Magic",
+     "Volcanic Activity",
+     "Bungle in the Jungle"
+    ],
+    "zavrseno": 768
+   },
+   "mountovi": [
+    "White Kodo"
+   ],
+   "petovi": [
+    "Mechanical Chicken",
+    "Sprite Darter Hatchling"
+   ],
+   "pvp": {
+    "hk": 0,
+    "rang": 0
+   },
+   "slika": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-main-raw.png",
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg",
+   "azurirano": "2026-11-30T10:41:00Z"
   }
  },
- "provjereno": "2026-11-30T10:34:36Z",
+ "provjereno": "2026-11-30T10:41:00Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -5034,6 +5763,13 @@
     "2026-11-30T04:27:43Z",
     46,
     54673
+   ]
+  ],
+  "Venos Xx": [
+   [
+    "2026-11-30T10:41:00Z",
+    54,
+    18432
    ]
   ]
  }
