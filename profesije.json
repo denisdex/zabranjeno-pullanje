@@ -136,7 +136,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 295,
+          "skill": 300,
           "phase": "stalno"
         }
       ],
@@ -165,12 +165,12 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 101,
+          "skill": 140,
           "phase": "stalno"
         },
         {
           "name": "Blacksmithing",
-          "skill": 64,
+          "skill": 140,
           "phase": "stalno"
         }
       ],
@@ -185,7 +185,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 86
+          "skill": 89
         }
       ]
     }
@@ -1702,6 +1702,30 @@
       "character": "warrior",
       "profession": "Mining",
       "skill": 234
+    },
+    {
+      "date": "2026-11-30",
+      "character": "rogue",
+      "profession": "Skinning",
+      "skill": 300
+    },
+    {
+      "date": "2026-11-30",
+      "character": "paladin",
+      "profession": "Mining",
+      "skill": 140
+    },
+    {
+      "date": "2026-11-30",
+      "character": "paladin",
+      "profession": "Blacksmithing",
+      "skill": 140
+    },
+    {
+      "date": "2026-11-30",
+      "character": "paladin",
+      "profession": "First Aid",
+      "skill": 89
     }
   ],
   "flows": [
