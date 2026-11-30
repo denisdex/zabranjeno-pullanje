@@ -10,16 +10,16 @@
       "owner": "Niksa"
     },
     {
-      "id": "karken",
-      "owner": "Karken"
-    },
-    {
       "id": "zuga",
       "owner": "Žuga"
     },
     {
       "id": "dex",
       "owner": "Dex"
+    },
+    {
+      "id": "venos",
+      "owner": "Venos"
     }
   ],
   "characters": [
@@ -92,34 +92,14 @@
       ]
     },
     {
-      "id": "mage",
-      "name": "Janica Frostelich",
-      "account": "karken",
-      "class": "Mage",
-      "race": "Troll",
+      "id": "venos",
+      "name": "Venos Xx",
+      "account": "venos",
+      "class": "Druid",
+      "race": "Tauren",
       "role": "grupa",
-      "professions": [
-        {
-          "name": "Alchemy",
-          "skill": 6,
-          "phase": "stalno"
-        },
-        {
-          "name": "Herbalism",
-          "skill": 11,
-          "phase": "stalno"
-        }
-      ],
-      "secondary": [
-        {
-          "name": "Cooking",
-          "skill": 1
-        },
-        {
-          "name": "First Aid",
-          "skill": 20
-        }
-      ]
+      "professions": [],
+      "secondary": []
     },
     {
       "id": "rogue",
@@ -238,30 +218,6 @@
       "character": "shaman",
       "profession": "First Aid",
       "skill": 20
-    },
-    {
-      "date": "2026-11-06",
-      "character": "mage",
-      "profession": "Alchemy",
-      "skill": 1
-    },
-    {
-      "date": "2026-11-06",
-      "character": "mage",
-      "profession": "Herbalism",
-      "skill": 9
-    },
-    {
-      "date": "2026-11-06",
-      "character": "mage",
-      "profession": "Cooking",
-      "skill": 1
-    },
-    {
-      "date": "2026-11-06",
-      "character": "mage",
-      "profession": "First Aid",
-      "skill": 6
     },
     {
       "date": "2026-11-06",
@@ -409,24 +365,6 @@
     },
     {
       "date": "2026-11-07",
-      "character": "mage",
-      "profession": "Alchemy",
-      "skill": 6
-    },
-    {
-      "date": "2026-11-07",
-      "character": "mage",
-      "profession": "Herbalism",
-      "skill": 10
-    },
-    {
-      "date": "2026-11-07",
-      "character": "mage",
-      "profession": "First Aid",
-      "skill": 20
-    },
-    {
-      "date": "2026-11-07",
       "character": "warrior",
       "profession": "Mining",
       "skill": 75
@@ -538,12 +476,6 @@
       "character": "paladin",
       "profession": "First Aid",
       "skill": 52
-    },
-    {
-      "date": "2026-11-08",
-      "character": "mage",
-      "profession": "Herbalism",
-      "skill": 11
     },
     {
       "date": "2026-11-08",

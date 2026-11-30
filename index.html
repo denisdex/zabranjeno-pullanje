@@ -1170,6 +1170,25 @@ a.sl:hover b { text-decoration: underline; }
 @media (max-width: 640px) { .party-bar .slot span b { display: block; margin-bottom: 2px; } .party-bar .slot span { font-size: .5625rem; } }
 .party-bar .slot span b { color: var(--bone); font-weight: 500; }
 
+/* Hall of Fame: bivši članovi, portret izblijedi u sepiju, boja igrača samo u sjaju */
+.hof { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .hof { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hof-k {
+  position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center;
+  padding: 16px; background: var(--iron); border: 1px solid var(--line); overflow: hidden;
+}
+.hof-k::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background: radial-gradient(90% 120% at 0% 0%, color-mix(in srgb, var(--c) 18%, transparent), transparent 60%);
+}
+.hof-k > * { position: relative; }
+.hof-f { aspect-ratio: 3 / 4; overflow: hidden; background: var(--iron-2); }
+.hof-f img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; filter: grayscale(.85) sepia(.35) contrast(1.05) brightness(.85); }
+.hof-t { margin: 0 0 6px; color: var(--sys); }
+.hof-ime { margin: 0; font: 800 1.75rem/.95 var(--f-display); text-transform: uppercase; letter-spacing: .02em; }
+.hof-lik { margin: 6px 0 10px; color: var(--dust); }
+.hof-txt { margin: 0; color: var(--bone); line-height: 1.5; }
+@media (max-width: 420px) { .hof-k { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; } .hof-ime { font-size: 1.4rem; } }
 .plates { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 640px) {
   .plates { grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -2523,6 +2542,16 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
     </div>
   </section>
 
+  <section class="sec" id="hof" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Hall of Fame</h2>
+        <span class="meta mono">Počasni članovi</span>
+      </div>
+      <div class="hof" id="hofLista"></div>
+    </div>
+  </section>
+
   <section class="sec" id="guild">
     <div class="wrap">
       <div class="sec-head">
@@ -3356,6 +3385,23 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
         '<a class="p-more mono" href="#lik/' + slug(p.lik) + '">Otvori profil</a>' +
       "</div></div></article>";
   }).join("");
+
+  // ---------- Hall of Fame: bivši članovi iz data.js (hallOfFame) ----------
+  (function () {
+    var H = D.hallOfFame || [], el = $("hofLista");
+    if (!el || !H.length) return;
+    function dat(x) { var d = new Date(x + "T12:00:00"); return isNaN(d) ? "" : d.getDate() + ". " + (d.getMonth() + 1) + ". " + d.getFullYear() + "."; }
+    el.innerHTML = H.map(function (p) {
+      var c = p.boja || BOJE_KLASA[p.klasa] || "#ece2d4";
+      return '<article class="hof-k" style="--c:' + c + '" data-reveal>' +
+        '<div class="hof-f">' + (p.foto ? '<img src="' + esc(p.foto) + '" alt="' + esc(p.lik) + '" loading="lazy">' : "") + "</div>" +
+        "<div><p class=\"hof-t mono\">" + esc(p.titula || "Počasni član") + "</p>" +
+        '<h3 class="hof-ime">' + esc(p.igrac) + "</h3>" +
+        '<p class="hof-lik mono">' + esc([p.lik, p.rasa + " " + p.klasa, p.level ? "lvl " + p.level : "", [dat(p.od), dat(p.do)].filter(Boolean).join(" – ")].filter(Boolean).join(" · ")) + "</p>" +
+        '<p class="hof-txt">' + esc(p.tekst || "") + "</p></div></article>";
+    }).join("");
+    $("hof").hidden = false;
+  })();
 
   // ---------- Guild: roster i brojke iz igre (data/likovi.json → guild, statistika) ----------
   (function () {

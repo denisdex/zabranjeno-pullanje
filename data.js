@@ -27,7 +27,7 @@ window.HORDE = {
     fore: {
       Pero: "Charge prvo, pitanja poslije.",
       Niksa: "Ako umreš, to je bilo namjerno.",
-      Karken: "Najbrža na stazi. Opet kuha vodu za sve.",
+      Venos: "Medvjed, mačka ili drvo. Ovisi o pullu.",
       "Žuga": "Stealth? Ne. Samo kasni.",
       Dex: "Mrtav je već. Ne može gore."
     },
@@ -59,6 +59,14 @@ window.HORDE = {
     { id: "imena-rezervirana", naziv: "Imena rezervirana", opis: "Niksa, Žuga i Dex imaju likove potvrđene u igri: Saman Saulic, Nikola Roguevic, Arsen Deadic.", datum: "2026-10-29", igraci: ["Niksa", "Žuga", "Dex"] }
   ],
 
+  // hallOfFame: bivši članovi ekipe, sekcija Hall of Fame ispod Ekipe (statično, bez API-ja)
+  // { igrac, lik, klasa, rasa, level (zadnji u ekipi), foto, boja, titula, od, do (GGGG-MM-DD), tekst }
+  hallOfFame: [
+    { igrac: "Karken", lik: "Janica Frostelich", klasa: "Mage", rasa: "Troll", level: 18, foto: "assets/likovi/janica-frostelic.jpg", boja: "#55D98B",
+      titula: "Počasni član · u mirovini", od: "2026-10-29", do: "2026-11-30",
+      tekst: "U ekipi od prvog dana. Voda za sve, Polymorph za svaki pull i Frost Nova kad zagusti. Mjesto u kafani ostaje." }
+  ],
+
   // level: 0 do 60
   // foto: portret iz assets/likovi/ ili null (tada stoji zamjenski grb klase dok netko ne pošalje screenshot)
   // gold: koliko lik ima (cijeli goldi); profesije i skill su u profesije.json
@@ -73,7 +81,7 @@ window.HORDE = {
   // fokus: [x, y] glave na širokom kadru u postocima; intro po njemu reže sliku i vodi Ken Burns, a avatari izrezuju glavu
   //   uz siroka "<lik>-wide.jpg" ide i zamućena "<lik>-hero.jpg" (960 px) za pozadinu heroja
   // portret (foto) je 720×960 izrez iz istog kadra; oci i ociSiroka već uračunavaju 4 % povećanja slike na kartici
-  // imena: gdje se govori o ljudima piše igrac (Pero, Niksa, Karken, Žuga, Dex); lik samo kao naslov kartice/profila i u kontekstu igre
+  // imena: gdje se govori o ljudima piše igrac (Pero, Niksa, Venos, Žuga, Dex); lik samo kao naslov kartice/profila i u kontekstu igre
   igraci: [
     { igrac: "Niksa",   lik: "Saman Saulic",    klasa: "Shaman",  rasa: "Orc",    uloga: "Healer",     level: 45, foto: "assets/likovi/saman-saulic.jpg",
       siroka: "assets/likovi/saman-saulic-wide.jpg", fokus: [50.3, 18],
@@ -124,7 +132,7 @@ window.HORDE = {
         { naziv: "Copper i Tin barovi na AH dok nitko nema Engineering ni Blacksmithing", od: 20, do: 40, gotovo: false },
         { naziv: "Berserker Stance quest na 30", od: 30, do: 32, gotovo: false },
         { naziv: "Hand of Justice i Savage Gladiator Chain iz BRD-a", od: 50, do: 60, gotovo: false },
-        { naziv: "Arcanite Reaper: Arcanite bar s Alchemy transmutea (Karken) ili s AH-a", od: 58, do: 60, gotovo: false }
+        { naziv: "Arcanite Reaper: Arcanite bar s Alchemy transmutea ili s AH-a", od: 58, do: 60, gotovo: false }
       ],
       profil: {
         specka: "Arms 2H", talenti: [31, 20, 0], plan: true,
@@ -142,36 +150,19 @@ window.HORDE = {
         ],
         biljeske: "Kao DPS ne pulla. Kad Dex nije tu, Warrior je rezervni tank."
       } },
-    { igrac: "Karken", lik: "Janica Frostelich", klasa: "Mage",    rasa: "Troll",  uloga: "Ranged DPS", level: 18, foto: "assets/likovi/janica-frostelic.jpg", boja: "#55D98B",
-      siroka: "assets/likovi/janica-frostelic-wide.jpg", fokus: [50, 18.4],
-      // savjeti po levelu, u profilu u bloku "Što sad"
+    { igrac: "Venos", lik: "Venos Xx", klasa: "Druid", rasa: "Tauren", uloga: "Melee DPS", level: 54, foto: null,
+      // u ekipi od 30. 11. 2026. umjesto Karkena; level, talenti, oprema i profesije dolaze iz igre (data/likovi.json)
       trikovi: [
-        { od: 10, do: 30, tekst: "Frost Nova, korak natrag, Frostbolt: kiting štedi život i manu." },
-        { od: 10, do: 40, tekst: "Polymorph na drugi humanoid prije pulla, kad Dex kaže." },
-        { od: 10, do: 40, tekst: "Arcane Intellect na sve s manom (Niksa, Dex), hrana i voda prije dungeona." },
-        { od: 10, do: 30, tekst: "Wand za kraj borbe: štedi manu, a mana regen kreće 5 sekundi nakon zadnjeg spella." }
+        { od: 40, do: 60, tekst: "Innervate na Niksu kad heal ostane bez mane, Rebirth na onoga tko je pao bitan." },
+        { od: 40, do: 60, tekst: "Remove Curse i Abolish Poison: druid čisti grupu od curseva i otrova." }
       ],
-      zadaci: [
-        { naziv: "Herbalism i Alchemy (stanje u igri)", od: 1, do: 10, gotovo: false },
-        { naziv: "Polymorph u svakom pullu s humanoidima, vježba u Ragefireu", od: 10, do: 20, gotovo: false },
-        { naziv: "Potioni za ekipu: Minor pa Lesser Healing; bilje dobivaš od Dexa", od: 10, do: 40, gotovo: false },
-        { naziv: "Teleport: Orgrimmar na 20", od: 20, do: 22, gotovo: false },
-        { naziv: "Conjure Water i hrana za ekipu prije svakog dungeona", od: 20, do: 60, gotovo: false },
-        { naziv: "Portali na 40: Orgrimmar i Undercity za ekipu", od: 40, do: 42, gotovo: false },
-        { naziv: "Robe of the Archmage (Tailoring, AH) i Magister's set (Dungeon Set 1)", od: 50, do: 60, gotovo: false }
-      ],
+      zadaci: [],
       profil: {
-        specka: "Frost", talenti: [17, 0, 34], plan: true,
-        opisBuilda: "Frost za sigurno levelanje: usporava, Frost Nova i Blizzard za AoE grind. Arcane za manu i manje resista.",
+        specka: "", talenti: [0, 0, 0], plan: true,
+        opisBuilda: "Build se puni iz igre.",
         oprema: [],
-        ciljevi: [
-          { ime: "Robe of the Archmage", slot: "Chest", kvaliteta: "epic", ikona: "inv_chest_cloth_38", wowhead: 14152, izvor: "Tailoring", gotovo: false },
-          { ime: "Magister's Crown", slot: "Head", kvaliteta: "rare", ikona: "inv_crown_02", wowhead: 16686, izvor: "Dungeon Set 1", gotovo: false },
-          { ime: "Briarwood Reed", slot: "Trinket", kvaliteta: "rare", ikona: "inv_misc_root_02", wowhead: 12930, gotovo: false },
-          { ime: "Bonecreeper Stylus", slot: "Ranged", kvaliteta: "rare", ikona: "inv_misc_bone_taurenskull_01", wowhead: 13938, gotovo: false },
-          { ime: "Eye of the Beast", slot: "Trinket", kvaliteta: "rare", ikona: "inv_jewelry_talisman_08", wowhead: 13968, izvor: "Lower Blackrock Spire", gotovo: false }
-        ],
-        biljeske: "Voda i hrana za ekipu, Polymorph na drugi target."
+        ciljevi: [],
+        biljeske: "Novi u ekipi, zamijenio Karkena."
       } },
     { igrac: "Žuga",    lik: "Nikola Roguevic",  klasa: "Rogue",   rasa: "Undead", uloga: "Melee DPS",  level: 40, foto: "assets/likovi/nikola-roguevic.jpg", oci: [[48.7, 14.2], [54.2, 14.1]],
       siroka: "assets/likovi/nikola-roguevic-wide.jpg", fokus: [48.8, 16.6], ociSiroka: [[47.7, 14.2], [50.0, 14.1]],
@@ -210,7 +201,7 @@ window.HORDE = {
       // savjeti po levelu, u profilu u bloku "Što sad"
       trikovi: [
         { od: 10, do: 30, tekst: "Seal, Judgement, pa odmah novi seal: Judgement troši seal." },
-        { od: 10, do: 40, tekst: "Blessing of Might na Pera i Žugu, Wisdom na Niksu i Karkena." },
+        { od: 10, do: 40, tekst: "Blessing of Might na Pera i Žugu, Wisdom na Niksu i Venosa." },
         { od: 10, do: 40, tekst: "Devotion Aura u dungeonu, Retribution Aura solo." },
         { od: 10, do: 60, tekst: "Lay on Hands kad healer ili ti padnete nisko; Divine Shield ruši aggro, ne koristi ga kao tank osim za wipe." }
       ],
@@ -219,7 +210,6 @@ window.HORDE = {
         { naziv: "Redemption: prvi paladin class quest na 12", od: 12, do: 14, gotovo: false },
         { naziv: "Ragefire Chasm oko 15: Hidden Enemies daje oružje", od: 14, do: 18, gotovo: false },
         { naziv: "Jedini pullaš: nauči put kroz Ragefire i Wailing Caverns", od: 10, do: 20, gotovo: false },
-        { naziv: "Bilje šalji Karkenu za Alchemy, rudu na AH", od: 10, do: 40, gotovo: false },
         { naziv: "Seal of Command na 22 i spori dvoručnjak, 3.3 ili sporiji", od: 20, do: 24, gotovo: false },
         { naziv: "Wolfsbane class quest iz The Sepulchera prije Deadminesa, BFD-a i SFK-a", od: 20, do: 30, gotovo: false },
         { naziv: "Skupljaj tank opremu (štit, Stamina) za drugi spec", od: 30, do: 40, gotovo: false },
@@ -803,8 +793,6 @@ window.HORDE = {
     duguje: [
       { tko: "Niksa", kome: "Žuga", sto: "Koža za Leatherworking", kad: "stalno" },
       { tko: "Žuga", kome: "Svi", sto: "Armor kitovi; Devilsaur set za Pera i sebe", kad: "od 10" },
-      { tko: "Dex", kome: "Karken", sto: "Bilje za Alchemy", kad: "stalno" },
-      { tko: "Karken", kome: "Svi", sto: "Healing i Mana potioni", kad: "stalno" },
       { tko: "Pero, Niksa, Dex", kome: "AH ili spremi", sto: "Ruda i barovi (nitko još nema Engineering ni Blacksmithing)", kad: "stalno" }
     ],
     ciljevi: [
