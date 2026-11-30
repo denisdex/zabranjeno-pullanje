@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-30T20:40:16Z",
+ "azurirano": "2026-11-30T22:39:51Z",
  "likovi": {
   "Saman Saulic": {
    "level": 57,
@@ -3697,9 +3697,9 @@
   },
   "Venos Xx": {
    "level": 55,
-   "xp": 11336,
+   "xp": 118199,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-30T13:45:36Z",
+   "zadnjiLogin": "2026-11-30T21:16:11Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -3978,11 +3978,11 @@
     "spi": 107,
     "armor": 1251,
     "ap": 294,
-    "spellPower": 8,
+    "spellPower": 24,
     "crit": 4.56,
     "spellCrit": 8.04,
     "rangedCrit": 4.5,
-    "dodge": 13.74,
+    "dodge": 13.82,
     "parry": 0.0,
     "block": 0.0,
     "dps": 68.8
@@ -3991,13 +3991,13 @@
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 11160,
+     "vrijednost": 11708,
      "max": 12000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5335,
+     "vrijednost": 5726,
      "max": 12000
     },
     {
@@ -4009,31 +4009,31 @@
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4025,
+     "vrijednost": 4498,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 2118,
+     "vrijednost": 2256,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 2074,
+     "vrijednost": 2162,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 1344,
+     "vrijednost": 1469,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Honored",
-     "vrijednost": 907,
+     "vrijednost": 994,
      "max": 12000
     }
    ],
@@ -4041,17 +4041,17 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 100
+     "n": 107
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 146
+     "n": 147
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 100,
+     "n": 101,
      "opis": "Heavy Mageweave Bandage"
     },
     {
@@ -4072,17 +4072,17 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 463
+     "n": 466
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 201
+     "n": 206
     },
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Reputation",
@@ -4092,7 +4092,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 20
+     "n": 22
     },
     {
      "kat": "Gear",
@@ -4182,17 +4182,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10191
+     "n": 10289
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8503
+     "n": 8582
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 10139
+     "n": 10237
     },
     {
      "kat": "Creatures",
@@ -4202,7 +4202,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5867,
+     "n": 5868,
      "opis": "Humanoid"
     },
     {
@@ -4213,23 +4213,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5126
+     "n": 5216
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4381
+     "n": 4471
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2512,
+     "n": 2602,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 100
+     "n": 102
     },
     {
      "kat": "Dungeons and Raids",
@@ -4254,7 +4254,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Resurrection",
@@ -4269,7 +4269,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 697
+     "n": 721
     },
     {
      "kat": "Quests",
@@ -4279,7 +4279,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 26
+     "n": 29
     },
     {
      "kat": "Skills",
@@ -4339,7 +4339,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 238
+     "n": 239
     },
     {
      "kat": "Professions",
@@ -4354,7 +4354,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 224
+     "n": 232
     },
     {
      "kat": "Travel",
@@ -4364,7 +4364,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 67
+     "n": 69
     },
     {
      "kat": "Social",
@@ -4381,33 +4381,37 @@
     "uLogu": [
      "... and a Batch of Ooze",
      "Yuka Screwspigot",
-     "Spectral Iron Ore",
+     "The Dark Crystal",
      "Jammal'an the Prophet",
      "Hol'anyee's Big Book of Big Lizards",
-     "Marvon's Workshop",
-     "The Mighty U'cha",
-     "Lost!",
+     "Sister Pamela",
+     "Trouble in Winterspring!",
      "Lost Thunderbrew Recipe",
-     "Un'Goro Soil",
-     "Stealing Knowledge",
+     "A Strange One",
+     "Winterfall Activity",
+     "The Champion of the Banshee Queen",
      "A Sample of Slime...",
-     "Seeping Corruption",
-     "Chasing A-Me 01",
+     "Shroud of the Winter Wilds",
+     "A Better Ingredient",
      "Unstable Magic",
+     "Essence of Seeping Slimes",
+     "Duke Nicholas Zverenhoff",
+     "Are We There, Yeti?",
      "The Strength of Corruption",
+     "Zapper Fuel",
      "Into the Depths",
+     "Ursius of the Shardtooth",
      "The God Hakkar",
      "It's a Secret to Everybody",
-     "Toxic Test",
-     "Pawn Captures Queen",
+     "The Everlook Report",
      "Fragment of the Firelands",
      "Secret of the Circle",
      "A Plague Upon Thee",
      "Blackmaw Magic",
-     "Volcanic Activity",
+     "Luck Be With You",
      "The New Springs"
     ],
-    "zavrseno": 792
+    "zavrseno": 816
    },
    "mountovi": [
     "White Kodo"
@@ -4422,10 +4426,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg",
-   "azurirano": "2026-11-30T14:40:35Z"
+   "azurirano": "2026-11-30T22:39:51Z"
   }
  },
- "provjereno": "2026-11-30T20:40:16Z",
+ "provjereno": "2026-11-30T22:39:51Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4484,7 +4488,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T13:45:36Z",
+    "zadnjiLogin": "2026-11-30T21:16:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -4495,7 +4499,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-29T21:49:54Z",
+    "zadnjiLogin": "2026-11-30T20:59:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/176/12362928-avatar.jpg"
    },
    {
@@ -4506,7 +4510,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T13:39:17Z",
+    "zadnjiLogin": "2026-11-30T21:56:03Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/15576678-avatar.jpg"
    },
    {
@@ -5799,6 +5803,11 @@
     "2026-11-30T14:40:35Z",
     55,
     11336
+   ],
+   [
+    "2026-11-30T22:39:51Z",
+    55,
+    118199
    ]
   ]
  }
