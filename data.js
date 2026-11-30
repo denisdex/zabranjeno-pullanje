@@ -84,7 +84,7 @@ window.HORDE = {
   // imena: gdje se govori o ljudima piše igrac (Pero, Niksa, Venos, Žuga, Dex); lik samo kao naslov kartice/profila i u kontekstu igre
   igraci: [
     { igrac: "Niksa",   lik: "Saman Saulic",    klasa: "Shaman",  rasa: "Orc",    uloga: "Healer",     level: 45, foto: "assets/likovi/saman-saulic.jpg",
-      siroka: "assets/likovi/saman-saulic-wide.jpg", fokus: [50.3, 18],
+      siroka: "assets/likovi/saman-saulic-wide.jpg", fokus: [50, 23],
       // savjeti po levelu, u profilu u bloku "Što sad"
       trikovi: [
         { od: 10, do: 30, tekst: "Lightning Shield prije pulla, Earth Shock prekida castere (geomancere, shamane)." },
@@ -117,7 +117,7 @@ window.HORDE = {
         biljeske: "Healer grupe. Kad kaže mana, svi stanu."
       } },
     { igrac: "Pero",    lik: "Melee Kitic",      klasa: "Warrior", rasa: "Orc",    uloga: "Melee DPS",  level: 36, foto: "assets/likovi/melee-kitic.jpg", boja: "#D9853B",
-      siroka: "assets/likovi/melee-kitic-wide.jpg", fokus: [50.3, 28.8],
+      siroka: "assets/likovi/melee-kitic-wide.jpg", fokus: [49.5, 33],
       // savjeti po levelu, u profilu u bloku "Što sad"
       trikovi: [
         { od: 10, do: 30, tekst: "Charge, Rend, pa Heroic Strike samo kad imaš viška Ragea." },
@@ -150,7 +150,8 @@ window.HORDE = {
         ],
         biljeske: "Kao DPS ne pulla. Kad Dex nije tu, Warrior je rezervni tank."
       } },
-    { igrac: "Venos", lik: "Venos Xx", klasa: "Druid", rasa: "Tauren", uloga: "Melee DPS", level: 54, foto: null,
+    { igrac: "Venos", lik: "Venos Xx", klasa: "Druid", rasa: "Tauren", uloga: "Melee DPS", level: 54, foto: "assets/likovi/venos-xx.jpg",
+      siroka: "assets/likovi/venos-xx-wide.jpg", fokus: [50, 28],
       // u ekipi od 30. 11. 2026. umjesto Karkena; level, talenti, oprema i profesije dolaze iz igre (data/likovi.json)
       trikovi: [
         { od: 40, do: 60, tekst: "Innervate na Niksu kad heal ostane bez mane, Rebirth na onoga tko je pao bitan." },
@@ -164,8 +165,8 @@ window.HORDE = {
         ciljevi: [],
         biljeske: "Novi u ekipi, zamijenio Karkena."
       } },
-    { igrac: "Žuga",    lik: "Nikola Roguevic",  klasa: "Rogue",   rasa: "Undead", uloga: "Melee DPS",  level: 40, foto: "assets/likovi/nikola-roguevic.jpg", oci: [[48.7, 14.2], [54.2, 14.1]],
-      siroka: "assets/likovi/nikola-roguevic-wide.jpg", fokus: [48.8, 16.6], ociSiroka: [[47.7, 14.2], [50.0, 14.1]],
+    { igrac: "Žuga",    lik: "Nikola Roguevic",  klasa: "Rogue",   rasa: "Undead", uloga: "Melee DPS",  level: 40, foto: "assets/likovi/nikola-roguevic.jpg",
+      siroka: "assets/likovi/nikola-roguevic-wide.jpg", fokus: [47, 15.5],
       // savjeti po levelu, u profilu u bloku "Što sad"
       trikovi: [
         { od: 10, do: 30, tekst: "Sinister Strike do 4–5 combo pointa, pa Slice and Dice na dužim borbama, Eviscerate na kraju." },
@@ -196,8 +197,8 @@ window.HORDE = {
         ],
         biljeske: "Sap na drugi target prije pulla, kad Dex kaže."
       } },
-    { igrac: "Dex",     lik: "Arsen Deadic",     klasa: "Paladin", rasa: "Undead", uloga: "Tank",       level: 33, foto: "assets/likovi/arsen-deadic.jpg", oci: [[57.4, 18.5], [61.4, 19.0]],
-      siroka: "assets/likovi/arsen-deadic-wide.jpg", fokus: [54.2, 20.1], ociSiroka: [[54.4, 18.6], [56.1, 19.0]],
+    { igrac: "Dex",     lik: "Arsen Deadic",     klasa: "Paladin", rasa: "Undead", uloga: "Tank",       level: 33, foto: "assets/likovi/arsen-deadic.jpg",
+      siroka: "assets/likovi/arsen-deadic-wide.jpg", fokus: [49, 28],
       // savjeti po levelu, u profilu u bloku "Što sad"
       trikovi: [
         { od: 10, do: 30, tekst: "Seal, Judgement, pa odmah novi seal: Judgement troši seal." },
