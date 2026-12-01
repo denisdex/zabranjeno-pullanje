@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-01T14:44:25Z",
+ "azurirano": "2026-12-01T16:44:45Z",
  "likovi": {
   "Saman Saulic": {
    "level": 58,
@@ -947,13 +947,13 @@
    "azurirano": "2026-12-01T14:44:25Z"
   },
   "Melee Kitic": {
-   "level": 49,
-   "xp": 101905,
+   "level": 50,
+   "xp": 35954,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-01T12:54:52Z",
+   "zadnjiLogin": "2026-12-01T16:03:20Z",
    "izvor": "Blizzard API",
    "talenti": [
-    2,
+    3,
     38,
     0
    ],
@@ -967,9 +967,9 @@
     },
     {
      "ime": "Improved Rend",
-     "rang": 1,
+     "rang": 2,
      "stablo": "Arms",
-     "opis": "Increases the Bleed damage done by your Rend ability by 12%."
+     "opis": "Increases the Bleed damage done by your Rend ability by 23%."
     },
     {
      "ime": "Cruelty",
@@ -1180,7 +1180,7 @@
    "profesije": [
     {
      "name": "Mining",
-     "skill": 236,
+     "skill": 237,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -1210,48 +1210,48 @@
     }
    ],
    "statovi": {
-    "hp": 2099,
+    "hp": 2169,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 203,
-    "agi": 149,
-    "sta": 125,
+    "str": 205,
+    "agi": 150,
+    "sta": 127,
     "int": 25,
     "spi": 42,
-    "armor": 2887,
-    "ap": 609,
+    "armor": 2889,
+    "ap": 616,
     "spellPower": 0,
-    "crit": 14.73,
+    "crit": 14.57,
     "spellCrit": 0.5,
-    "rangedCrit": 1.37,
-    "dodge": 9.19,
-    "parry": 5.88,
-    "block": 4.88,
-    "dps": 80.2
+    "rangedCrit": 1.01,
+    "dodge": 8.87,
+    "parry": 5.72,
+    "block": 4.72,
+    "dps": 80.7
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 9662,
+     "vrijednost": 10237,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 6003,
+     "vrijednost": 6147,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 3362,
+     "vrijednost": 3506,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 2155,
+     "vrijednost": 2298,
      "max": 12000
     },
     {
@@ -1288,7 +1288,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 145
+     "n": 147
     },
     {
      "kat": "Consumables",
@@ -1299,7 +1299,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 38
+     "n": 41
     },
     {
      "kat": "Consumables",
@@ -1309,7 +1309,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 93
+     "n": 99
     },
     {
      "kat": "Consumables",
@@ -1369,7 +1369,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 33
+     "n": 35
     },
     {
      "kat": "Dungeons & Raids",
@@ -1390,6 +1390,11 @@
      "kat": "Boss Kills",
      "ime": "Rath'mael Kills (Ruins of Lordaeron)",
      "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Blazeroar Kills (Alcaz Prison)",
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -1439,17 +1444,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10261
+     "n": 10437
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8360
+     "n": 8534
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 10171
+     "n": 10347
     },
     {
      "kat": "Creatures",
@@ -1459,7 +1464,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5940,
+     "n": 6096,
      "opis": "Humanoid"
     },
     {
@@ -1486,23 +1491,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5284
+     "n": 5360
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 3956
+     "n": 3971
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2133,
+     "n": 2148,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 96
+     "n": 97
     },
     {
      "kat": "Dungeons and Raids",
@@ -1552,7 +1557,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 561
+     "n": 570
     },
     {
      "kat": "Quests",
@@ -1632,7 +1637,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 235
+     "n": 237
     },
     {
      "kat": "Professions",
@@ -1642,12 +1647,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 132
+     "n": 135
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 71
+     "n": 73
     },
     {
      "kat": "Social",
@@ -1660,7 +1665,9 @@
      "Vengeance on the Northspring",
      "Solution to Doom",
      "Satyr Hooves",
+     "Blood Red Bandanas",
      "Necklace Recovery",
+     "Thrall Needs to Know",
      "Reclaimed Treasures",
      "Rescue OOX-22/FE!",
      "The Ancient Egg",
@@ -1669,6 +1676,7 @@
      "Improved Quality",
      "The Strength of Corruption",
      "Testing the Vessel",
+     "Into the Depths",
      "Power Stones",
      "Summoning Shadra",
      "Shady Saltseers",
@@ -1676,14 +1684,15 @@
      "Dark Heart",
      "The Grave Knight",
      "Fragment of the Firelands",
-     "The Stone Circle",
+     "More Valuable Than Gold",
      "Natural Materials",
+     "Secret of the Circle",
      "The Battle Plans",
      "Perfect Yeti Hide",
      "Shadowshard Fragments",
      "Volcanic Activity"
     ],
-    "zavrseno": 626
+    "zavrseno": 635
    },
    "mountovi": [
     "Brown Wolf"
@@ -1695,7 +1704,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-01T14:44:25Z"
+   "azurirano": "2026-12-01T16:44:45Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -2203,9 +2212,9 @@
   },
   "Nikola Roguevic": {
    "level": 54,
-   "xp": 30091,
+   "xp": 63190,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-01T10:21:20Z",
+   "zadnjiLogin": "2026-12-01T16:25:54Z",
    "izvor": "Blizzard API",
    "talenti": [
     10,
@@ -2326,24 +2335,24 @@
    "oprema": [
     {
      "slot": "Head",
-     "ime": "Undercity Reservist's Cap",
+     "ime": "Potent Helmet of Power",
      "kvaliteta": "uncommon",
-     "wowhead": 20643,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133117.jpg"
+     "wowhead": 15175,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg"
     },
     {
      "slot": "Neck",
-     "ime": "Woven Ivy Necklace",
+     "ime": "Sentimental Locket",
      "kvaliteta": "rare",
-     "wowhead": 19159,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134196.jpg"
+     "wowhead": 276740,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133300.jpg"
     },
     {
      "slot": "Shoulder",
-     "ime": "Wolf Rider's Shoulder Pads of Power",
-     "kvaliteta": "uncommon",
-     "wowhead": 15375,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg"
+     "ime": "Defias Enforcer's Shoulderpads",
+     "kvaliteta": "rare",
+     "wowhead": 276741,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
     },
     {
      "slot": "Chest",
@@ -2480,24 +2489,24 @@
     }
    ],
    "statovi": {
-    "hp": 2526,
+    "hp": 2456,
     "resurs": 100,
     "resursIme": "Energy",
-    "str": 98,
-    "agi": 232,
-    "sta": 146,
+    "str": 89,
+    "agi": 212,
+    "sta": 139,
     "int": 31,
     "spi": 61,
-    "armor": 1350,
-    "ap": 512,
+    "armor": 1343,
+    "ap": 529,
     "spellPower": 8,
-    "crit": 9.47,
-    "spellCrit": 5.5,
-    "rangedCrit": 7.87,
-    "dodge": 18.87,
-    "parry": 10.68,
+    "crit": 9.27,
+    "spellCrit": 6.0,
+    "rangedCrit": 7.79,
+    "dodge": 17.34,
+    "parry": 10.72,
     "block": 0.0,
-    "dps": 71.8
+    "dps": 73.0
    },
    "reputacije": [
     {
@@ -2553,23 +2562,23 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 98
+     "n": 101
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 96
+     "n": 98
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 57,
+     "n": 59,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 67
+     "n": 68
     },
     {
      "kat": "Consumables",
@@ -2584,7 +2593,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 142
+     "n": 146
     },
     {
      "kat": "Reputation",
@@ -2629,7 +2638,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 43
+     "n": 46
     },
     {
      "kat": "Dungeons & Raids",
@@ -2659,7 +2668,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Blazeroar Kills (Alcaz Prison)",
-     "n": 2
+     "n": 5
     },
     {
      "kat": "Boss Kills",
@@ -2719,17 +2728,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 13306
+     "n": 13559
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10285
+     "n": 10534
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13193
+     "n": 13446
     },
     {
      "kat": "Creatures",
@@ -2739,7 +2748,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7386,
+     "n": 7596,
      "opis": "Humanoid"
     },
     {
@@ -2766,12 +2775,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6977
+     "n": 7056
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5097
+     "n": 5109
     },
     {
      "kat": "Killing Blows",
@@ -2782,17 +2791,17 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 53
+     "n": 55
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 17
+     "n": 19
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 11
+     "n": 13
     },
     {
      "kat": "Dungeons and Raids",
@@ -2803,6 +2812,11 @@
      "kat": "World",
      "ime": "Deaths from falling",
      "n": 5
+    },
+    {
+     "kat": "Resurrection",
+     "ime": "Resurrected by priests",
+     "n": 1
     },
     {
      "kat": "Resurrection",
@@ -2817,17 +2831,17 @@
     {
      "kat": "Resurrection",
      "ime": "Redeemed by paladins",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 734
+     "n": 735
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 38.63157894736842
+     "n": 36.75
     },
     {
      "kat": "Quests",
@@ -2907,7 +2921,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 229
+     "n": 231
     },
     {
      "kat": "Travel",
@@ -2917,7 +2931,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 48
+     "n": 49
     },
     {
      "kat": "Social",
@@ -2933,13 +2947,13 @@
    "questovi": {
     "uLogu": [
      "Jammal'an the Prophet",
-     "Marvon's Workshop",
      "The Spider God",
      "Lost Thunderbrew Recipe",
      "KILL ON SIGHT: Dark Iron Dwarves",
      "Chasing A-Me 01",
      "Unstable Magic",
      "Summoning the Princess",
+     "Zapper Fuel",
      "Disharmony of Flame",
      "The God Hakkar",
      "It's a Secret to Everybody",
@@ -2947,9 +2961,10 @@
      "Fragment of the Firelands",
      "A Simple Request",
      "More Valuable Than Gold",
+     "Volcanic Activity",
      "The New Springs"
     ],
-    "zavrseno": 818
+    "zavrseno": 819
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -2968,7 +2983,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-01T10:43:50Z"
+   "azurirano": "2026-12-01T16:44:45Z"
   },
   "Arsen Deadic": {
    "level": 48,
@@ -3713,9 +3728,9 @@
   },
   "Venos Xx": {
    "level": 56,
-   "xp": 14483,
+   "xp": 51135,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-01T12:44:28Z",
+   "zadnjiLogin": "2026-12-01T16:06:59Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -3917,10 +3932,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Carrot on a Stick",
-     "kvaliteta": "uncommon",
-     "wowhead": 11122,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
+     "ime": "Seed of Renewal",
+     "kvaliteta": "rare",
+     "wowhead": 219326,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/236155.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -3998,7 +4013,7 @@
     "crit": 4.5,
     "spellCrit": 8.05,
     "rangedCrit": 4.5,
-    "dodge": 13.67,
+    "dodge": 13.71,
     "parry": 0.0,
     "block": 0.0,
     "dps": 70.3
@@ -4007,13 +4022,13 @@
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 11708,
+     "vrijednost": 11711,
      "max": 12000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5726,
+     "vrijednost": 5728,
      "max": 12000
     },
     {
@@ -4025,31 +4040,31 @@
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4498,
+     "vrijednost": 4501,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 2343,
+     "vrijednost": 2443,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 2249,
+     "vrijednost": 2349,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 1556,
+     "vrijednost": 1656,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Honored",
-     "vrijednost": 1082,
+     "vrijednost": 1182,
      "max": 12000
     }
    ],
@@ -4088,17 +4103,17 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 470
+     "n": 474
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 215
+     "n": 217
     },
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 10
+     "n": 11
     },
     {
      "kat": "Reputation",
@@ -4198,17 +4213,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10395
+     "n": 10488
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8688
+     "n": 8781
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 10343
+     "n": 10436
     },
     {
      "kat": "Creatures",
@@ -4218,7 +4233,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5931,
+     "n": 5971,
      "opis": "Humanoid"
     },
     {
@@ -4229,17 +4244,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5331
+     "n": 5375
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4586
+     "n": 4630
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2717,
+     "n": 2761,
      "opis": "Kalimdor"
     },
     {
@@ -4285,7 +4300,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 727
+     "n": 733
     },
     {
      "kat": "Quests",
@@ -4370,7 +4385,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 232
+     "n": 233
     },
     {
      "kat": "Travel",
@@ -4380,7 +4395,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 69
+     "n": 70
     },
     {
      "kat": "Social",
@@ -4399,16 +4414,15 @@
      "... and a Batch of Ooze",
      "Yuka Screwspigot",
      "The Dark Crystal",
+     "Halt the Hail",
      "Jammal'an the Prophet",
      "Hol'anyee's Big Book of Big Lizards",
      "Sister Pamela",
      "Winterfall Ritual Totem",
      "Lost Thunderbrew Recipe",
-     "A Strange One",
      "Winterfall Activity",
      "The Champion of the Banshee Queen",
      "A Sample of Slime...",
-     "Winterfall Firewater",
      "The Videre Elixir",
      "A Better Ingredient",
      "Unstable Magic",
@@ -4426,9 +4440,10 @@
      "A Plague Upon Thee",
      "Blackmaw Magic",
      "Strange Sources",
-     "Luck Be With You"
+     "Luck Be With You",
+     "Toxic Horrors"
     ],
-    "zavrseno": 822
+    "zavrseno": 828
    },
    "mountovi": [
     "White Kodo"
@@ -4443,10 +4458,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-01T12:44:09Z"
+   "azurirano": "2026-12-01T16:44:45Z"
   }
  },
- "provjereno": "2026-12-01T14:44:25Z",
+ "provjereno": "2026-12-01T16:44:45Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4472,18 +4487,18 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T10:21:20Z",
+    "zadnjiLogin": "2026-12-01T16:25:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg"
    },
    {
     "ime": "Melee Kitic",
-    "level": 49,
+    "level": 50,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T12:54:52Z",
+    "zadnjiLogin": "2026-12-01T16:03:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/8412878-avatar.jpg"
    },
    {
@@ -4505,7 +4520,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T12:44:28Z",
+    "zadnjiLogin": "2026-12-01T16:06:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -4527,18 +4542,18 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T00:51:33Z",
+    "zadnjiLogin": "2026-12-01T15:25:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/15576678-avatar.jpg"
    },
    {
     "ime": "Mate Bullic",
-    "level": 33,
+    "level": 34,
     "klasa": "Shaman",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T14:26:12Z",
+    "zadnjiLogin": "2026-12-01T15:50:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/33/21412897-avatar.jpg"
    },
    {
@@ -5237,6 +5252,11 @@
     "2026-12-01T14:44:25Z",
     49,
     101905
+   ],
+   [
+    "2026-12-01T16:44:45Z",
+    50,
+    35954
    ]
   ],
   "Janica Frostelich": [
@@ -5586,6 +5606,11 @@
     "2026-12-01T04:43:22Z",
     54,
     30091
+   ],
+   [
+    "2026-12-01T16:44:45Z",
+    54,
+    63190
    ]
   ],
   "Arsen Deadic": [
@@ -5870,6 +5895,11 @@
     "2026-12-01T12:44:09Z",
     56,
     14483
+   ],
+   [
+    "2026-12-01T16:44:45Z",
+    56,
+    51135
    ]
   ]
  }
