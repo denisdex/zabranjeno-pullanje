@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-01T18:45:01Z",
+ "azurirano": "2026-12-01T20:44:38Z",
  "likovi": {
   "Saman Saulic": {
    "level": 58,
@@ -3742,9 +3742,9 @@
   },
   "Venos Xx": {
    "level": 56,
-   "xp": 65054,
+   "xp": 95085,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-01T18:12:19Z",
+   "zadnjiLogin": "2026-12-01T19:43:19Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -3924,10 +3924,10 @@
     },
     {
      "slot": "Hands",
-     "ime": "Jangdor's Handcrafted Gloves",
+     "ime": "Gloves of the Pathfinder",
      "kvaliteta": "uncommon",
-     "wowhead": 9632,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg",
+     "wowhead": 21319,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg",
      "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
@@ -3946,10 +3946,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Seed of Renewal",
-     "kvaliteta": "rare",
-     "wowhead": 219326,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/236155.jpg"
+     "ime": "Carrot on a Stick",
+     "kvaliteta": "uncommon",
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -3983,7 +3983,7 @@
    "profesije": [
     {
      "name": "Leatherworking",
-     "skill": 239,
+     "skill": 240,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -4016,33 +4016,33 @@
     "hp": 2498,
     "resurs": 2329,
     "resursIme": "Mana",
-    "str": 148,
-    "agi": 167,
+    "str": 151,
+    "agi": 170,
     "sta": 126,
     "int": 96,
     "spi": 109,
-    "armor": 1253,
-    "ap": 296,
-    "spellPower": 24,
-    "crit": 4.5,
+    "armor": 1277,
+    "ap": 302,
+    "spellPower": 8,
+    "crit": 4.62,
     "spellCrit": 8.05,
     "rangedCrit": 4.5,
-    "dodge": 13.71,
+    "dodge": 13.92,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 70.3
+    "dps": 70.8
    },
    "reputacije": [
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 11711,
+     "vrijednost": 11811,
      "max": 12000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5728,
+     "vrijednost": 5753,
      "max": 12000
     },
     {
@@ -4054,31 +4054,31 @@
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4501,
+     "vrijednost": 4526,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 2481,
+     "vrijednost": 2556,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 2387,
+     "vrijednost": 2462,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 1694,
+     "vrijednost": 1769,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Honored",
-     "vrijednost": 1219,
+     "vrijednost": 1294,
      "max": 12000
     }
    ],
@@ -4086,7 +4086,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 108
+     "n": 109
     },
     {
      "kat": "Consumables",
@@ -4102,12 +4102,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 75
+     "n": 77
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 48
+     "n": 49
     },
     {
      "kat": "Consumables",
@@ -4117,17 +4117,17 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 474
+     "n": 476
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 218
+     "n": 221
     },
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 11
+     "n": 12
     },
     {
      "kat": "Reputation",
@@ -4227,17 +4227,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10502
+     "n": 10527
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8795
+     "n": 8819
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 10450
+     "n": 10475
     },
     {
      "kat": "Creatures",
@@ -4247,7 +4247,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 5977,
+     "n": 5995,
      "opis": "Humanoid"
     },
     {
@@ -4258,23 +4258,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5389
+     "n": 5412
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4644
+     "n": 4667
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2775,
+     "n": 2798,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 104
+     "n": 105
     },
     {
      "kat": "Dungeons and Raids",
@@ -4314,7 +4314,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 734
+     "n": 738
     },
     {
      "kat": "Quests",
@@ -4384,12 +4384,12 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 239
+     "n": 240
     },
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 176
+     "n": 178
     },
     {
      "kat": "Professions",
@@ -4399,7 +4399,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 233
+     "n": 235
     },
     {
      "kat": "Travel",
@@ -4409,7 +4409,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 70
+     "n": 71
     },
     {
      "kat": "Social",
@@ -4424,7 +4424,6 @@
    ],
    "questovi": {
     "uLogu": [
-     "Shroud of the Winter Wilds",
      "... and a Batch of Ooze",
      "Yuka Screwspigot",
      "The Dark Crystal",
@@ -4434,8 +4433,8 @@
      "Hol'anyee's Big Book of Big Lizards",
      "Sister Pamela",
      "Winterfall Ritual Totem",
+     "Winterfall Runners",
      "Lost Thunderbrew Recipe",
-     "Winterfall Activity",
      "The Champion of the Banshee Queen",
      "A Sample of Slime...",
      "The Videre Elixir",
@@ -4446,18 +4445,16 @@
      "The Strength of Corruption",
      "Zapper Fuel",
      "Into the Depths",
-     "Ursius of the Shardtooth",
+     "Brumeran of the Chillwind",
      "The God Hakkar",
-     "The Everlook Report",
      "Fragment of the Firelands",
      "Secret of the Circle",
      "A Plague Upon Thee",
      "Blackmaw Magic",
      "Strange Sources",
-     "Luck Be With You",
-     "Toxic Horrors"
+     "Luck Be With You"
     ],
-    "zavrseno": 829
+    "zavrseno": 833
    },
    "mountovi": [
     "White Kodo"
@@ -4472,10 +4469,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-01T18:45:01Z"
+   "azurirano": "2026-12-01T20:44:38Z"
   }
  },
- "provjereno": "2026-12-01T18:45:01Z",
+ "provjereno": "2026-12-01T20:44:38Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4534,7 +4531,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T18:12:19Z",
+    "zadnjiLogin": "2026-12-01T19:43:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -5929,6 +5926,11 @@
     "2026-12-01T18:45:01Z",
     56,
     65054
+   ],
+   [
+    "2026-12-01T20:44:38Z",
+    56,
+    95085
    ]
   ]
  }
