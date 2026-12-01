@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-01T04:43:22Z",
+ "azurirano": "2026-12-01T10:43:50Z",
  "likovi": {
   "Saman Saulic": {
    "level": 57,
-   "xp": 71958,
+   "xp": 118634,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-11-30T19:27:38Z",
+   "zadnjiLogin": "2026-12-01T10:35:24Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -299,39 +299,39 @@
     "int": 119,
     "spi": 97,
     "armor": 3698,
-    "ap": 1364,
-    "spellPower": 109,
-    "crit": 10.06,
+    "ap": 1336,
+    "spellPower": 93,
+    "crit": 10.26,
     "spellCrit": 9.94,
     "rangedCrit": 5.5,
-    "dodge": 6.96,
-    "parry": 4.8,
-    "block": 4.8,
-    "dps": 133.3
+    "dodge": 7.04,
+    "parry": 4.88,
+    "block": 4.88,
+    "dps": 131.3
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 440,
+     "vrijednost": 465,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 7936,
+     "vrijednost": 7961,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 5693,
+     "vrijednost": 5793,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 3222,
+     "vrijednost": 3247,
      "max": 12000
     },
     {
@@ -363,7 +363,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 208
+     "n": 209
     },
     {
      "kat": "Consumables",
@@ -383,12 +383,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 721
+     "n": 734
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 178
+     "n": 182
     },
     {
      "kat": "Reputation",
@@ -578,17 +578,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15597
+     "n": 15648
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11346
+     "n": 11397
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15234
+     "n": 15285
     },
     {
      "kat": "Creatures",
@@ -598,7 +598,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7623,
+     "n": 7624,
      "opis": "Humanoid"
     },
     {
@@ -656,17 +656,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6771
+     "n": 6821
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5284
+     "n": 5334
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2809,
+     "n": 2858,
      "opis": "Kalimdor"
     },
     {
@@ -698,7 +698,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 194
+     "n": 195
     },
     {
      "kat": "Battlegrounds",
@@ -748,7 +748,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 7
+     "n": 8
     },
     {
      "kat": "World",
@@ -783,17 +783,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 798
+     "n": 804
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 72.54545454545455
+     "n": 67
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 106
+     "n": 107
     },
     {
      "kat": "Skills",
@@ -868,12 +868,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 349
+     "n": 354
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 52
+     "n": 53
     },
     {
      "kat": "Social",
@@ -896,6 +896,7 @@
      "Celastrus the Bitter",
      "Winterfall Ritual Totem",
      "Desert Recipe",
+     "Noggle's Lost Satchel",
      "Dark Iron Legacy",
      "The Twilight Mystery",
      "Lost Thunderbrew Recipe",
@@ -904,31 +905,31 @@
      "Crystalline Elements",
      "KILL ON SIGHT: Dark Iron Dwarves",
      "Essence of Seeping Slimes",
-     "Disharmony of Flame",
      "Operative Bijou",
      "The Scent of Lar'korwi",
      "The Darkstone Tablet",
      "The Pack Mistress",
+     "Disharmony of Fire",
      "Shy-Rotam",
-     "Noggle's Last Hope",
-     "Stepping Up Security",
+     "The Key to Freedom",
      "The Rise of the Machines",
      "Elven Legends",
+     "The Last Element",
      "The Spirits of Southwind",
      "WANTED: Deathclasp, Terror of the Sands",
      "Fragment of the Firelands",
      "More Valuable Than Gold",
      "Rubble Rummage",
-     "Rot and Regret",
      "Blackmaw Magic",
      "Lethtendris's Web",
      "Threat of the Winterfall",
      "The Heart of the Mountain",
      "For Great Honor",
      "It's Dangerous to Go Alone",
-     "Toxic Horrors"
+     "Toxic Horrors",
+     "Warlord's Command"
     ],
-    "zavrseno": 917
+    "zavrseno": 923
    },
    "mountovi": [
     "Black Wolf",
@@ -944,7 +945,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg",
-   "azurirano": "2026-11-30T20:40:16Z"
+   "azurirano": "2026-12-01T10:43:50Z"
   },
   "Melee Kitic": {
    "level": 49,
@@ -2202,7 +2203,7 @@
    "level": 54,
    "xp": 30091,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-01T04:22:56Z",
+   "zadnjiLogin": "2026-12-01T10:21:20Z",
    "izvor": "Blizzard API",
    "talenti": [
     10,
@@ -2965,7 +2966,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-01T04:43:22Z"
+   "azurirano": "2026-12-01T10:43:50Z"
   },
   "Arsen Deadic": {
    "level": 47,
@@ -4435,7 +4436,7 @@
    "azurirano": "2026-11-30T22:39:51Z"
   }
  },
- "provjereno": "2026-12-01T08:44:11Z",
+ "provjereno": "2026-12-01T10:43:50Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4450,7 +4451,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-11-30T19:27:38Z",
+    "zadnjiLogin": "2026-12-01T10:35:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg"
    },
    {
@@ -4461,7 +4462,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T04:22:56Z",
+    "zadnjiLogin": "2026-12-01T10:21:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/3387662-avatar.jpg"
    },
    {
@@ -4859,6 +4860,11 @@
     "2026-11-30T20:40:16Z",
     57,
     71958
+   ],
+   [
+    "2026-12-01T10:43:50Z",
+    57,
+    118634
    ]
   ],
   "Melee Kitic": [
