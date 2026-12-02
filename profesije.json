@@ -33,7 +33,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 241,
+          "skill": 246,
           "phase": "stalno"
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 50
+          "skill": 300
         }
       ]
     },
@@ -169,7 +169,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 162,
+          "skill": 164,
           "phase": "stalno"
         },
         {
@@ -1790,6 +1790,24 @@
       "character": "paladin",
       "profession": "Mining",
       "skill": 162
+    },
+    {
+      "date": "2026-12-02",
+      "character": "warrior",
+      "profession": "Mining",
+      "skill": 246
+    },
+    {
+      "date": "2026-12-02",
+      "character": "shaman",
+      "profession": "First Aid",
+      "skill": 300
+    },
+    {
+      "date": "2026-12-02",
+      "character": "paladin",
+      "profession": "Mining",
+      "skill": 164
     }
   ],
   "flows": [
