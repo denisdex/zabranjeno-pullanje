@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-02T18:44:31Z",
+ "azurirano": "2026-12-02T20:44:51Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3730,9 +3730,9 @@
   },
   "Venos Xx": {
    "level": 57,
-   "xp": 43595,
+   "xp": 98261,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-02T13:37:38Z",
+   "zadnjiLogin": "2026-12-02T18:48:11Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4015,7 +4015,7 @@
     "crit": 4.5,
     "spellCrit": 8.04,
     "rangedCrit": 4.5,
-    "dodge": 13.76,
+    "dodge": 13.8,
     "parry": 0.0,
     "block": 0.0,
     "dps": 72.3
@@ -4090,7 +4090,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 77
+     "n": 78
     },
     {
      "kat": "Consumables",
@@ -4105,12 +4105,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 480
+     "n": 484
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 227
+     "n": 230
     },
     {
      "kat": "Reputation",
@@ -4220,17 +4220,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10599
+     "n": 10654
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 8888
+     "n": 8931
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 10547
+     "n": 10602
     },
     {
      "kat": "Creatures",
@@ -4251,17 +4251,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5456
+     "n": 5508
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4711
+     "n": 4763
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2842,
+     "n": 2894,
      "opis": "Kalimdor"
     },
     {
@@ -4307,7 +4307,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 758
+     "n": 768
     },
     {
      "kat": "Quests",
@@ -4392,7 +4392,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 240
+     "n": 241
     },
     {
      "kat": "Travel",
@@ -4418,6 +4418,7 @@
    "questovi": {
     "uLogu": [
      "Lost Thunderbrew Recipe",
+     "The Dying Ancients",
      "The Dying God",
      "Zapper Fuel",
      "Farsight Guided",
@@ -4438,20 +4439,16 @@
      "Notation, Notation, Notation",
      "Winterfall Ritual Totem",
      "Taste of Ash",
-     "Seeds for a New Season",
-     "Hope for Hatchlings",
      "A Plague Upon Thee",
      "Essence of Seeping Slimes",
-     "Leaves to Ligatures",
-     "Celastrus the Bitter",
+     "Fine Feathered Friend",
      "The Dark Crystal",
-     "Rub Some Dirt In It",
      "Woods Workshop",
      "Blackmaw Magic",
      "Fragment of the Firelands",
      "Unstable Magic"
     ],
-    "zavrseno": 853
+    "zavrseno": 863
    },
    "mountovi": [
     "White Kodo"
@@ -4466,10 +4463,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-02T14:44:35Z"
+   "azurirano": "2026-12-02T20:44:51Z"
   }
  },
- "provjereno": "2026-12-02T18:44:31Z",
+ "provjereno": "2026-12-02T20:44:51Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4528,7 +4525,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-02T13:37:38Z",
+    "zadnjiLogin": "2026-12-02T18:48:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/253/13774333-avatar.jpg"
    },
    {
@@ -5983,6 +5980,11 @@
     "2026-12-02T14:44:35Z",
     57,
     43595
+   ],
+   [
+    "2026-12-02T20:44:51Z",
+    57,
+    98261
    ]
   ]
  }
