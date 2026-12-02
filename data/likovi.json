@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-02T02:45:02Z",
+ "azurirano": "2026-12-02T08:44:06Z",
  "likovi": {
   "Saman Saulic": {
-   "level": 58,
-   "xp": 159816,
+   "level": 59,
+   "xp": 99835,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-01T16:48:15Z",
+   "zadnjiLogin": "2026-12-02T06:54:30Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -108,7 +108,7 @@
      "ime": "Maelstrom Weapon",
      "rang": 1,
      "stablo": "Enhancement",
-     "opis": "When you deal damage with a melee attack, you have a 24% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
+     "opis": "When you deal damage with a melee attack, you have a 38% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
     },
     {
      "ime": "Tidal Focus",
@@ -138,10 +138,10 @@
    "oprema": [
     {
      "slot": "Head",
-     "ime": "Supple Scorpid Helm",
+     "ime": "Praetorian Coif of the Gorilla",
      "kvaliteta": "uncommon",
-     "wowhead": 252597,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133136.jpg"
+     "wowhead": 15185,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg"
     },
     {
      "slot": "Neck",
@@ -152,10 +152,10 @@
     },
     {
      "slot": "Shoulder",
-     "ime": "Supple Scorpid Shoulders",
+     "ime": "Wanderer's Shoulders of the Gorilla",
      "kvaliteta": "uncommon",
-     "wowhead": 252592,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg"
+     "wowhead": 10113,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg"
     },
     {
      "slot": "Chest",
@@ -180,10 +180,10 @@
     },
     {
      "slot": "Feet",
-     "ime": "Supple Scorpid Sabatons",
-     "kvaliteta": "uncommon",
-     "wowhead": 252601,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132547.jpg"
+     "ime": "Shadefiend Boots",
+     "kvaliteta": "rare",
+     "wowhead": 11675,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
     },
     {
      "slot": "Wrist",
@@ -236,18 +236,11 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Viking Warhammer",
-     "kvaliteta": "rare",
-     "wowhead": 1721,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133046.jpg",
-     "enchant": "Rockbiter 7"
-    },
-    {
-     "slot": "Off Hand",
-     "ime": "Aegis of Stormwind",
-     "kvaliteta": "rare",
-     "wowhead": 1203,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134952.jpg"
+     "ime": "Taran Icebreaker",
+     "kvaliteta": "epic",
+     "wowhead": 2915,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133039.jpg",
+     "enchant": "Windfury 3"
     },
     {
      "slot": "Ranged",
@@ -290,24 +283,24 @@
     }
    ],
    "statovi": {
-    "hp": 3079,
-    "resurs": 3017,
+    "hp": 3614,
+    "resurs": 3546,
     "resursIme": "Mana",
-    "str": 213,
-    "agi": 65,
-    "sta": 206,
-    "int": 122,
-    "spi": 99,
-    "armor": 3698,
-    "ap": 1362,
-    "spellPower": 94,
-    "crit": 10.42,
-    "spellCrit": 9.93,
+    "str": 216,
+    "agi": 77,
+    "sta": 177,
+    "int": 155,
+    "spi": 101,
+    "armor": 1493,
+    "ap": 783,
+    "spellPower": 63,
+    "crit": 10.83,
+    "spellCrit": 10.48,
     "rangedCrit": 5.5,
-    "dodge": 6.96,
-    "parry": 4.8,
-    "block": 4.8,
-    "dps": 133.1
+    "dodge": 7.41,
+    "parry": 4.68,
+    "block": 4.68,
+    "dps": 105.7
    },
    "reputacije": [
     {
@@ -363,7 +356,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 210
+     "n": 211
     },
     {
      "kat": "Consumables",
@@ -383,12 +376,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 756
+     "n": 762
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 192
+     "n": 197
     },
     {
      "kat": "Reputation",
@@ -408,7 +401,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 30
+     "n": 29
     },
     {
      "kat": "Gear",
@@ -483,7 +476,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 50
+     "n": 53
     },
     {
      "kat": "Dungeons & Raids",
@@ -578,17 +571,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15858
+     "n": 16255
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11573
+     "n": 11943
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15492
+     "n": 15889
     },
     {
      "kat": "Creatures",
@@ -598,7 +591,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7709,
+     "n": 7962,
      "opis": "Humanoid"
     },
     {
@@ -656,17 +649,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7014
+     "n": 7141
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5527
+     "n": 5586
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3051,
+     "n": 3110,
      "opis": "Kalimdor"
     },
     {
@@ -698,7 +691,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 197
+     "n": 200
     },
     {
      "kat": "Battlegrounds",
@@ -748,7 +741,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "World",
@@ -783,17 +776,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 843
+     "n": 875
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 70.25
+     "n": 67.3076923076923
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 109
+     "n": 111
     },
     {
      "kat": "Skills",
@@ -868,7 +861,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 361
+     "n": 367
     },
     {
      "kat": "Travel",
@@ -888,47 +881,48 @@
    ],
    "questovi": {
     "uLogu": [
-     "A Taste of Flame",
-     "Deadwood Ritual Totem",
-     "The Essence of Eranikus",
-     "Ribbly Screwspigot",
-     "Winterfall Ritual Totem",
-     "Dark Iron Legacy",
-     "The Twilight Mystery",
      "Lost Thunderbrew Recipe",
-     "Crystalline Elements",
-     "KILL ON SIGHT: Dark Iron Dwarves",
-     "Herbs for the Bruised and Weary",
-     "Essence of Seeping Slimes",
-     "Aid from Moonglade",
-     "Secret Communication",
-     "Operative Bijou",
-     "The Scent of Lar'korwi",
-     "The Darkstone Tablet",
-     "The Pack Mistress",
-     "Disharmony of Fire",
-     "Shy-Rotam",
      "The Rise of the Machines",
+     "The Scent of Lar'korwi",
+     "The Pack Mistress",
+     "Twisted Tools",
+     "A Revenge Now Bitter",
      "Elven Legends",
-     "The Last Element",
      "The Spirits of Southwind",
-     "Barkbound Blessings",
-     "Barkskin Beginnings",
-     "Amalgamated Marrow",
-     "Fragment of the Firelands",
-     "Battle Recall",
-     "Blackmaw Magic",
-     "Lethtendris's Web",
-     "Windswept Wards",
+     "KILL ON SIGHT: Dark Iron Dwarves",
+     "Secret Communication",
+     "Dark Iron Legacy",
+     "The Essence of Eranikus",
+     "A Taste of Flame",
+     "Operative Bijou",
      "Threat of the Winterfall",
-     "The Heart of the Mountain",
+     "The Last Element",
+     "Ribbly Screwspigot",
+     "The Darkstone Tablet",
      "For Great Honor",
+     "Lethtendris's Web",
+     "Deadwood Ritual Totem",
      "It's Dangerous to Go Alone",
+     "The Twilight Mystery",
+     "The Love Potion",
+     "Warlord's Command",
+     "Disharmony of Fire",
+     "The Heart of the Mountain",
+     "Material Assistance",
+     "Battle Recall",
+     "Winterfall Ritual Totem",
+     "Cult Closure",
+     "Barkskin Beginnings",
+     "Crystalline Elements",
+     "Essence of Seeping Slimes",
+     "A Thorn in the Paw",
+     "Unfrozen Deliveries",
+     "Paying Back the Pact",
      "Now We're Cooking",
-     "Toxic Horrors",
-     "Warlord's Command"
+     "Blackmaw Magic",
+     "Fragment of the Firelands"
     ],
-    "zavrseno": 967
+    "zavrseno": 999
    },
    "mountovi": [
     "Black Wolf",
@@ -944,7 +938,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg",
-   "azurirano": "2026-12-01T18:45:01Z"
+   "azurirano": "2026-12-02T08:44:06Z"
   },
   "Melee Kitic": {
    "level": 50,
@@ -4467,7 +4461,7 @@
    "azurirano": "2026-12-02T00:44:40Z"
   }
  },
- "provjereno": "2026-12-02T06:44:24Z",
+ "provjereno": "2026-12-02T08:44:06Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4476,13 +4470,13 @@
   "roster": [
    {
     "ime": "Saman Saulic",
-    "level": 58,
+    "level": 59,
     "klasa": "Shaman",
     "rasa": "Orc",
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-01T16:48:15Z",
+    "zadnjiLogin": "2026-12-02T06:54:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/219/378075-avatar.jpg"
    },
    {
@@ -4906,6 +4900,11 @@
     "2026-12-01T18:45:01Z",
     58,
     159816
+   ],
+   [
+    "2026-12-02T08:44:06Z",
+    59,
+    99835
    ]
   ],
   "Melee Kitic": [
