@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-03T12:43:07Z",
+ "azurirano": "2026-12-03T14:44:27Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3785,7 +3785,7 @@
    "level": 58,
    "xp": 138633,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-03T01:28:29Z",
+   "zadnjiLogin": "2026-12-03T13:39:51Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4183,7 +4183,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 22
     },
     {
      "kat": "Gear",
@@ -4519,10 +4519,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-03T02:44:53Z"
+   "azurirano": "2026-12-03T14:44:27Z"
   }
  },
- "provjereno": "2026-12-03T12:43:07Z",
+ "provjereno": "2026-12-03T14:44:27Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4581,7 +4581,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-03T01:28:29Z",
+    "zadnjiLogin": "2026-12-03T13:39:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
