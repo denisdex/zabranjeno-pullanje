@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-03T02:44:53Z",
+ "azurirano": "2026-12-03T04:44:38Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2227,9 +2227,9 @@
   },
   "Nikola Roguevic": {
    "level": 55,
-   "xp": 63342,
+   "xp": 78153,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-03T02:31:23Z",
+   "zadnjiLogin": "2026-12-03T04:32:42Z",
    "izvor": "Blizzard API",
    "talenti": [
     11,
@@ -2519,12 +2519,12 @@
     "spi": 61,
     "armor": 1354,
     "ap": 522,
-    "spellPower": 24,
-    "crit": 14.5,
+    "spellPower": 8,
+    "crit": 14.62,
     "spellCrit": 11.0,
-    "rangedCrit": 12.94,
-    "dodge": 17.99,
-    "parry": 10.68,
+    "rangedCrit": 13.06,
+    "dodge": 18.03,
+    "parry": 10.72,
     "block": 0.0,
     "dps": 72.5
    },
@@ -2598,7 +2598,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 69
+     "n": 70
     },
     {
      "kat": "Consumables",
@@ -2613,7 +2613,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 151
+     "n": 154
     },
     {
      "kat": "Reputation",
@@ -2633,7 +2633,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 22
+     "n": 21
     },
     {
      "kat": "Gear",
@@ -2753,17 +2753,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 13975
+     "n": 14087
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10887
+     "n": 10999
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13852
+     "n": 13964
     },
     {
      "kat": "Creatures",
@@ -2773,7 +2773,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7632,
+     "n": 7733,
      "opis": "Humanoid"
     },
     {
@@ -2800,17 +2800,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7162
+     "n": 7209
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5129
+     "n": 5176
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3420,
+     "n": 3466,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -2946,7 +2946,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 247
+     "n": 249
     },
     {
      "kat": "Travel",
@@ -2967,7 +2967,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 51
+     "n": 52
     },
     {
      "kat": "Social",
@@ -3020,38 +3020,98 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-03T02:44:53Z"
+   "azurirano": "2026-12-03T04:44:38Z"
   },
   "Arsen Deadic": {
-   "level": 50,
-   "xp": 2272,
+   "level": 51,
+   "xp": 35664,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-02T15:39:33Z",
+   "zadnjiLogin": "2026-12-03T04:02:21Z",
    "izvor": "Blizzard API",
    "talenti": [
-    10,
     0,
-    31
+    35,
+    6
    ],
-   "specka": "Retribution",
+   "specka": "Protection",
    "talentiPopis": [
     {
-     "ime": "Divine Strength",
+     "ime": "Redoubt",
      "rang": 5,
-     "stablo": "Holy",
-     "opis": "Increases your Strength by 10%."
+     "stablo": "Protection",
+     "opis": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 30%.  Lasts 10 sec or 5 blocks."
     },
     {
-     "ime": "Reverence",
-     "rang": 2,
-     "stablo": "Holy",
-     "opis": "Allows 30% of your Mana regeneration to continue while casting."
-    },
-    {
-     "ime": "Improved Seals",
+     "ime": "Precision",
      "rang": 3,
-     "stablo": "Holy",
-     "opis": "Increases the damage done by your Seals and Judgements by 9%."
+     "stablo": "Protection",
+     "opis": "Improves your chance to hit by 3%."
+    },
+    {
+     "ime": "Sacred Duty",
+     "rang": 2,
+     "stablo": "Protection",
+     "opis": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec."
+    },
+    {
+     "ime": "Templar's Bulwark",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 50 sec. Cannot be cast while Forbearance is active."
+    },
+    {
+     "ime": "Shield Specialization",
+     "rang": 2,
+     "stablo": "Protection",
+     "opis": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec."
+    },
+    {
+     "ime": "Toughness",
+     "rang": 5,
+     "stablo": "Protection",
+     "opis": "Increases your armor value from items by 10%."
+    },
+    {
+     "ime": "Swift Judgement",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability."
+    },
+    {
+     "ime": "Improved Righteous Fury",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "While Righteous Fury is active, all damage taken is reduced by 9%."
+    },
+    {
+     "ime": "Anticipation",
+     "rang": 5,
+     "stablo": "Protection",
+     "opis": "Increases your Defense Skill by 20."
+    },
+    {
+     "ime": "Holy Shield",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+    },
+    {
+     "ime": "Reckoning",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Gives you a 24% chance after Blocking and a 60% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec."
+    },
+    {
+     "ime": "Iron Creed",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 6% for 6 sec."
+    },
+    {
+     "ime": "Shieldsworn",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec."
     },
     {
      "ime": "Deflection",
@@ -3060,76 +3120,10 @@
      "opis": "Increases your Parry chance by 5%."
     },
     {
-     "ime": "Benediction",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Reduces the Mana cost of all instant cast spells and abilities by 2%."
-    },
-    {
      "ime": "Improved Judgement",
-     "rang": 2,
-     "stablo": "Retribution",
-     "opis": "Decreases the cooldown of your Judgement ability by 2 sec."
-    },
-    {
-     "ime": "Conviction",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Improves your chance to get a critical strike with all spells and attacks by 6%."
-    },
-    {
-     "ime": "Sanctified Judgement",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal."
-    },
-    {
-     "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 92 to 98 Holy damage, 183 to 194 if the target is stunned or incapacitated."
-    },
-    {
-     "ime": "Pursuit of Justice",
-     "rang": 2,
-     "stablo": "Retribution",
-     "opis": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects."
-    },
-    {
-     "ime": "Sacred Arbiter",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target."
-    },
-    {
-     "ime": "Two-Handed Weapon Specialization",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Increases the Physical and Holy damage you deal by 6%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped."
-    },
-    {
-     "ime": "Repentance",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids."
-    },
-    {
-     "ime": "Vengeance",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times."
-    },
-    {
-     "ime": "Champion of the Light",
-     "rang": 5,
-     "stablo": "Retribution",
-     "opis": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec."
-    },
-    {
-     "ime": "Unsealed Wrath",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack."
+     "opis": "Decreases the cooldown of your Judgement ability by 1 sec."
     }
    ],
    "oprema": [
@@ -3170,9 +3164,9 @@
     },
     {
      "slot": "Legs",
-     "ime": "Golem Shard Leggings",
+     "ime": "Krol'dok Warplate Legplates",
      "kvaliteta": "rare",
-     "wowhead": 13074,
+     "wowhead": 287013,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
     },
     {
@@ -3180,7 +3174,8 @@
      "ime": "Worgbinder's Treads",
      "kvaliteta": "rare",
      "wowhead": 275003,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Wrist",
@@ -3233,16 +3228,23 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Alcaz Willcrusher",
+     "ime": "Thrash Blade",
      "kvaliteta": "rare",
-     "wowhead": 276732,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133479.jpg"
+     "wowhead": 17705,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
+    },
+    {
+     "slot": "Off Hand",
+     "ime": "Fatebound Buckler",
+     "kvaliteta": "rare",
+     "wowhead": 279831,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
     }
    ],
    "profesije": [
     {
      "name": "Mining",
-     "skill": 164,
+     "skill": 167,
      "max": 225,
      "vrsta": "primarna"
     },
@@ -3272,48 +3274,48 @@
     }
    ],
    "statovi": {
-    "hp": 3761,
-    "resurs": 2252,
+    "hp": 4321,
+    "resurs": 2294,
     "resursIme": "Mana",
-    "str": 183,
-    "agi": 62,
-    "sta": 205,
-    "int": 85,
-    "spi": 63,
-    "armor": 3217,
-    "ap": 524,
-    "spellPower": 51,
-    "crit": 11.76,
-    "spellCrit": 12.7,
-    "rangedCrit": 2.32,
-    "dodge": 6.27,
-    "parry": 10.88,
-    "block": 5.88,
-    "dps": 87.4
+    "str": 143,
+    "agi": 68,
+    "sta": 240,
+    "int": 86,
+    "spi": 64,
+    "armor": 5660,
+    "ap": 447,
+    "spellPower": 0,
+    "crit": 5.02,
+    "spellCrit": 5.69,
+    "rangedCrit": 1.42,
+    "dodge": 6.72,
+    "parry": 11.96,
+    "block": 6.96,
+    "dps": 67.1
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 11552,
+     "vrijednost": 11665,
      "max": 12000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 3881,
+     "vrijednost": 4256,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 953,
+     "vrijednost": 1141,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 486,
+     "vrijednost": 598,
      "max": 12000
     },
     {
@@ -3361,12 +3363,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 33
+     "n": 36
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 25
+     "n": 27
     },
     {
      "kat": "Consumables",
@@ -3376,12 +3378,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 255
+     "n": 286
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 104
+     "n": 121
     },
     {
      "kat": "Reputation",
@@ -3416,7 +3418,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 32
+     "n": 33
     },
     {
      "kat": "Dungeons & Raids",
@@ -3494,19 +3496,24 @@
      "n": 1
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Shade of Eranikus kills (Sunken Temple)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 11095
+     "n": 11930
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9627
+     "n": 10447
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 11028
+     "n": 11853
     },
     {
      "kat": "Creatures",
@@ -3516,13 +3523,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6394,
+     "n": 6762,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 62
+     "n": 72
     },
     {
      "kat": "Honorable Kills",
@@ -3543,33 +3550,33 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 4501
+     "n": 4673
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 3776
+     "n": 3902
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2281,
+     "n": 2407,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 88
+     "n": 91
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 36
+     "n": 37
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 31
+     "n": 32
     },
     {
      "kat": "Dungeons and Raids",
@@ -3614,7 +3621,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 537
+     "n": 555
     },
     {
      "kat": "Quests",
@@ -3624,7 +3631,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 119
+     "n": 120
     },
     {
      "kat": "Skills",
@@ -3679,12 +3686,12 @@
     {
      "kat": "Professions",
      "ime": "Blacksmithing Plans learned",
-     "n": 66
+     "n": 68
     },
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 164
+     "n": 167
     },
     {
      "kat": "Professions",
@@ -3694,12 +3701,23 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 181
+     "n": 187
+    },
+    {
+     "kat": "Travel",
+     "ime": "Mage Portals taken",
+     "n": 1
+    },
+    {
+     "kat": "Travel",
+     "ime": "Mage portal taken most",
+     "n": 1,
+     "opis": "Portal to Orgrimmar"
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 28
+     "n": 29
     },
     {
      "kat": "Social",
@@ -3714,37 +3732,34 @@
    ],
    "questovi": {
     "uLogu": [
-     "Key Ingredients",
-     "A Sticky Situation",
      "Craftsman's Writ: Ornate Spyglass",
+     "Jammal'an the Prophet",
+     "The Essence of Eranikus",
+     "Ribbly Screwspigot",
+     "Bloodmaster's Ring",
+     "Kidnapped Elder Torntusk!",
+     "The Prophecy of Mosh'aru",
+     "Lard Lost His Lunch",
      "Un'Goro Soil",
-     "The Bloodsail Buccaneers",
+     "Seed of Life",
+     "Necklace Recovery, Take 2",
      "Rescue OOX-09/HL!",
      "Deadmire",
-     "Jammal'an the Prophet",
-     "The Strength of Corruption",
-     "The Temple of Atal'Hakkar",
-     "Necklace Recovery, Take 2",
-     "Testing the Vessel",
-     "Sprinkle's Secret Ingredient",
-     "The Stone Circle",
-     "Lines of Communication",
-     "The Prophecy of Mosh'aru",
-     "Volcanic Activity",
-     "Cannibalistic Cousins",
-     "Dark Vessels",
-     "Snapjaws, Mon!",
-     "Message to the Wildhammer",
-     "Lard Lost His Lunch",
-     "Yuka Screwspigot",
-     "Stalking the Stalkers",
-     "Seed of Life",
-     "Avenging the Fallen",
+     "Key Ingredients",
      "Bring the End",
-     "Witch Doctor Ti'ik",
-     "Bloodmaster's Ring"
+     "The Strength of Corruption",
+     "Testing the Vessel",
+     "Venom Bottles",
+     "Into the Depths",
+     "Rin'ji's Secret",
+     "Another Message to the Wildhammer",
+     "Lines of Communication",
+     "Sprinkle's Secret Ingredient",
+     "The Bloodsail Buccaneers",
+     "Secret of the Circle",
+     "Volcanic Activity"
     ],
-    "zavrseno": 606
+    "zavrseno": 624
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3762,9 +3777,9 @@
     "hk": 4,
     "rang": 0
    },
-   "slika": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-main-raw.png",
-   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-02T16:44:35Z"
+   "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
+   "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
+   "azurirano": "2026-12-03T04:44:38Z"
   },
   "Venos Xx": {
    "level": 58,
@@ -4507,7 +4522,7 @@
    "azurirano": "2026-12-03T02:44:53Z"
   }
  },
- "provjereno": "2026-12-03T02:44:53Z",
+ "provjereno": "2026-12-03T04:44:38Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4533,7 +4548,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-03T02:31:23Z",
+    "zadnjiLogin": "2026-12-03T04:32:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4549,14 +4564,14 @@
    },
    {
     "ime": "Arsen Deadic",
-    "level": 50,
+    "level": 51,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-02T15:39:33Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/228/3387620-avatar.jpg"
+    "zadnjiLogin": "2026-12-03T04:02:21Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
     "ime": "Venos Xx",
@@ -5707,6 +5722,11 @@
     "2026-12-03T02:44:53Z",
     55,
     63342
+   ],
+   [
+    "2026-12-03T04:44:38Z",
+    55,
+    78153
    ]
   ],
   "Arsen Deadic": [
@@ -5984,6 +6004,11 @@
     "2026-12-02T16:44:35Z",
     50,
     2272
+   ],
+   [
+    "2026-12-03T04:44:38Z",
+    51,
+    35664
    ]
   ],
   "Venos Xx": [
