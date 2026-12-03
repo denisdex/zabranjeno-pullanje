@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-03T16:44:47Z",
+ "azurirano": "2026-12-03T18:44:58Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3796,15 +3796,15 @@
    "azurirano": "2026-12-03T16:44:47Z"
   },
   "Venos Xx": {
-   "level": 58,
-   "xp": 138633,
+   "level": 59,
+   "xp": 70498,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-03T13:39:51Z",
+   "zadnjiLogin": "2026-12-03T18:23:36Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
     31,
-    9
+    10
    ],
    "specka": "Feral Combat",
    "talentiPopis": [
@@ -3902,7 +3902,7 @@
      "ime": "Shifting Power",
      "rang": 1,
      "stablo": "Feral Combat",
-     "opis": "Instantly convert 628 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
+     "opis": "Instantly convert 636 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
     },
     {
      "ime": "Heart of the Wild",
@@ -3912,9 +3912,9 @@
     },
     {
      "ime": "Naturalist",
-     "rang": 4,
+     "rang": 5,
      "stablo": "Restoration",
-     "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.4 sec and increases all damage you deal by 8%."
+     "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.5 sec and increases all damage you deal by 10%."
     }
    ],
    "oprema": [
@@ -4001,10 +4001,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Seed of Renewal",
-     "kvaliteta": "rare",
-     "wowhead": 219326,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/236155.jpg"
+     "ime": "Carrot on a Stick",
+     "kvaliteta": "uncommon",
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -4068,24 +4068,24 @@
     }
    ],
    "statovi": {
-    "hp": 3679,
-    "resurs": 2434,
+    "hp": 3746,
+    "resurs": 2479,
     "resursIme": "Mana",
-    "str": 153,
-    "agi": 172,
-    "sta": 160,
-    "int": 100,
-    "spi": 113,
-    "armor": 1399,
-    "ap": 329,
+    "str": 154,
+    "agi": 173,
+    "sta": 161,
+    "int": 102,
+    "spi": 115,
+    "armor": 1401,
+    "ap": 331,
     "spellPower": 24,
     "crit": 4.5,
-    "spellCrit": 8.06,
+    "spellCrit": 8.05,
     "rangedCrit": 4.5,
-    "dodge": 13.73,
+    "dodge": 13.56,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 80.9
+    "dps": 82.5
    },
    "reputacije": [
     {
@@ -4146,7 +4146,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 149
+     "n": 153
     },
     {
      "kat": "Consumables",
@@ -4157,7 +4157,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 80
+     "n": 82
     },
     {
      "kat": "Consumables",
@@ -4172,12 +4172,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 490
+     "n": 492
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 241
+     "n": 244
     },
     {
      "kat": "Reputation",
@@ -4197,7 +4197,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 22
+     "n": 23
     },
     {
      "kat": "Gear",
@@ -4287,17 +4287,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 10839
+     "n": 10904
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9097
+     "n": 9162
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 10787
+     "n": 10852
     },
     {
      "kat": "Creatures",
@@ -4307,7 +4307,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6087,
+     "n": 6107,
      "opis": "Humanoid"
     },
     {
@@ -4318,17 +4318,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5685
+     "n": 5742
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4940
+     "n": 4997
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3071,
+     "n": 3128,
      "opis": "Kalimdor"
     },
     {
@@ -4374,7 +4374,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 809
+     "n": 837
     },
     {
      "kat": "Quests",
@@ -4384,7 +4384,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 30
+     "n": 31
     },
     {
      "kat": "Skills",
@@ -4434,12 +4434,12 @@
     {
      "kat": "Secondary Skills",
      "ime": "Fish caught",
-     "n": 946
+     "n": 948
     },
     {
      "kat": "Secondary Skills",
      "ime": "Fish and other things caught",
-     "n": 946
+     "n": 948
     },
     {
      "kat": "Professions",
@@ -4459,7 +4459,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 245
+     "n": 246
     },
     {
      "kat": "Travel",
@@ -4469,7 +4469,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 76
+     "n": 77
     },
     {
      "kat": "Social",
@@ -4485,40 +4485,43 @@
    "questovi": {
     "uLogu": [
      "... and a Batch of Ooze",
-     "Flags of Our Forebears",
      "Yuka Screwspigot",
      "The Dark Crystal",
-     "Heading Up the Mountain",
      "Jammal'an the Prophet",
+     "Bone Sweet Bone",
      "Sister Pamela",
      "Winterfall Ritual Totem",
      "Lost Thunderbrew Recipe",
+     "Cult Closure",
      "The Champion of the Banshee Queen",
      "A Sample of Slime...",
-     "Herbs for the Bruised and Weary",
+     "Stolen Life",
      "The Videre Elixir",
      "A Better Ingredient",
      "Unstable Magic",
      "Essence of Seeping Slimes",
      "Duke Nicholas Zverenhoff",
+     "Wrap Return",
      "Zapper Fuel",
      "Into the Depths",
+     "Cleansing Winds",
      "The God Hakkar",
      "Elven Legends",
      "A Revenge Now Bitter",
+     "Twisted Tools",
      "Barkskin Beginnings",
-     "Taking to New Heights",
+     "A Thorn in the Paw",
      "Fragment of the Firelands",
      "Battle Recall",
      "Secret of the Circle",
      "A Plague Upon Thee",
      "Blackmaw Magic",
      "Lethtendris's Web",
-     "Windswept Wards",
+     "Mending Communications",
      "Leather for Inclement Weather",
      "Now We're Cooking"
     ],
-    "zavrseno": 909
+    "zavrseno": 937
    },
    "mountovi": [
     "White Kodo"
@@ -4533,10 +4536,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-03T14:44:27Z"
+   "azurirano": "2026-12-03T18:44:58Z"
   }
  },
- "provjereno": "2026-12-03T16:44:47Z",
+ "provjereno": "2026-12-03T18:44:58Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4589,25 +4592,25 @@
    },
    {
     "ime": "Venos Xx",
-    "level": 58,
+    "level": 59,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-03T13:39:51Z",
+    "zadnjiLogin": "2026-12-03T18:23:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
     "ime": "Divlji Druid",
-    "level": 56,
+    "level": 57,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-02T18:37:33Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/176/12362928-avatar.jpg"
+    "zadnjiLogin": "2026-12-03T18:45:27Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
     "ime": "Jebothe Dan",
@@ -6100,6 +6103,11 @@
     "2026-12-03T02:44:53Z",
     58,
     138633
+   ],
+   [
+    "2026-12-03T18:44:58Z",
+    59,
+    70498
    ]
   ]
  }

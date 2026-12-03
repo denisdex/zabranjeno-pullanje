@@ -9,8 +9,20 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-02T10:44:22Z",
+ "azurirano": "2026-12-03T18:44:57Z",
  "stavke": [
+  {
+   "datum": "2026-12-03T18:02:05Z",
+   "naslov": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+   "link": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
+   "izvor": "Blizzard",
+   "sazetak": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast",
+   "oznake": [
+    "Podcast",
+    "Raid"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-01T21:58:48Z",
    "naslov": "WoW: Forever Hotfixes - December 1, 2026",
@@ -100,26 +112,6 @@
    "link": "https://us.forums.blizzard.com/en/wow/t/wow-weekly-highlights-the-wow-forever-podcast-a-new-short-story-this-week%E2%80%99s-videos-and-more/2414430/1",
    "izvor": "Blizzard",
    "sazetak": "This week’s WoW Weekly is packed with lore, stories, and more! Join Sean Copeland as we dive deeper into the lore on the World of Warcraft: Forever Podcast, gather around the campfire for legendary tales from Demar Brant in the “Cost of…",
-   "oznake": [
-    "Podcast"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-11-13T18:02:13Z",
-   "naslov": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-   "link": "https://us.forums.blizzard.com/en/wow/t/watch-the-wow-forever-short-story-%E2%80%9Ccost-of-honor%E2%80%9D/2414424/1",
-   "izvor": "Blizzard",
-   "sazetak": "Join Demar Brant for a special fireside telling of our newest short story to learn through tales of war, sacrifice, and hard choices, that the true strength of a people lies not in victory alone, but in the courage to protect one another…",
-   "oznake": [],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-11-12T17:46:04Z",
-   "naslov": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
-   "link": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-7-turbo-nerds-lore-ing-out-ft-nobbel87-platinum-wow/2412856/1",
-   "izvor": "Blizzard",
-   "sazetak": "Turbo Nerds Lore-ing Out | Episode 7 - The WoW: Forever Podcast",
    "oznake": [
     "Podcast"
    ],
