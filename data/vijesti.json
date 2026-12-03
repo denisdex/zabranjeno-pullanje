@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-03T18:44:57Z",
+ "azurirano": "2026-12-03T20:45:29Z",
  "stavke": [
+  {
+   "datum": "2026-12-03T20:00:25Z",
+   "naslov": "World of Warcraft: Forever Raids Go Live December 9",
+   "link": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911/1",
+   "izvor": "Blizzard",
+   "sazetak": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required…",
+   "oznake": [
+    "Raid"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-03T18:02:05Z",
    "naslov": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
@@ -101,17 +112,6 @@
    "link": "https://www.wowhead.com/news=383869/the-wow-forever-podcast-a-new-short-story-this-week-s-videos-and-more-wow-weekly",
    "izvor": "Wowhead",
    "sazetak": "Blizzard has posted a recap of this week in WoW, highlighting the continuation of the WoW: Forever podcast, a new short story, and more! Continue reading »",
-   "oznake": [
-    "Podcast"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-11-13T18:03:52Z",
-   "naslov": "WoW Weekly Highlights the WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More!",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-weekly-highlights-the-wow-forever-podcast-a-new-short-story-this-week%E2%80%99s-videos-and-more/2414430/1",
-   "izvor": "Blizzard",
-   "sazetak": "This week’s WoW Weekly is packed with lore, stories, and more! Join Sean Copeland as we dive deeper into the lore on the World of Warcraft: Forever Podcast, gather around the campfire for legendary tales from Demar Brant in the “Cost of…",
    "oznake": [
     "Podcast"
    ],
