@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-04T10:53:25Z",
+ "azurirano": "2026-12-04T12:52:57Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T10:16:16Z",
+   "zadnjiLogin": "2026-12-04T11:57:14Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -292,15 +292,15 @@
     "int": 153,
     "spi": 143,
     "armor": 2097,
-    "ap": 777,
-    "spellPower": 79,
+    "ap": 805,
+    "spellPower": 95,
     "crit": 14.97,
     "spellCrit": 14.39,
     "rangedCrit": 9.5,
     "dodge": 5.39,
     "parry": 4.88,
     "block": 4.88,
-    "dps": 106.9
+    "dps": 108.9
    },
    "reputacije": [
     {
@@ -361,7 +361,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 48
+     "n": 52
     },
     {
      "kat": "Consumables",
@@ -387,7 +387,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 912
+     "n": 916
     },
     {
      "kat": "Consumables",
@@ -602,17 +602,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18258
+     "n": 18303
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13468
+     "n": 13505
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 17776
+     "n": 17821
     },
     {
      "kat": "Creatures",
@@ -680,17 +680,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7901
+     "n": 7946
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5900
+     "n": 5945
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3279,
+     "n": 3324,
      "opis": "Kalimdor"
     },
     {
@@ -892,7 +892,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 402
+     "n": 405
     },
     {
      "kat": "Travel",
@@ -969,13 +969,13 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-04T10:53:25Z"
+   "azurirano": "2026-12-04T12:52:57Z"
   },
   "Melee Kitic": {
    "level": 52,
-   "xp": 137425,
+   "xp": 143133,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-03T19:51:22Z",
+   "zadnjiLogin": "2026-12-04T12:20:35Z",
    "izvor": "Blizzard API",
    "talenti": [
     5,
@@ -1332,7 +1332,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 120
+     "n": 121
     },
     {
      "kat": "Consumables",
@@ -1472,7 +1472,7 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 11552
+     "n": 11553
     },
     {
      "kat": "Kills",
@@ -1482,7 +1482,7 @@
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 11450
+     "n": 11451
     },
     {
      "kat": "Creatures",
@@ -1519,17 +1519,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5968
+     "n": 5969
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4313
+     "n": 4314
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2213,
+     "n": 2214,
      "opis": "Kalimdor"
     },
     {
@@ -1585,12 +1585,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 630
+     "n": 631
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 210
+     "n": 210.33333333333334
     },
     {
      "kat": "Quests",
@@ -1702,9 +1702,13 @@
    "questovi": {
     "uLogu": [
      "... and a Batch of Ooze",
+     "Beware of Pterrordax",
      "Vivian Lagrave",
+     "Roll the Bones",
      "Satyr Hooves",
+     "Lost!",
      "Un'Goro Soil",
+     "Expedition Salvation",
      "Remote Contact",
      "A Sample of Slime...",
      "Uncanny Crystal",
@@ -1717,13 +1721,16 @@
      "The God Hakkar",
      "It's a Secret to Everybody",
      "The Fare of Lar'korwi",
+     "Chasing A-Me 01",
+     "Alien Ecology",
      "A Troubled Spirit",
      "Bone-Bladed Weapons",
      "Fragment of the Firelands",
+     "Shizzle's Flyer",
      "Volcanic Activity",
      "Bungle in the Jungle"
     ],
-    "zavrseno": 699
+    "zavrseno": 700
    },
    "mountovi": [
     "Brown Wolf"
@@ -1737,7 +1744,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-03T20:45:29Z"
+   "azurirano": "2026-12-04T12:52:57Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -3043,9 +3050,9 @@
   },
   "Arsen Deadic": {
    "level": 52,
-   "xp": 34002,
+   "xp": 46281,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T10:14:39Z",
+   "zadnjiLogin": "2026-12-04T12:32:36Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -3106,7 +3113,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 101 to 107 Holy damage, 202 to 213 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 101 to 107 Holy damage, 201 to 212 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3303,7 +3310,7 @@
     "armor": 3281,
     "ap": 544,
     "spellPower": 67,
-    "crit": 9.21,
+    "crit": 10.25,
     "spellCrit": 11.7,
     "rangedCrit": 0.97,
     "dodge": 5.03,
@@ -3386,7 +3393,7 @@
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 29
+     "n": 31
     },
     {
      "kat": "Consumables",
@@ -3396,12 +3403,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 313
+     "n": 322
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 136
+     "n": 140
     },
     {
      "kat": "Reputation",
@@ -3526,17 +3533,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12718
+     "n": 12735
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11139
+     "n": 11156
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12608
+     "n": 12625
     },
     {
      "kat": "Creatures",
@@ -3546,7 +3553,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6858,
+     "n": 6859,
      "opis": "Humanoid"
     },
     {
@@ -3573,17 +3580,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 4818
+     "n": 4835
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 3942
+     "n": 3959
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2435,
+     "n": 2452,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -3644,7 +3651,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 570
+     "n": 571
     },
     {
      "kat": "Quests",
@@ -3770,7 +3777,6 @@
      "Vulture's Vigor",
      "Seed of Life",
      "KILL ON SIGHT: Dark Iron Dwarves",
-     "Tablet of the Seven",
      "Report to Helgrum",
      "Deadmire",
      "A Taste of Flame",
@@ -3795,7 +3801,7 @@
      "Fall From Grace",
      "Volcanic Activity"
     ],
-    "zavrseno": 639
+    "zavrseno": 640
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3815,13 +3821,13 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-04T10:53:25Z"
+   "azurirano": "2026-12-04T12:52:57Z"
   },
   "Venos Xx": {
    "level": 59,
-   "xp": 197020,
+   "xp": 203306,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T02:59:06Z",
+   "zadnjiLogin": "2026-12-04T11:40:45Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4162,7 +4168,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 111
+     "n": 113
     },
     {
      "kat": "Consumables",
@@ -4218,7 +4224,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 24
+     "n": 22
     },
     {
      "kat": "Gear",
@@ -4400,7 +4406,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 856
+     "n": 858
     },
     {
      "kat": "Quests",
@@ -4475,7 +4481,7 @@
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 190
+     "n": 195
     },
     {
      "kat": "Professions",
@@ -4485,7 +4491,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 255
+     "n": 256
     },
     {
      "kat": "Travel",
@@ -4529,7 +4535,6 @@
      "Essence of Seeping Slimes",
      "Duke Nicholas Zverenhoff",
      "Cleansing Winds",
-     "Master of the Wild Leather",
      "Elven Legends",
      "A Revenge Now Bitter",
      "Twisted Tools",
@@ -4546,7 +4551,7 @@
      "The Temple of Atal'Hakkar",
      "Now We're Cooking"
     ],
-    "zavrseno": 957
+    "zavrseno": 961
    },
    "mountovi": [
     "White Kodo"
@@ -4561,10 +4566,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-04T04:53:48Z"
+   "azurirano": "2026-12-04T12:52:57Z"
   }
  },
- "provjereno": "2026-12-04T10:53:25Z",
+ "provjereno": "2026-12-04T12:52:57Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4579,7 +4584,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T10:16:16Z",
+    "zadnjiLogin": "2026-12-04T11:57:14Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4601,7 +4606,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T10:14:39Z",
+    "zadnjiLogin": "2026-12-04T12:32:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -4612,7 +4617,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-03T19:51:22Z",
+    "zadnjiLogin": "2026-12-04T12:20:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -4623,7 +4628,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T02:59:06Z",
+    "zadnjiLogin": "2026-12-04T11:40:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -5410,6 +5415,11 @@
     "2026-12-03T20:45:29Z",
     52,
     137425
+   ],
+   [
+    "2026-12-04T12:52:57Z",
+    52,
+    143133
    ]
   ],
   "Janica Frostelich": [
@@ -6091,6 +6101,11 @@
     "2026-12-04T10:53:25Z",
     52,
     34002
+   ],
+   [
+    "2026-12-04T12:52:57Z",
+    52,
+    46281
    ]
   ],
   "Venos Xx": [
@@ -6168,6 +6183,11 @@
     "2026-12-04T04:53:48Z",
     59,
     197020
+   ],
+   [
+    "2026-12-04T12:52:57Z",
+    59,
+    203306
    ]
   ]
  }
