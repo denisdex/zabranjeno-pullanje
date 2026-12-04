@@ -9,8 +9,30 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-04T00:46:05Z",
+ "azurirano": "2026-12-04T18:52:35Z",
  "stavke": [
+  {
+   "datum": "2026-12-04T18:21:47Z",
+   "naslov": "Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap",
+   "link": "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
+   "izvor": "Wowhead",
+   "sazetak": "Blizzard has provided a recap of some of the biggest news for World of Warcraft over the last week, including the Patch 12.2 PTR, Talebound and the WoW: Forever podcast. Continue reading »",
+   "oznake": [
+    "Podcast"
+   ],
+   "vrsta": "vijest"
+  },
+  {
+   "datum": "2026-12-04T18:00:16Z",
+   "naslov": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
+   "link": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880/1",
+   "izvor": "Blizzard",
+   "sazetak": "Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore Talebound’s twisted tales, where danger lurks on every page, and more. Then tune in to the WoW: Forever Podcast as the developers…",
+   "oznake": [
+    "Podcast"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-04T00:06:30Z",
    "naslov": "WoW: Forever Hotfixes - December 3, 2026",
@@ -90,18 +112,6 @@
    "izvor": "Blizzard",
    "sazetak": "From the WoW: Forever Podcast's focus on class design to the December 1 arrival of Midnight: Echoes of the Worldcore, Talebound's macabre rewards, Mythic 2/6 gear in the Labyrinth of Kino'jan, and the World of Warcraft 22nd Anniversary…",
    "oznake": [
-    "Klase"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-11-19T17:35:02Z",
-   "naslov": "The WoW Forever Podcast: Episode 8 - Catching Up On Classes",
-   "link": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535/1",
-   "izvor": "Blizzard",
-   "sazetak": "Catching Up On Classes | Episode 8 - The WoW: Forever Podcast",
-   "oznake": [
-    "Podcast",
     "Klase"
    ],
    "vrsta": "vijest"
