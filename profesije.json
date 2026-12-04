@@ -101,7 +101,7 @@
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 258,
+          "skill": 275,
           "phase": "stalno"
         },
         {
@@ -1862,6 +1862,12 @@
       "character": "warrior",
       "profession": "Mining",
       "skill": 271
+    },
+    {
+      "date": "2026-12-04",
+      "character": "venos",
+      "profession": "Leatherworking",
+      "skill": 275
     }
   ],
   "flows": [

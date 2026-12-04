@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-04T18:52:35Z",
+ "azurirano": "2026-12-04T22:52:17Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3821,7 +3821,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T17:44:23Z",
+   "zadnjiLogin": "2026-12-04T21:52:22Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4049,10 +4049,10 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Nature's Cull",
+     "ime": "Beastslayer's Trident",
      "kvaliteta": "rare",
-     "wowhead": 281588,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135572.jpg"
+     "wowhead": 279910,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135127.jpg"
     },
     {
      "slot": "Ranged",
@@ -4065,7 +4065,7 @@
    "profesije": [
     {
      "name": "Leatherworking",
-     "skill": 258,
+     "skill": 275,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -4095,36 +4095,36 @@
     }
    ],
    "statovi": {
-    "hp": 3941,
+    "hp": 3531,
     "resurs": 2524,
     "resursIme": "Mana",
     "str": 158,
-    "agi": 180,
-    "sta": 170,
+    "agi": 206,
+    "sta": 144,
     "int": 104,
     "spi": 117,
-    "armor": 1405,
-    "ap": 339,
+    "armor": 1342,
+    "ap": 316,
     "spellPower": 8,
     "crit": 4.5,
     "spellCrit": 8.04,
     "rangedCrit": 4.5,
-    "dodge": 13.42,
+    "dodge": 14.76,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 83.1
+    "dps": 83.2
    },
    "reputacije": [
     {
      "ime": "Thunder Bluff",
      "status": "Revered",
-     "vrijednost": 446,
+     "vrijednost": 551,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 6268,
+     "vrijednost": 6531,
      "max": 12000
     },
     {
@@ -4136,31 +4136,31 @@
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4853,
+     "vrijednost": 4958,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 2856,
+     "vrijednost": 2881,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 2762,
+     "vrijednost": 2787,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 2069,
+     "vrijednost": 2094,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Honored",
-     "vrijednost": 1594,
+     "vrijednost": 1619,
      "max": 12000
     }
    ],
@@ -4173,7 +4173,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 156
+     "n": 157
     },
     {
      "kat": "Consumables",
@@ -4189,7 +4189,7 @@
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 50
+     "n": 52
     },
     {
      "kat": "Consumables",
@@ -4199,12 +4199,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 507
+     "n": 509
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 252
+     "n": 253
     },
     {
      "kat": "Reputation",
@@ -4219,12 +4219,12 @@
     {
      "kat": "Reputation",
      "ime": "Most Horde factions at Exalted",
-     "n": 4
+     "n": 5
     },
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 24
     },
     {
      "kat": "Gear",
@@ -4324,17 +4324,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 11725
+     "n": 11764
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9680
+     "n": 9719
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 11639
+     "n": 11678
     },
     {
      "kat": "Creatures",
@@ -4355,23 +4355,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5935
+     "n": 5960
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5008
+     "n": 5033
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3139,
+     "n": 3162,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 114
+     "n": 115
     },
     {
      "kat": "Dungeons and Raids",
@@ -4411,7 +4411,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 863
+     "n": 879
     },
     {
      "kat": "Quests",
@@ -4421,7 +4421,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 31
+     "n": 35
     },
     {
      "kat": "Skills",
@@ -4496,7 +4496,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 259
+     "n": 264
     },
     {
      "kat": "Travel",
@@ -4505,8 +4505,19 @@
     },
     {
      "kat": "Travel",
+     "ime": "Mage Portals taken",
+     "n": 1
+    },
+    {
+     "kat": "Travel",
+     "ime": "Mage portal taken most",
+     "n": 1,
+     "opis": "Portal to Undercity"
+    },
+    {
+     "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 80
+     "n": 81
     },
     {
      "kat": "Social",
@@ -4516,14 +4527,14 @@
     {
      "kat": "Social",
      "ime": "Total waves",
-     "n": 5
+     "n": 6
     }
    ],
    "questovi": {
     "uLogu": [
-     "... and a Batch of Ooze",
+     "An Earnest Proposition",
      "Yuka Screwspigot",
-     "The Dark Crystal",
+     "Taking Back Silithus",
      "The Lost Tablets of Mosh'aru",
      "Maerion's Misery",
      "Sister Pamela",
@@ -4533,30 +4544,35 @@
      "Unfrozen Deliveries",
      "The Champion of the Banshee Queen",
      "Shards of the Felvine",
-     "A Sample of Slime...",
+     "KILL ON SIGHT: Dark Iron Dwarves",
      "Stolen Life",
      "The Videre Elixir",
-     "Essence of Seeping Slimes",
-     "Duke Nicholas Zverenhoff",
+     "Disharmony of Flame",
      "Cleansing Winds",
+     "Operative Bijou",
+     "The Darkstone Tablet",
+     "The Pack Mistress",
      "Elven Legends",
      "A Revenge Now Bitter",
      "Twisted Tools",
-     "The Spirits of Southwind",
      "Barkskin Beginnings",
+     "The Missing Kor'kron",
      "A Thorn in the Paw",
-     "Craftsman's Writ: Frostsaber Boots",
+     "Show Me the Money!",
      "Fragment of the Firelands",
      "Battle Recall",
      "Ravasaur Provisions",
+     "Proving Grounds",
      "A Plague Upon Thee",
      "Blackmaw Magic",
      "Lethtendris's Web",
      "Leather for Inclement Weather",
+     "In Demand - Titan Relics",
      "The Temple of Atal'Hakkar",
-     "Now We're Cooking"
+     "Now We're Cooking",
+     "Warlord's Command"
     ],
-    "zavrseno": 968
+    "zavrseno": 986
    },
    "mountovi": [
     "White Kodo"
@@ -4571,10 +4587,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-04T18:52:35Z"
+   "azurirano": "2026-12-04T22:52:17Z"
   }
  },
- "provjereno": "2026-12-04T20:52:44Z",
+ "provjereno": "2026-12-04T22:52:17Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4633,18 +4649,18 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T17:44:23Z",
+    "zadnjiLogin": "2026-12-04T21:52:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
     "ime": "Divlji Druid",
-    "level": 57,
+    "level": 58,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-03T18:45:27Z",
+    "zadnjiLogin": "2026-12-04T22:06:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -4655,7 +4671,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T16:06:16Z",
+    "zadnjiLogin": "2026-12-04T21:15:14Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
