@@ -101,7 +101,7 @@
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 248,
+          "skill": 258,
           "phase": "stalno"
         },
         {
@@ -1844,6 +1844,12 @@
       "character": "paladin",
       "profession": "Blacksmithing",
       "skill": 186
+    },
+    {
+      "date": "2026-12-04",
+      "character": "venos",
+      "profession": "Leatherworking",
+      "skill": 258
     }
   ],
   "flows": [

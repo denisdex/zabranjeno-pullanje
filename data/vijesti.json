@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-03T20:45:29Z",
+ "azurirano": "2026-12-04T00:46:05Z",
  "stavke": [
+  {
+   "datum": "2026-12-04T00:06:30Z",
+   "naslov": "WoW: Forever Hotfixes - December 3, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+   "izvor": "Blizzard",
+   "sazetak": "December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-03T20:00:25Z",
    "naslov": "World of Warcraft: Forever Raids Go Live December 9",
@@ -33,17 +44,6 @@
     "Raid"
    ],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-01T21:58:48Z",
-   "naslov": "WoW: Forever Hotfixes - December 1, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/17",
-   "izvor": "Blizzard",
-   "sazetak": "December 1, 2026 Classes Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina. Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions)…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-11-25T18:40:39Z",
