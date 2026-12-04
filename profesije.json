@@ -169,7 +169,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 172,
+          "skill": 178,
           "phase": "stalno"
         },
         {
@@ -1850,6 +1850,12 @@
       "character": "venos",
       "profession": "Leatherworking",
       "skill": 258
+    },
+    {
+      "date": "2026-12-04",
+      "character": "paladin",
+      "profession": "Mining",
+      "skill": 178
     }
   ],
   "flows": [
