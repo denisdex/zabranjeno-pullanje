@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-04T14:52:39Z",
+ "azurirano": "2026-12-04T16:52:50Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4559,7 +4559,7 @@
    "azurirano": "2026-12-04T12:52:57Z"
   }
  },
- "provjereno": "2026-12-04T14:52:39Z",
+ "provjereno": "2026-12-04T16:52:50Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4634,13 +4634,13 @@
    },
    {
     "ime": "Jebothe Dan",
-    "level": 50,
+    "level": 51,
     "klasa": "Hunter",
     "rasa": "Troll",
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T01:27:49Z",
+    "zadnjiLogin": "2026-12-04T16:06:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
