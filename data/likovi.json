@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-05T02:51:21Z",
+ "azurirano": "2026-12-05T10:50:29Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -973,9 +973,9 @@
   },
   "Melee Kitic": {
    "level": 54,
-   "xp": 71328,
+   "xp": 100734,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-05T02:06:17Z",
+   "zadnjiLogin": "2026-12-05T10:48:57Z",
    "izvor": "Blizzard API",
    "talenti": [
     7,
@@ -1165,10 +1165,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Rune of the Guard Captain",
+     "ime": "Carrot on a Stick",
      "kvaliteta": "uncommon",
-     "wowhead": 19120,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -1250,7 +1250,7 @@
     "int": 26,
     "spi": 45,
     "armor": 2951,
-    "ap": 666,
+    "ap": 652,
     "spellPower": 8,
     "crit": 13.83,
     "spellCrit": 1.0,
@@ -1258,7 +1258,7 @@
     "dodge": 7.63,
     "parry": 6.76,
     "block": 4.76,
-    "dps": 85.0
+    "dps": 84.0
    },
    "reputacije": [
     {
@@ -1360,7 +1360,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 22
     },
     {
      "kat": "Gear",
@@ -1598,12 +1598,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 664
+     "n": 667
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 166
+     "n": 166.75
     },
     {
      "kat": "Quests",
@@ -1648,7 +1648,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "First Aid Manuals learned",
-     "n": 14
+     "n": 12
     },
     {
      "kat": "Secondary Skills",
@@ -1688,7 +1688,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 162
+     "n": 163
     },
     {
      "kat": "Travel",
@@ -1704,7 +1704,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 83
+     "n": 84
     },
     {
      "kat": "Social",
@@ -1726,14 +1726,12 @@
      "Dragonmaw Shinbones",
      "Warrior Kinship",
      "The Strength of Corruption",
-     "Zapper Fuel",
-     "The God Hakkar",
      "It's a Secret to Everybody",
      "The New Frontier",
      "Fragment of the Firelands",
      "The New Springs"
     ],
-    "zavrseno": 733
+    "zavrseno": 736
    },
    "mountovi": [
     "Brown Wolf"
@@ -1747,7 +1745,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-05T02:51:21Z"
+   "azurirano": "2026-12-05T10:50:29Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4589,7 +4587,7 @@
    "azurirano": "2026-12-04T22:52:17Z"
   }
  },
- "provjereno": "2026-12-05T08:50:47Z",
+ "provjereno": "2026-12-05T10:50:29Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4626,7 +4624,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T02:06:17Z",
+    "zadnjiLogin": "2026-12-05T10:48:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5450,6 +5448,11 @@
     "2026-12-05T02:51:21Z",
     54,
     71328
+   ],
+   [
+    "2026-12-05T10:50:29Z",
+    54,
+    100734
    ]
   ],
   "Janica Frostelich": [
