@@ -204,7 +204,11 @@ window.HORDE = {
         { od: 10, do: 30, tekst: "Seal, Judgement, pa odmah novi seal: Judgement troši seal." },
         { od: 10, do: 40, tekst: "Blessing of Might na Pera i Žugu, Wisdom na Niksu i Venosa." },
         { od: 10, do: 40, tekst: "Devotion Aura u dungeonu, Retribution Aura solo." },
-        { od: 10, do: 60, tekst: "Lay on Hands kad healer ili ti padnete nisko; Divine Shield ruši aggro, ne koristi ga kao tank osim za wipe." }
+        { od: 10, do: 60, tekst: "Lay on Hands kad healer ili ti padnete nisko; Divine Shield ruši aggro, ne koristi ga kao tank osim za wipe." },
+        { od: 42, do: 60, tekst: "Solo: Seal of the Crusader, Judgement jednom, pa Seal of Righteousness i Judgement na cooldown. Command ili Righteousness, ne oba." },
+        { od: 42, do: 60, tekst: "Cleanse skida magic, poison i disease (Purify više ne treba). Curse ne možeš skinuti: to rade mage i druid." },
+        { od: 45, do: 60, tekst: "Prije pulla pogledaj PallyPower: crven gumb znači da fali aura, seal, Righteous Fury ili nečiji blessing." },
+        { od: 45, do: 60, tekst: "Cell: desni klik na okvir baci Cleanse, Shift/Ctrl + desni heal. Ljubičast okvir je curse, javi mageu ili druidu." }
       ],
       zadaci: [
         { naziv: "Mining for Dummies quest u startnoj zoni, pa Mining i Herbalism; Righteous Fury u svakom dungeonu", od: 1, do: 10, gotovo: false },
@@ -217,6 +221,12 @@ window.HORDE = {
         { naziv: "Summon Warhorse i Unsealed Wrath odmah na 40", od: 40, do: 41, gotovo: false },
         { naziv: "Dual spec: Protection tank i Retribution; od sad i Intellect", od: 40, do: 42, gotovo: false },
         { naziv: "Tankaj devilsaure u Un'Goru, Niksa skina, koža ide Žugi", od: 40, do: 60, gotovo: false },
+        { naziv: "Un'Goro iz Marshal's Refugea, pa Felwood (Bloodvenom Post) oko 53–54", od: 50, do: 54, gotovo: false },
+        { naziv: "Blacksmithing 186 do 200: Heavy Mithril Gauntlet (6 Mithril Bar + 4 Mageweave) kod Saru Steelfuryja", od: 50, do: 56, gotovo: false },
+        { naziv: "Na 200 Blacksmithinga specijalizacija: Armorsmith za tanka", od: 50, do: 58, gotovo: false },
+        { naziv: "A Taste of Flame: molt Cyrusu (Burning Steppes 94.8, 31.6), pa Bael'Gar u BRD-u", od: 52, do: 58, gotovo: false },
+        { naziv: "The Knight of Mourning (Tirisfal 17.5, 67.5), pa The Reliquary of Tyr; solo oko 56", od: 55, do: 60, gotovo: false },
+        { naziv: "Paladin questovi na 60: Due Sacrifice, Exorcising Terrordale, Justice and Retribution (epski konj)", od: 60, do: 60, gotovo: false },
         { naziv: "Pre-raid BiS lista s profila, Lionheart Helm kao cilj", od: 58, do: 60, gotovo: false }
       ],
       profil: {
