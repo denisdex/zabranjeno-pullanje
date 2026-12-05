@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-04T22:52:16Z",
+ "azurirano": "2026-12-05T02:51:21Z",
  "stavke": [
+  {
+   "datum": "2026-12-05T02:13:31Z",
+   "naslov": "WoW: Forever Hotfixes - December 4, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/19",
+   "izvor": "Blizzard",
+   "sazetak": "December 4, 2026 Classes Hunter Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-04T18:21:47Z",
    "naslov": "Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap",
@@ -32,17 +43,6 @@
     "Podcast"
    ],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-04T00:06:30Z",
-   "naslov": "WoW: Forever Hotfixes - December 3, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
-   "izvor": "Blizzard",
-   "sazetak": "December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-12-03T20:00:25Z",
@@ -73,15 +73,6 @@
    "link": "https://us.forums.blizzard.com/en/wow/t/wow-celebration-pass-wow-forevers-alaketh-rising-comic-december-trading-post-and-more-in-wow%E2%80%A6/2429017/1",
    "izvor": "Blizzard",
    "sazetak": "Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the \"Al'Aketh Rising\" comic, the December Trading Post, a Cuddly Seafoam Grrgle Twitch Drop, and Mythic 2/6 gear in the Labyrinth…",
-   "oznake": [],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-11-24T18:03:28Z",
-   "naslov": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
-   "link": "https://us.forums.blizzard.com/en/wow/t/don%E2%80%99t-miss-the-world-of-warcraft-forever-comic-%E2%80%9Calaketh-rising%E2%80%9D/2427978/1",
-   "izvor": "Blizzard",
-   "sazetak": "Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing threat. To find out why, she plays along, but quickly finds herself overwhelmed by hidden agendas and fanatic devotion. And in a land…",
    "oznake": [],
    "vrsta": "vijest"
   },

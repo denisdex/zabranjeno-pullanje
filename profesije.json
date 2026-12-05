@@ -33,7 +33,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 271,
+          "skill": 274,
           "phase": "stalno"
         },
         {
@@ -1874,6 +1874,12 @@
       "character": "shaman",
       "profession": "Leatherworking",
       "skill": 250
+    },
+    {
+      "date": "2026-12-05",
+      "character": "warrior",
+      "profession": "Mining",
+      "skill": 274
     }
   ],
   "flows": [
