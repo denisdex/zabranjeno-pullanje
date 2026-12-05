@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-05T14:50:54Z",
+ "azurirano": "2026-12-05T16:50:26Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3829,7 +3829,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T21:52:22Z",
+   "zadnjiLogin": "2026-12-05T15:49:10Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -3963,10 +3963,10 @@
     },
     {
      "slot": "Neck",
-     "ime": "Woven Ivy Necklace",
+     "ime": "Mark of Fordring",
      "kvaliteta": "rare",
-     "wowhead": 19159,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134196.jpg"
+     "wowhead": 15411,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
     },
     {
      "slot": "Shoulder",
@@ -4036,17 +4036,17 @@
     },
     {
      "slot": "Trinket 1",
+     "ime": "Cannonball Runner",
+     "kvaliteta": "rare",
+     "wowhead": 13382,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg"
+    },
+    {
+     "slot": "Trinket 2",
      "ime": "Carrot on a Stick",
      "kvaliteta": "uncommon",
      "wowhead": 11122,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
-    },
-    {
-     "slot": "Trinket 2",
-     "ime": "Jewel of the Guard Captain",
-     "kvaliteta": "uncommon",
-     "wowhead": 270225,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg"
     },
     {
      "slot": "Back",
@@ -4103,36 +4103,36 @@
     }
    ],
    "statovi": {
-    "hp": 3531,
+    "hp": 3374,
     "resurs": 2524,
     "resursIme": "Mana",
-    "str": 158,
-    "agi": 206,
-    "sta": 144,
+    "str": 152,
+    "agi": 197,
+    "sta": 134,
     "int": 104,
     "spi": 117,
-    "armor": 1342,
-    "ap": 316,
-    "spellPower": 8,
-    "crit": 4.5,
-    "spellCrit": 8.04,
-    "rangedCrit": 4.5,
-    "dodge": 14.76,
+    "armor": 1324,
+    "ap": 330,
+    "spellPower": 0,
+    "crit": 5.0,
+    "spellCrit": 8.54,
+    "rangedCrit": 5.0,
+    "dodge": 14.59,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 83.2
+    "dps": 84.3
    },
    "reputacije": [
     {
      "ime": "Thunder Bluff",
      "status": "Revered",
-     "vrijednost": 551,
+     "vrijednost": 557,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 6531,
+     "vrijednost": 6537,
      "max": 12000
     },
     {
@@ -4144,7 +4144,7 @@
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4958,
+     "vrijednost": 4965,
      "max": 12000
     },
     {
@@ -4181,7 +4181,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 157
+     "n": 159
     },
     {
      "kat": "Consumables",
@@ -4192,7 +4192,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 83
+     "n": 86
     },
     {
      "kat": "Consumables",
@@ -4207,12 +4207,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 509
+     "n": 515
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 253
+     "n": 261
     },
     {
      "kat": "Reputation",
@@ -4262,7 +4262,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 34
+     "n": 36
     },
     {
      "kat": "Dungeons & Raids",
@@ -4332,17 +4332,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 11764
+     "n": 12158
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9719
+     "n": 10029
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 11678
+     "n": 12012
     },
     {
      "kat": "Creatures",
@@ -4352,44 +4352,44 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6174,
+     "n": 6268,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 86
+     "n": 146
     },
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5960
+     "n": 6131
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5033
+     "n": 5154
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3162,
+     "n": 3178,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 115
+     "n": 119
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 18
+     "n": 20
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 14
+     "n": 16
     },
     {
      "kat": "Dungeons and Raids",
@@ -4419,7 +4419,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 879
+     "n": 899
     },
     {
      "kat": "Quests",
@@ -4429,7 +4429,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 35
+     "n": 37
     },
     {
      "kat": "Skills",
@@ -4489,7 +4489,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 258
+     "n": 275
     },
     {
      "kat": "Professions",
@@ -4504,7 +4504,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 264
+     "n": 268
     },
     {
      "kat": "Travel",
@@ -4525,7 +4525,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 81
+     "n": 82
     },
     {
      "kat": "Social",
@@ -4542,18 +4542,16 @@
     "uLogu": [
      "An Earnest Proposition",
      "Yuka Screwspigot",
-     "Taking Back Silithus",
-     "The Lost Tablets of Mosh'aru",
+     "Securing the Supply Lines",
      "Maerion's Misery",
+     "Paying Back the Pact",
      "Sister Pamela",
      "Winterfall Ritual Totem",
+     "The Final Tablets",
      "Lost Thunderbrew Recipe",
      "Cult Closure",
      "Unfrozen Deliveries",
-     "The Champion of the Banshee Queen",
      "Shards of the Felvine",
-     "KILL ON SIGHT: Dark Iron Dwarves",
-     "Stolen Life",
      "The Videre Elixir",
      "Disharmony of Flame",
      "Cleansing Winds",
@@ -4567,11 +4565,9 @@
      "The Missing Kor'kron",
      "A Thorn in the Paw",
      "Show Me the Money!",
-     "Fragment of the Firelands",
      "Battle Recall",
      "Ravasaur Provisions",
      "Proving Grounds",
-     "A Plague Upon Thee",
      "Blackmaw Magic",
      "Lethtendris's Web",
      "Leather for Inclement Weather",
@@ -4580,7 +4576,7 @@
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 986
+    "zavrseno": 1009
    },
    "mountovi": [
     "White Kodo"
@@ -4595,10 +4591,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-04T22:52:17Z"
+   "azurirano": "2026-12-05T16:50:26Z"
   }
  },
- "provjereno": "2026-12-05T14:50:54Z",
+ "provjereno": "2026-12-05T16:50:26Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4657,7 +4653,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T21:52:22Z",
+    "zadnjiLogin": "2026-12-05T15:49:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
