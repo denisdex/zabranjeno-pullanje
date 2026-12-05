@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-05T16:50:26Z",
+ "azurirano": "2026-12-05T18:50:09Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T23:42:35Z",
+   "zadnjiLogin": "2026-12-05T17:57:37Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -120,7 +120,7 @@
      "ime": "Maelstrom Weapon",
      "rang": 2,
      "stablo": "Enhancement",
-     "opis": "When you deal damage with a melee attack, you have a 39% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
+     "opis": "Increases your chance to hit with spells by 3% and when you deal damage with a melee attack, you have a 39% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec."
     },
     {
      "ime": "Rage of the Farseer",
@@ -162,7 +162,8 @@
      "ime": "Cutthroat Chestguard",
      "kvaliteta": "rare",
      "wowhead": 276739,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Waist",
@@ -176,14 +177,16 @@
      "ime": "Warbear Woolies",
      "kvaliteta": "rare",
      "wowhead": 15065,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Feet",
      "ime": "Bloodmail Boots",
      "kvaliteta": "rare",
      "wowhead": 14616,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Wrist",
@@ -197,7 +200,8 @@
      "ime": "Fists of The Five Thunders",
      "kvaliteta": "epic",
      "wowhead": 227022,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Finger 1",
@@ -283,15 +287,15 @@
     }
    ],
    "statovi": {
-    "hp": 4150,
+    "hp": 4450,
     "resurs": 3535,
     "resursIme": "Mana",
     "str": 207,
     "agi": 75,
-    "sta": 210,
+    "sta": 230,
     "int": 153,
     "spi": 128,
-    "armor": 2097,
+    "armor": 2257,
     "ap": 803,
     "spellPower": 79,
     "crit": 15.97,
@@ -304,27 +308,33 @@
    },
    "reputacije": [
     {
+     "ime": "Frostwolf Clan",
+     "status": "Revered",
+     "vrijednost": 7041,
+     "max": 21000
+    },
+    {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 1180,
+     "vrijednost": 2265,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 8488,
+     "vrijednost": 8778,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 6433,
+     "vrijednost": 6723,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 4007,
+     "vrijednost": 4372,
      "max": 12000
     },
     {
@@ -344,24 +354,18 @@
      "status": "Honored",
      "vrijednost": 262,
      "max": 12000
-    },
-    {
-     "ime": "Powderfuse",
-     "status": "Friendly",
-     "vrijednost": 5967,
-     "max": 6000
     }
    ],
    "statistika": [
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 215
+     "n": 216
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 58
+     "n": 62
     },
     {
      "kat": "Consumables",
@@ -387,7 +391,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 934
+     "n": 941
     },
     {
      "kat": "Consumables",
@@ -397,12 +401,12 @@
     {
      "kat": "Reputation",
      "ime": "Most factions at Revered or higher",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "Reputation",
@@ -437,32 +441,32 @@
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
-     "n": 49
+     "n": 87
     },
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from opposite faction",
-     "n": 46
+     "n": 84
     },
     {
      "kat": "Battlegrounds",
      "ime": "Battlegrounds played",
-     "n": 5
+     "n": 28
     },
     {
      "kat": "Battlegrounds",
      "ime": "Battlegrounds won",
-     "n": 2
+     "n": 13
     },
     {
      "kat": "Battlegrounds",
      "ime": "Alterac Valley battles",
-     "n": 2
+     "n": 25
     },
     {
      "kat": "Battlegrounds",
      "ime": "Alterac Valley victories",
-     "n": 1
+     "n": 12
     },
     {
      "kat": "Battlegrounds",
@@ -607,17 +611,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18441
+     "n": 20578
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13641
+     "n": 15620
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 17958
+     "n": 19663
     },
     {
      "kat": "Creatures",
@@ -627,7 +631,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8557,
+     "n": 10175,
      "opis": "Humanoid"
     },
     {
@@ -638,7 +642,7 @@
     {
      "kat": "Honorable Kills",
      "ime": "Total Honorable Kills",
-     "n": 232
+     "n": 664
     },
     {
      "kat": "Honorable Kills",
@@ -654,18 +658,18 @@
     {
      "kat": "Honorable Kills",
      "ime": "Battleground Honorable Kills",
-     "n": 187
+     "n": 619
     },
     {
      "kat": "Honorable Kills",
      "ime": "Battleground with the most Honorable Kills",
-     "n": 105,
-     "opis": "Arathi Basin"
+     "n": 483,
+     "opis": "Alterac Valley"
     },
     {
      "kat": "Honorable Kills",
      "ime": "Alterac Valley Honorable Kills",
-     "n": 51
+     "n": 483
     },
     {
      "kat": "Honorable Kills",
@@ -685,7 +689,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8029
+     "n": 8109
     },
     {
      "kat": "Killing Blows",
@@ -701,18 +705,18 @@
     {
      "kat": "Killing Blows",
      "ime": "Battleground Killing Blows",
-     "n": 17
+     "n": 97
     },
     {
      "kat": "Killing Blows",
      "ime": "Battleground with the most Killing Blows",
-     "n": 12,
-     "opis": "Arathi Basin"
+     "n": 82,
+     "opis": "Alterac Valley"
     },
     {
      "kat": "Killing Blows",
      "ime": "Alterac Valley Killing Blows",
-     "n": 2
+     "n": 82
     },
     {
      "kat": "Killing Blows",
@@ -727,12 +731,12 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 231
+     "n": 284
     },
     {
      "kat": "Battlegrounds",
      "ime": "Deaths in Alterac Valley",
-     "n": 14
+     "n": 67
     },
     {
      "kat": "Battlegrounds",
@@ -752,7 +756,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Deaths from Vanndar Stormpike",
-     "n": 1
+     "n": 3
     },
     {
      "kat": "Dungeons and Raids",
@@ -812,12 +816,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 934
+     "n": 943
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 58.375
+     "n": 58.9375
     },
     {
      "kat": "Quests",
@@ -897,7 +901,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 414
+     "n": 417
     },
     {
      "kat": "Travel",
@@ -925,6 +929,7 @@
      "A Taste of Flame",
      "Deadwood Ritual Totem",
      "Winterfall Ritual Totem",
+     "The Darkmoon Faire",
      "Dark Iron Legacy",
      "Anthion's Strange Request",
      "The Great Ezra Grimm",
@@ -932,7 +937,9 @@
      "Unfrozen Deliveries",
      "KILL ON SIGHT: High Ranking Dark Iron Officials",
      "The Active Agent",
+     "Capture a Mine",
      "Operative Bijou",
+     "Irondeep Supplies",
      "The Darkstone Tablet",
      "The Pack Mistress",
      "The Love Potion",
@@ -953,7 +960,7 @@
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1095
+    "zavrseno": 1108
    },
    "mountovi": [
     "Black Wolf",
@@ -964,18 +971,18 @@
     "Sprite Darter Hatchling"
    ],
    "pvp": {
-    "hk": 232,
+    "hk": 664,
     "rang": 0
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-05T00:51:47Z"
+   "azurirano": "2026-12-05T18:50:09Z"
   },
   "Melee Kitic": {
    "level": 54,
-   "xp": 100734,
+   "xp": 147311,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-05T10:48:57Z",
+   "zadnjiLogin": "2026-12-05T17:29:46Z",
    "izvor": "Blizzard API",
    "talenti": [
     7,
@@ -1084,10 +1091,10 @@
    "oprema": [
     {
      "slot": "Head",
-     "ime": "Chromite Barbute",
+     "ime": "Lofty Helm of the Tiger",
      "kvaliteta": "uncommon",
-     "wowhead": 8142,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133124.jpg"
+     "wowhead": 14925,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133078.jpg"
     },
     {
      "slot": "Neck",
@@ -1189,16 +1196,14 @@
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "enchant": "Sharpened +6"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Rock on Stick",
      "kvaliteta": "rare",
      "wowhead": 279852,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133046.jpg",
-     "enchant": "Weighted +6"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133046.jpg"
     },
     {
      "slot": "Ranged",
@@ -1211,7 +1216,7 @@
    "profesije": [
     {
      "name": "Mining",
-     "skill": 274,
+     "skill": 285,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -1244,45 +1249,45 @@
     "hp": 3554,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 203,
-    "agi": 140,
+    "str": 208,
+    "agi": 145,
     "sta": 169,
     "int": 26,
     "spi": 45,
-    "armor": 2951,
-    "ap": 652,
+    "armor": 3054,
+    "ap": 662,
     "spellPower": 8,
-    "crit": 13.83,
+    "crit": 14.11,
     "spellCrit": 1.0,
     "rangedCrit": 1.0,
-    "dodge": 7.63,
-    "parry": 6.76,
-    "block": 4.76,
-    "dps": 84.0
+    "dodge": 7.99,
+    "parry": 6.84,
+    "block": 4.84,
+    "dps": 82.5
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 11383,
+     "vrijednost": 11708,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 7230,
+     "vrijednost": 7330,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 4765,
+     "vrijednost": 4865,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 3538,
+     "vrijednost": 3713,
      "max": 12000
     },
     {
@@ -1330,7 +1335,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 59
+     "n": 60
     },
     {
      "kat": "Consumables",
@@ -1340,7 +1345,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 151
+     "n": 154
     },
     {
      "kat": "Consumables",
@@ -1405,7 +1410,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Boss Kills",
@@ -1480,17 +1485,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12186
+     "n": 12260
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9923
+     "n": 9997
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12074
+     "n": 12148
     },
     {
      "kat": "Creatures",
@@ -1500,7 +1505,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6722,
+     "n": 6788,
      "opis": "Humanoid"
     },
     {
@@ -1527,12 +1532,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6331
+     "n": 6393
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4532
+     "n": 4594
     },
     {
      "kat": "Killing Blows",
@@ -1543,7 +1548,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 105
+     "n": 107
     },
     {
      "kat": "Dungeons and Raids",
@@ -1569,6 +1574,11 @@
      "kat": "World",
      "ime": "Deaths from falling",
      "n": 7
+    },
+    {
+     "kat": "World",
+     "ime": "Deaths from fire and lava",
+     "n": 2
     },
     {
      "kat": "Resurrection",
@@ -1598,17 +1608,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 667
+     "n": 678
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 166.75
+     "n": 169.5
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 68
+     "n": 69
     },
     {
      "kat": "Skills",
@@ -1688,7 +1698,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 163
+     "n": 168
     },
     {
      "kat": "Travel",
@@ -1714,24 +1724,34 @@
    ],
    "questovi": {
     "uLogu": [
-     "... and a Batch of Ooze",
      "Taking Back Silithus",
-     "Vivian Lagrave",
+     "Broodling Essence",
      "Satyr Hooves",
+     "Ribbly Screwspigot",
      "The Darkmoon Faire",
+     "Dark Iron Legacy",
+     "Lost Thunderbrew Recipe",
+     "Voodoo Feathers",
+     "The Champion of the Banshee Queen",
+     "KILL ON SIGHT: Dark Iron Dwarves",
      "Remote Contact",
      "A Sample of Slime...",
      "Camp Mojache",
+     "Tablet of the Seven",
      "Seeping Corruption",
      "Dragonmaw Shinbones",
-     "Warrior Kinship",
      "The Strength of Corruption",
+     "Disharmony of Flame",
      "It's a Secret to Everybody",
+     "The Rise of the Machines",
+     "Dreadmaul Rock",
      "The New Frontier",
      "Fragment of the Firelands",
+     "The Heart of the Mountain",
+     "The Temple of Atal'Hakkar",
      "The New Springs"
     ],
-    "zavrseno": 736
+    "zavrseno": 747
    },
    "mountovi": [
     "Brown Wolf"
@@ -1745,7 +1765,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-05T10:50:29Z"
+   "azurirano": "2026-12-05T18:50:09Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4594,7 +4614,7 @@
    "azurirano": "2026-12-05T16:50:26Z"
   }
  },
- "provjereno": "2026-12-05T16:50:26Z",
+ "provjereno": "2026-12-05T18:50:09Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4609,7 +4629,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T23:42:35Z",
+    "zadnjiLogin": "2026-12-05T17:57:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4631,7 +4651,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T10:48:57Z",
+    "zadnjiLogin": "2026-12-05T17:29:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -4646,6 +4666,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
+    "ime": "Divlji Druid",
+    "level": 60,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 4,
+    "slug": "divlji-druid",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-05T17:51:21Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
+   },
+   {
     "ime": "Venos Xx",
     "level": 60,
     "klasa": "Druid",
@@ -4655,17 +4686,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-05T15:49:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
-   },
-   {
-    "ime": "Divlji Druid",
-    "level": 58,
-    "klasa": "Druid",
-    "rasa": "Tauren",
-    "rang": 4,
-    "slug": "divlji-druid",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-04T22:06:02Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
     "ime": "Jebothe Dan",
@@ -5460,6 +5480,11 @@
     "2026-12-05T10:50:29Z",
     54,
     100734
+   ],
+   [
+    "2026-12-05T18:50:09Z",
+    54,
+    147311
    ]
   ],
   "Janica Frostelich": [
