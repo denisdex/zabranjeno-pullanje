@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-04T22:52:17Z",
+ "azurirano": "2026-12-05T00:51:47Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-04T17:18:36Z",
+   "zadnjiLogin": "2026-12-04T23:42:35Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -253,8 +253,8 @@
    "profesije": [
     {
      "name": "Leatherworking",
-     "skill": 150,
-     "max": 225,
+     "skill": 250,
+     "max": 300,
      "vrsta": "primarna"
     },
     {
@@ -306,25 +306,25 @@
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 1030,
+     "vrijednost": 1180,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 8413,
+     "vrijednost": 8488,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 6358,
+     "vrijednost": 6433,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 3782,
+     "vrijednost": 4007,
      "max": 12000
     },
     {
@@ -412,7 +412,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 31
+     "n": 30
     },
     {
      "kat": "Gear",
@@ -812,12 +812,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 931
+     "n": 934
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 62.06666666666667
+     "n": 58.375
     },
     {
      "kat": "Quests",
@@ -882,12 +882,12 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 150
+     "n": 250
     },
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 68
+     "n": 174
     },
     {
      "kat": "Professions",
@@ -897,7 +897,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 410
+     "n": 414
     },
     {
      "kat": "Travel",
@@ -923,7 +923,6 @@
    "questovi": {
     "uLogu": [
      "A Taste of Flame",
-     "The Dark Crystal",
      "Deadwood Ritual Totem",
      "Winterfall Ritual Totem",
      "Dark Iron Legacy",
@@ -933,7 +932,6 @@
      "Unfrozen Deliveries",
      "KILL ON SIGHT: High Ranking Dark Iron Officials",
      "The Active Agent",
-     "Essence of Seeping Slimes",
      "Operative Bijou",
      "The Darkstone Tablet",
      "The Pack Mistress",
@@ -955,7 +953,7 @@
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1093
+    "zavrseno": 1095
    },
    "mountovi": [
     "Black Wolf",
@@ -971,7 +969,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-04T18:52:35Z"
+   "azurirano": "2026-12-05T00:51:47Z"
   },
   "Melee Kitic": {
    "level": 53,
@@ -4590,7 +4588,7 @@
    "azurirano": "2026-12-04T22:52:17Z"
   }
  },
- "provjereno": "2026-12-04T22:52:17Z",
+ "provjereno": "2026-12-05T00:51:47Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4605,7 +4603,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T17:18:36Z",
+    "zadnjiLogin": "2026-12-04T23:42:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
