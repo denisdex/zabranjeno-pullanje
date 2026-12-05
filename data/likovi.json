@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-05T20:50:27Z",
+ "azurirano": "2026-12-05T22:50:40Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -980,9 +980,9 @@
   },
   "Melee Kitic": {
    "level": 55,
-   "xp": 10242,
+   "xp": 10792,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-05T20:32:02Z",
+   "zadnjiLogin": "2026-12-05T21:01:22Z",
    "izvor": "Blizzard API",
    "talenti": [
     8,
@@ -1269,25 +1269,25 @@
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 11768,
+     "vrijednost": 11771,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 7457,
+     "vrijednost": 7460,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 4917,
+     "vrijednost": 4927,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 3841,
+     "vrijednost": 3843,
      "max": 12000
     },
     {
@@ -1608,12 +1608,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 683
+     "n": 684
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 136.6
+     "n": 136.8
     },
     {
      "kat": "Quests",
@@ -1698,7 +1698,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 170
+     "n": 171
     },
     {
      "kat": "Travel",
@@ -1729,6 +1729,7 @@
      "Mother's Milk",
      "The Darkmoon Faire",
      "Dark Iron Legacy",
+     "Rabine Saturna",
      "Lost Thunderbrew Recipe",
      "Voodoo Feathers",
      "The Champion of the Banshee Queen",
@@ -1746,7 +1747,6 @@
      "The Pack Mistress",
      "The Rise of the Machines",
      "Felnok Steelspring",
-     "The New Frontier",
      "Fragment of the Firelands",
      "En-Ay-Es-Tee-Why",
      "The Heart of the Mountain",
@@ -1754,7 +1754,7 @@
      "The New Springs",
      "Warlord's Command"
     ],
-    "zavrseno": 752
+    "zavrseno": 755
    },
    "mountovi": [
     "Brown Wolf"
@@ -1768,7 +1768,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-05T20:50:27Z"
+   "azurirano": "2026-12-05T22:50:40Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4617,7 +4617,7 @@
    "azurirano": "2026-12-05T16:50:26Z"
   }
  },
- "provjereno": "2026-12-05T20:50:27Z",
+ "provjereno": "2026-12-05T22:50:40Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4654,7 +4654,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T20:32:02Z",
+    "zadnjiLogin": "2026-12-05T21:01:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -4676,7 +4676,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T17:51:21Z",
+    "zadnjiLogin": "2026-12-05T21:45:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -5493,6 +5493,11 @@
     "2026-12-05T20:50:27Z",
     55,
     10242
+   ],
+   [
+    "2026-12-05T22:50:40Z",
+    55,
+    10792
    ]
   ],
   "Janica Frostelich": [
