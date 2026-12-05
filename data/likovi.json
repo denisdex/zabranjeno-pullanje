@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-05T18:50:09Z",
+ "azurirano": "2026-12-05T20:50:27Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -979,13 +979,13 @@
    "azurirano": "2026-12-05T18:50:09Z"
   },
   "Melee Kitic": {
-   "level": 54,
-   "xp": 147311,
+   "level": 55,
+   "xp": 10242,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-05T17:29:46Z",
+   "zadnjiLogin": "2026-12-05T20:32:02Z",
    "izvor": "Blizzard API",
    "talenti": [
-    7,
+    8,
     38,
     0
    ],
@@ -1005,9 +1005,9 @@
     },
     {
      "ime": "Improved Tactical Mastery",
-     "rang": 2,
+     "rang": 3,
      "stablo": "Arms",
-     "opis": "Tactical Mastery lets you retain up to an additional 10 Rage when you change stances."
+     "opis": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances."
     },
     {
      "ime": "Cruelty",
@@ -1172,10 +1172,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Carrot on a Stick",
+     "ime": "Rune of the Guard Captain",
      "kvaliteta": "uncommon",
-     "wowhead": 11122,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
+     "wowhead": 19120,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -1216,7 +1216,7 @@
    "profesije": [
     {
      "name": "Mining",
-     "skill": 285,
+     "skill": 297,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -1246,72 +1246,72 @@
     }
    ],
    "statovi": {
-    "hp": 3554,
+    "hp": 3644,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 208,
-    "agi": 145,
-    "sta": 169,
+    "str": 211,
+    "agi": 146,
+    "sta": 171,
     "int": 26,
     "spi": 45,
-    "armor": 3054,
-    "ap": 662,
-    "spellPower": 8,
-    "crit": 14.11,
+    "armor": 3056,
+    "ap": 713,
+    "spellPower": 24,
+    "crit": 13.78,
     "spellCrit": 1.0,
     "rangedCrit": 1.0,
-    "dodge": 7.99,
-    "parry": 6.84,
-    "block": 4.84,
-    "dps": 82.5
+    "dodge": 7.7,
+    "parry": 6.68,
+    "block": 4.68,
+    "dps": 86.1
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 11708,
+     "vrijednost": 11768,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 7330,
+     "vrijednost": 7457,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 4865,
+     "vrijednost": 4917,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 3713,
+     "vrijednost": 3841,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 5637,
+     "vrijednost": 5737,
      "max": 6000
     },
     {
      "ime": "Gadgetzan",
      "status": "Friendly",
-     "vrijednost": 4873,
+     "vrijednost": 4973,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 4413,
+     "vrijednost": 4513,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 4193,
+     "vrijednost": 4293,
      "max": 6000
     }
    ],
@@ -1324,7 +1324,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 159
+     "n": 161
     },
     {
      "kat": "Consumables",
@@ -1335,7 +1335,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 60
+     "n": 64
     },
     {
      "kat": "Consumables",
@@ -1345,7 +1345,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 154
+     "n": 162
     },
     {
      "kat": "Consumables",
@@ -1405,7 +1405,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 38
+     "n": 39
     },
     {
      "kat": "Dungeons & Raids",
@@ -1485,17 +1485,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12260
+     "n": 12311
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 9997
+     "n": 10047
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12148
+     "n": 12198
     },
     {
      "kat": "Creatures",
@@ -1505,13 +1505,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6788,
+     "n": 6805,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 111
+     "n": 112
     },
     {
      "kat": "Honorable Kills",
@@ -1532,12 +1532,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6393
+     "n": 6444
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4594
+     "n": 4645
     },
     {
      "kat": "Killing Blows",
@@ -1548,7 +1548,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 107
+     "n": 110
     },
     {
      "kat": "Dungeons and Raids",
@@ -1608,17 +1608,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 678
+     "n": 683
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 169.5
+     "n": 136.6
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 69
+     "n": 72
     },
     {
      "kat": "Skills",
@@ -1688,7 +1688,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 274
+     "n": 297
     },
     {
      "kat": "Professions",
@@ -1698,7 +1698,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 168
+     "n": 170
     },
     {
      "kat": "Travel",
@@ -1725,9 +1725,8 @@
    "questovi": {
     "uLogu": [
      "Taking Back Silithus",
-     "Broodling Essence",
-     "Satyr Hooves",
      "Ribbly Screwspigot",
+     "Mother's Milk",
      "The Darkmoon Faire",
      "Dark Iron Legacy",
      "Lost Thunderbrew Recipe",
@@ -1739,19 +1738,23 @@
      "Camp Mojache",
      "Tablet of the Seven",
      "Seeping Corruption",
-     "Dragonmaw Shinbones",
+     "Kibler's Exotic Pets",
      "The Strength of Corruption",
      "Disharmony of Flame",
      "It's a Secret to Everybody",
+     "Operative Bijou",
+     "The Pack Mistress",
      "The Rise of the Machines",
-     "Dreadmaul Rock",
+     "Felnok Steelspring",
      "The New Frontier",
      "Fragment of the Firelands",
+     "En-Ay-Es-Tee-Why",
      "The Heart of the Mountain",
      "The Temple of Atal'Hakkar",
-     "The New Springs"
+     "The New Springs",
+     "Warlord's Command"
     ],
-    "zavrseno": 747
+    "zavrseno": 752
    },
    "mountovi": [
     "Brown Wolf"
@@ -1765,7 +1768,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-05T18:50:09Z"
+   "azurirano": "2026-12-05T20:50:27Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4614,7 +4617,7 @@
    "azurirano": "2026-12-05T16:50:26Z"
   }
  },
- "provjereno": "2026-12-05T18:50:09Z",
+ "provjereno": "2026-12-05T20:50:27Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4645,13 +4648,13 @@
    },
    {
     "ime": "Melee Kitic",
-    "level": 54,
+    "level": 55,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T17:29:46Z",
+    "zadnjiLogin": "2026-12-05T20:32:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5485,6 +5488,11 @@
     "2026-12-05T18:50:09Z",
     54,
     147311
+   ],
+   [
+    "2026-12-05T20:50:27Z",
+    55,
+    10242
    ]
   ],
   "Janica Frostelich": [
