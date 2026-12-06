@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-06T16:49:59Z",
+ "azurirano": "2026-12-06T18:50:12Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T04:03:08Z",
+   "zadnjiLogin": "2026-12-06T16:50:38Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -269,7 +269,7 @@
     },
     {
      "name": "Fishing",
-     "skill": 243,
+     "skill": 300,
      "max": 300,
      "vrsta": "sekundarna"
     },
@@ -290,15 +290,15 @@
     "int": 153,
     "spi": 128,
     "armor": 2257,
-    "ap": 781,
-    "spellPower": 79,
+    "ap": 809,
+    "spellPower": 95,
     "crit": 18.01,
     "spellCrit": 17.39,
     "rangedCrit": 12.5,
     "dodge": 5.43,
     "parry": 4.92,
     "block": 4.92,
-    "dps": 112.3
+    "dps": 114.3
    },
    "reputacije": [
     {
@@ -354,12 +354,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 216
+     "n": 217
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 63
+     "n": 64
     },
     {
      "kat": "Consumables",
@@ -385,7 +385,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 958
+     "n": 969
     },
     {
      "kat": "Consumables",
@@ -495,7 +495,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 68
+     "n": 70
     },
     {
      "kat": "Dungeons & Raids",
@@ -610,17 +610,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 21873
+     "n": 22193
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 16825
+     "n": 17034
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 20757
+     "n": 21077
     },
     {
      "kat": "Creatures",
@@ -630,7 +630,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 11101,
+     "n": 11202,
      "opis": "Humanoid"
     },
     {
@@ -688,17 +688,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8294
+     "n": 8423
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6025
+     "n": 6094
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3401,
+     "n": 3408,
      "opis": "Kalimdor"
     },
     {
@@ -730,7 +730,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 337
+     "n": 338
     },
     {
      "kat": "Battlegrounds",
@@ -760,12 +760,12 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 37
+     "n": 38
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 28
+     "n": 29
     },
     {
      "kat": "Dungeons and Raids",
@@ -780,7 +780,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 10
+     "n": 11
     },
     {
      "kat": "World",
@@ -875,12 +875,12 @@
     {
      "kat": "Secondary Skills",
      "ime": "Fish caught",
-     "n": 905
+     "n": 1416
     },
     {
      "kat": "Secondary Skills",
      "ime": "Fish and other things caught",
-     "n": 905
+     "n": 1416
     },
     {
      "kat": "Professions",
@@ -900,7 +900,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 423
+     "n": 429
     },
     {
      "kat": "Travel",
@@ -951,14 +951,13 @@
      "Lethtendris's Web",
      "The Heart of the Mountain",
      "Houses of the Holy",
-     "In Demand - Titan Relics",
      "For Great Honor",
      "Plagued Hatchlings",
      "It's Dangerous to Go Alone",
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1113
+    "zavrseno": 1117
    },
    "mountovi": [
     "Black Wolf",
@@ -974,7 +973,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-06T04:50:03Z"
+   "azurirano": "2026-12-06T18:50:12Z"
   },
   "Melee Kitic": {
    "level": 55,
@@ -3879,7 +3878,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T16:08:44Z",
+   "zadnjiLogin": "2026-12-06T17:19:12Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4644,10 +4643,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-06T16:49:59Z"
+   "azurirano": "2026-12-06T18:50:12Z"
   }
  },
- "provjereno": "2026-12-06T16:49:59Z",
+ "provjereno": "2026-12-06T18:50:12Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4717,7 +4716,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T16:08:44Z",
+    "zadnjiLogin": "2026-12-06T17:19:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
