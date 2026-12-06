@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T14:50:19Z",
+ "azurirano": "2026-12-06T16:49:59Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -978,9 +978,9 @@
   },
   "Melee Kitic": {
    "level": 55,
-   "xp": 96967,
+   "xp": 104210,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T13:28:16Z",
+   "zadnjiLogin": "2026-12-06T15:25:04Z",
    "izvor": "Blizzard API",
    "talenti": [
     8,
@@ -1255,7 +1255,7 @@
     "armor": 3282,
     "ap": 715,
     "spellPower": 24,
-    "crit": 13.48,
+    "crit": 13.52,
     "spellCrit": 2.0,
     "rangedCrit": 2.0,
     "dodge": 6.6,
@@ -1363,7 +1363,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 22
+     "n": 23
     },
     {
      "kat": "Gear",
@@ -1483,17 +1483,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12930
+     "n": 12951
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10632
+     "n": 10652
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12811
+     "n": 12831
     },
     {
      "kat": "Creatures",
@@ -1503,13 +1503,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7058,
+     "n": 7078,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 118
+     "n": 119
     },
     {
      "kat": "Honorable Kills",
@@ -1530,17 +1530,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6628
+     "n": 6643
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4647
+     "n": 4662
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2432,
+     "n": 2447,
      "opis": "Kalimdor"
     },
     {
@@ -1606,12 +1606,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 691
+     "n": 692
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 138.2
+     "n": 138.4
     },
     {
      "kat": "Quests",
@@ -1756,7 +1756,7 @@
      "The New Springs",
      "Warlord's Command"
     ],
-    "zavrseno": 762
+    "zavrseno": 763
    },
    "mountovi": [
     "Brown Wolf"
@@ -1770,7 +1770,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-06T14:50:19Z"
+   "azurirano": "2026-12-06T16:49:59Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -2277,13 +2277,13 @@
    "azurirano": "2026-11-08T21:54:18Z"
   },
   "Nikola Roguevic": {
-   "level": 57,
-   "xp": 73272,
+   "level": 58,
+   "xp": 31919,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T10:46:20Z",
+   "zadnjiLogin": "2026-12-06T16:27:31Z",
    "izvor": "Blizzard API",
    "talenti": [
-    13,
+    14,
     35,
     0
    ],
@@ -2309,9 +2309,9 @@
     },
     {
      "ime": "Vigor",
-     "rang": 1,
+     "rang": 2,
      "stablo": "Assassination",
-     "opis": "Increases your maximum Energy by 5."
+     "opis": "Increases your maximum Energy by 10."
     },
     {
      "ime": "Lethality",
@@ -2516,7 +2516,7 @@
      "kvaliteta": "rare",
      "wowhead": 17705,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "enchant": "Instant Poison V (143 |4Charge:Charges;)"
+     "enchant": "Instant Poison V (107 |4Charge:Charges;)"
     },
     {
      "slot": "Off Hand",
@@ -2524,7 +2524,7 @@
      "kvaliteta": "rare",
      "wowhead": 279474,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
-     "enchant": "Instant Poison V (147 |4Charge:Charges;)"
+     "enchant": "Instant Poison V (131 |4Charge:Charges;)"
     },
     {
      "slot": "Ranged",
@@ -2567,24 +2567,24 @@
     }
    ],
    "statovi": {
-    "hp": 3635,
-    "resurs": 105,
+    "hp": 3700,
+    "resurs": 110,
     "resursIme": "Energy",
-    "str": 93,
-    "agi": 189,
-    "sta": 169,
+    "str": 94,
+    "agi": 192,
+    "sta": 170,
     "int": 32,
-    "spi": 56,
-    "armor": 1323,
-    "ap": 649,
+    "spi": 57,
+    "armor": 1329,
+    "ap": 655,
     "spellPower": 24,
-    "crit": 15.88,
-    "spellCrit": 9.0,
-    "rangedCrit": 14.28,
-    "dodge": 14.57,
-    "parry": 10.68,
+    "crit": 15.75,
+    "spellCrit": 14.0,
+    "rangedCrit": 14.07,
+    "dodge": 14.4,
+    "parry": 10.6,
     "block": 0.0,
-    "dps": 81.5
+    "dps": 82.0
    },
    "reputacije": [
     {
@@ -2645,18 +2645,18 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 110
+     "n": 113
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 70,
+     "n": 73,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 77
+     "n": 79
     },
     {
      "kat": "Consumables",
@@ -2671,7 +2671,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 165
+     "n": 169
     },
     {
      "kat": "Reputation",
@@ -2691,7 +2691,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 21
+     "n": 23
     },
     {
      "kat": "Gear",
@@ -2811,17 +2811,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15400
+     "n": 15514
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 12215
+     "n": 12326
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15241
+     "n": 15355
     },
     {
      "kat": "Creatures",
@@ -2831,7 +2831,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8141,
+     "n": 8209,
      "opis": "Humanoid"
     },
     {
@@ -2858,12 +2858,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7828
+     "n": 7944
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5436
+     "n": 5552
     },
     {
      "kat": "Killing Blows",
@@ -2874,7 +2874,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 60
+     "n": 63
     },
     {
      "kat": "Dungeons and Raids",
@@ -2909,7 +2909,7 @@
     {
      "kat": "Resurrection",
      "ime": "Spirit returned to body by shamans",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Resurrection",
@@ -2919,17 +2919,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 803
+     "n": 832
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 33.458333333333336
+     "n": 33.28
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 62
+     "n": 66
     },
     {
      "kat": "Skills",
@@ -2969,7 +2969,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "First Aid Manuals learned",
-     "n": 38
+     "n": 40
     },
     {
      "kat": "Secondary Skills",
@@ -3004,7 +3004,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 261
+     "n": 262
     },
     {
      "kat": "Travel",
@@ -3041,43 +3041,46 @@
    "questovi": {
     "uLogu": [
      "Shroud of the Winter Wilds",
+     "Flags of Our Forebears",
+     "Stemming the Demon Tide",
      "Halt the Hail",
-     "The Spider God",
      "Ribbly Screwspigot",
      "Winterfall Ritual Totem",
      "Mother's Milk",
      "Lost Thunderbrew Recipe",
      "KILL ON SIGHT: High Ranking Dark Iron Officials",
-     "Farsight Guided",
      "Kibler's Exotic Pets",
      "Meet at the Grave",
      "Premiere Parts",
+     "Wake Memories",
+     "Aid from Moonglade",
      "Are We There, Yeti?",
      "Uncle Carlin",
-     "The Experimental Method",
      "Ursius of the Shardtooth",
+     "Cleansing Winds",
      "Operative Bijou",
      "The Rise of the Machines",
      "The Pack Mistress",
      "Disharmony of Fire",
-     "The Dying God",
+     "Siphoned Ephemeral Essence",
+     "A Revenge Now Bitter",
      "The Last Element",
-     "The Spirits of Southwind",
-     "Amalgamated Marrow",
+     "Barkskin Beginnings",
      "Fragment of the Firelands",
-     "Deadwood of the North",
-     "More Valuable Than Gold",
+     "Tribal Colors",
      "En-Ay-Es-Tee-Why",
      "Blackmaw Magic",
      "Lethtendris's Web",
+     "Windswept Wards",
      "The Heart of the Mountain",
      "Commander Gor'shak",
+     "Kits and Cats",
      "Strange Sources",
      "Luck Be With You",
      "Toxic Horrors",
      "Warlord's Command"
     ],
-    "zavrseno": 892
+    "zavrseno": 926
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3096,7 +3099,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-06T10:50:21Z"
+   "azurirano": "2026-12-06T16:49:59Z"
   },
   "Arsen Deadic": {
    "level": 53,
@@ -3876,7 +3879,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T13:14:08Z",
+   "zadnjiLogin": "2026-12-06T16:08:44Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4159,7 +4162,7 @@
     "spi": 112,
     "armor": 1317,
     "ap": 346,
-    "spellPower": 8,
+    "spellPower": 24,
     "crit": 5.5,
     "spellCrit": 9.2,
     "rangedCrit": 5.5,
@@ -4227,7 +4230,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 170
+     "n": 172
     },
     {
      "kat": "Consumables",
@@ -4253,12 +4256,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 551
+     "n": 552
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 263
+     "n": 264
     },
     {
      "kat": "Reputation",
@@ -4378,17 +4381,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12625
+     "n": 12656
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10493
+     "n": 10524
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12479
+     "n": 12510
     },
     {
      "kat": "Creatures",
@@ -4409,23 +4412,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6249
+     "n": 6280
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5272
+     "n": 5303
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3272,
+     "n": 3302,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 122
+     "n": 123
     },
     {
      "kat": "Dungeons and Raids",
@@ -4465,7 +4468,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 909
+     "n": 915
     },
     {
      "kat": "Quests",
@@ -4550,7 +4553,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 282
+     "n": 288
     },
     {
      "kat": "Travel",
@@ -4571,7 +4574,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 84
+     "n": 86
     },
     {
      "kat": "Social",
@@ -4586,18 +4589,17 @@
    ],
    "questovi": {
     "uLogu": [
-     "Maerion's Misery",
      "Ribbly Screwspigot",
      "Paying Back the Pact",
      "Sister Pamela",
      "Winterfall Ritual Totem",
      "The Final Tablets",
      "Lost Thunderbrew Recipe",
-     "Hunting for Ectoplasm",
      "Cult Closure",
      "Unfrozen Deliveries",
      "Shards of the Felvine",
      "The Videre Elixir",
+     "Just Compensation",
      "Cleansing Winds",
      "Operative Bijou",
      "The Rise of the Machines",
@@ -4627,7 +4629,7 @@
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1035
+    "zavrseno": 1041
    },
    "mountovi": [
     "White Kodo"
@@ -4642,10 +4644,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-06T14:50:19Z"
+   "azurirano": "2026-12-06T16:49:59Z"
   }
  },
- "provjereno": "2026-12-06T14:50:19Z",
+ "provjereno": "2026-12-06T16:49:59Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4660,18 +4662,18 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T04:03:08Z",
+    "zadnjiLogin": "2026-12-06T16:50:38Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
     "ime": "Nikola Roguevic",
-    "level": 57,
+    "level": 58,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T10:46:20Z",
+    "zadnjiLogin": "2026-12-06T16:27:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4682,7 +4684,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T13:28:16Z",
+    "zadnjiLogin": "2026-12-06T15:25:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -4704,7 +4706,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T12:24:39Z",
+    "zadnjiLogin": "2026-12-06T15:15:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -4715,7 +4717,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T13:14:08Z",
+    "zadnjiLogin": "2026-12-06T16:08:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -5536,6 +5538,11 @@
     "2026-12-06T14:50:19Z",
     55,
     96967
+   ],
+   [
+    "2026-12-06T16:49:59Z",
+    55,
+    104210
    ]
   ],
   "Janica Frostelich": [
@@ -5925,6 +5932,11 @@
     "2026-12-06T06:50:19Z",
     57,
     73272
+   ],
+   [
+    "2026-12-06T16:49:59Z",
+    58,
+    31919
    ]
   ],
   "Arsen Deadic": [
