@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T20:49:42Z",
+ "azurirano": "2026-12-06T22:49:27Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3878,20 +3878,38 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T19:01:59Z",
+   "zadnjiLogin": "2026-12-06T22:14:06Z",
    "izvor": "Blizzard API",
    "talenti": [
-    9,
-    31,
-    11
+    38,
+    0,
+    13
    ],
-   "specka": "Feral Combat",
+   "specka": "Balance",
    "talentiPopis": [
+    {
+     "ime": "Starlight Wrath",
+     "rang": 5,
+     "stablo": "Balance",
+     "opis": "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%."
+    },
     {
      "ime": "Genesis",
      "rang": 5,
      "stablo": "Balance",
      "opis": "Increases the periodic damage and healing done by your spells and abilities by 10%."
+    },
+    {
+     "ime": "Moonglow",
+     "rang": 3,
+     "stablo": "Balance",
+     "opis": "Reduces the Mana cost of your damaging spells by 25%."
+    },
+    {
+     "ime": "Moon and Stars",
+     "rang": 2,
+     "stablo": "Balance",
+     "opis": "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage."
     },
     {
      "ime": "Nature's Majesty",
@@ -3906,88 +3924,58 @@
      "opis": "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%."
     },
     {
-     "ime": "Ferocity",
-     "rang": 4,
-     "stablo": "Feral Combat",
-     "opis": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 4 Rage or Energy."
-    },
-    {
-     "ime": "Furor",
-     "rang": 5,
-     "stablo": "Feral Combat",
-     "opis": "Gives you a 100% chance to gain 10 Rage when shapeshifting into Bear Form or Dire Bear Form. Shapeshifting into Cat Form restores 100% of the Energy you had when last in Cat Form, plus 10 Energy per second spent outside Bear Form or Dire Bear Form, up to 100 Energy."
-    },
-    {
-     "ime": "Feral Swiftness",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%."
-    },
-    {
-     "ime": "Savage Fury",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by 10%."
-    },
-    {
-     "ime": "Feral Charge",
+     "ime": "Nature's Splendor",
      "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Requires Bear Form, Dire Bear Form\r\nCharge an enemy, immobilizing them and interrupting any spell they are casting for 4 sec.\r\n\r\n"
+     "stablo": "Balance",
+     "opis": "Increases the duration of your Moonfire and Rejuvenation spells by 3 sec, your Regrowth spell by 6 sec, and your Insect Swarm spell by 2 sec."
     },
     {
-     "ime": "Sharpened Claws",
+     "ime": "Insect Swarm",
+     "rang": 1,
+     "stablo": "Balance",
+     "opis": "The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 229 Nature damage over 14 sec."
+    },
+    {
+     "ime": "Vengeance",
+     "rang": 5,
+     "stablo": "Balance",
+     "opis": "Increases the critical strike damage bonus of your Arcane and Nature spells by 100%."
+    },
+    {
+     "ime": "Improved Starfire",
      "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by 6%."
+     "stablo": "Balance",
+     "opis": "Your Starfire spell has a 15% chance to stun its target for 3 sec.\r\n"
     },
     {
-     "ime": "Predatory Strikes",
+     "ime": "Nature's Grace",
+     "rang": 1,
+     "stablo": "Balance",
+     "opis": "All non-periodic spell criticals grace you with a blessing of nature, increasing your spellcasting speed and reducing your global cooldown by 10% for 3 sec."
+    },
+    {
+     "ime": "Eclipse",
      "rang": 3,
-     "stablo": "Feral Combat",
-     "opis": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
+     "stablo": "Balance",
+     "opis": "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
     },
     {
-     "ime": "Predatory Discipline",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy."
-    },
-    {
-     "ime": "Blood Frenzy",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 100% chance to add an additional Combo Point."
-    },
-    {
-     "ime": "Leader of the Pack",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the Critical Strike chance of all party or raid members within 45 yards by 3%."
-    },
-    {
-     "ime": "Natural Instinct",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases the critical strike damage bonus of your melee abilities by 20% and increases your spell healing by 25% of your Intellect."
-    },
-    {
-     "ime": "Rend and Tear",
+     "ime": "Dreamstate",
      "rang": 5,
-     "stablo": "Feral Combat",
-     "opis": "Increases damage done by your melee abilities on Bleeding targets by 15%."
+     "stablo": "Balance",
+     "opis": "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well."
     },
     {
-     "ime": "Shifting Power",
+     "ime": "Moonkin Form",
      "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Instantly convert 580 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
+     "stablo": "Balance",
+     "opis": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
     },
     {
-     "ime": "Heart of the Wild",
+     "ime": "Nature's Focus",
      "rang": 5,
      "stablo": "Restoration",
-     "opis": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
+     "opis": "Gives your Arcane and Nature spells a 70% chance to not lose casting time when you take damage."
     },
     {
      "ime": "Naturalist",
@@ -3996,62 +3984,61 @@
      "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.5 sec and increases all damage you deal by 10%."
     },
     {
-     "ime": "Natural Shapeshifter",
-     "rang": 1,
+     "ime": "Reflection",
+     "rang": 3,
      "stablo": "Restoration",
-     "opis": "Reduces the mana cost of all shapeshifting by 10%."
+     "opis": "Allows 50% of your Mana regeneration to continue while casting."
     }
    ],
    "oprema": [
     {
      "slot": "Head",
-     "ime": "Tracker's Headband of the Tiger",
-     "kvaliteta": "uncommon",
-     "wowhead": 9921,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133119.jpg"
+     "ime": "Soothsayer's Headdress",
+     "kvaliteta": "rare",
+     "wowhead": 17740,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133101.jpg"
     },
     {
      "slot": "Neck",
-     "ime": "Mark of Fordring",
-     "kvaliteta": "rare",
-     "wowhead": 15411,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+     "ime": "Desert Choker of the Prophet",
+     "kvaliteta": "uncommon",
+     "wowhead": 12043,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133295.jpg"
     },
     {
      "slot": "Shoulder",
-     "ime": "Failed Flying Experiment",
-     "kvaliteta": "uncommon",
-     "wowhead": 9647,
+     "ime": "Kentic Amice",
+     "kvaliteta": "rare",
+     "wowhead": 11624,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg"
     },
     {
      "slot": "Chest",
-     "ime": "Grizzled Pelt",
+     "ime": "Forest's Embrace",
      "kvaliteta": "rare",
-     "wowhead": 22274,
+     "wowhead": 22272,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg"
     },
     {
      "slot": "Waist",
-     "ime": "Kolkar Hunter's Belt",
-     "kvaliteta": "uncommon",
-     "wowhead": 6788,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg"
+     "ime": "Feralheart Girdle",
+     "kvaliteta": "rare",
+     "wowhead": 226789,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg"
     },
     {
      "slot": "Legs",
-     "ime": "Forest Troll Leggings",
-     "kvaliteta": "uncommon",
-     "wowhead": 270111,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "ime": "Jinxed Hoodoo Kilt",
+     "kvaliteta": "rare",
+     "wowhead": 9474,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134585.jpg"
     },
     {
      "slot": "Feet",
-     "ime": "Shadefiend Boots",
+     "ime": "Vinerot Sandals",
      "kvaliteta": "rare",
-     "wowhead": 11675,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg"
+     "wowhead": 17748,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
     },
     {
      "slot": "Wrist",
@@ -4062,25 +4049,24 @@
     },
     {
      "slot": "Hands",
-     "ime": "Gloves of the Pathfinder",
-     "kvaliteta": "uncommon",
-     "wowhead": 21319,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "ime": "Gloves of the Atal'ai Prophet",
+     "kvaliteta": "rare",
+     "wowhead": 10808,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg"
     },
     {
      "slot": "Finger 1",
-     "ime": "Blackstone Ring",
+     "ime": "Purified Ring",
      "kvaliteta": "rare",
-     "wowhead": 17713,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg"
+     "wowhead": 270081,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
     },
     {
      "slot": "Finger 2",
-     "ime": "Masons Fraternity Ring",
+     "ime": "Band of Crimson Light",
      "kvaliteta": "rare",
-     "wowhead": 9533,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+     "wowhead": 274295,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -4091,10 +4077,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Thaelemaches' Talisman",
+     "ime": "Carrot on a Stick",
      "kvaliteta": "uncommon",
-     "wowhead": 276337,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg"
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Back",
@@ -4105,10 +4091,10 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Beastslayer's Trident",
+     "ime": "Resurgence Rod",
      "kvaliteta": "rare",
-     "wowhead": 279910,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135127.jpg"
+     "wowhead": 17743,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg"
     },
     {
      "slot": "Ranged",
@@ -4151,24 +4137,24 @@
     }
    ],
    "statovi": {
-    "hp": 3531,
-    "resurs": 2674,
+    "hp": 3122,
+    "resurs": 3829,
     "resursIme": "Mana",
-    "str": 160,
-    "agi": 195,
-    "sta": 144,
-    "int": 114,
-    "spi": 112,
-    "armor": 1317,
-    "ap": 364,
-    "spellPower": 0,
-    "crit": 5.0,
-    "spellCrit": 8.7,
-    "rangedCrit": 5.0,
-    "dodge": 14.57,
+    "str": 90,
+    "agi": 84,
+    "sta": 118,
+    "int": 191,
+    "spi": 188,
+    "armor": 939,
+    "ap": 160,
+    "spellPower": 121,
+    "crit": 4.0,
+    "spellCrit": 8.99,
+    "rangedCrit": 4.0,
+    "dodge": 5.02,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 86.9
+    "dps": 50.1
    },
    "reputacije": [
     {
@@ -4224,12 +4210,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 113
+     "n": 115
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 178
+     "n": 186
     },
     {
      "kat": "Consumables",
@@ -4250,17 +4236,17 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 10
+     "n": 11
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 556
+     "n": 582
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 268
+     "n": 274
     },
     {
      "kat": "Reputation",
@@ -4280,17 +4266,22 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 24
+     "n": 25
+    },
+    {
+     "kat": "Gear",
+     "ime": "Equipped epic items in item slots",
+     "n": 1
     },
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Gear",
      "ime": "Epic items looted",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Gear",
@@ -4310,7 +4301,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 37
+     "n": 38
     },
     {
      "kat": "Dungeons & Raids",
@@ -4380,17 +4371,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12700
+     "n": 12880
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10568
+     "n": 10745
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12554
+     "n": 12734
     },
     {
      "kat": "Creatures",
@@ -4400,7 +4391,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 6487,
+     "n": 6580,
      "opis": "Humanoid"
     },
     {
@@ -4411,33 +4402,33 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6325
+     "n": 6389
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5348
+     "n": 5408
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3347,
+     "n": 3407,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 124
+     "n": 132
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 21
+     "n": 22
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 17
+     "n": 18
     },
     {
      "kat": "Dungeons and Raids",
@@ -4452,12 +4443,17 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 7
+     "n": 8
+    },
+    {
+     "kat": "World",
+     "ime": "Deaths from fire and lava",
+     "n": 2
     },
     {
      "kat": "Resurrection",
      "ime": "Spirit returned to body by shamans",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Resurrection",
@@ -4467,7 +4463,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 915
+     "n": 921
     },
     {
      "kat": "Quests",
@@ -4542,7 +4538,7 @@
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 201
+     "n": 207
     },
     {
      "kat": "Professions",
@@ -4552,7 +4548,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 290
+     "n": 295
     },
     {
      "kat": "Travel",
@@ -4573,7 +4569,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 86
+     "n": 87
     },
     {
      "kat": "Social",
@@ -4588,17 +4584,18 @@
    ],
    "questovi": {
     "uLogu": [
+     "In Search of Anthion",
+     "Bait the Beast",
      "Ribbly Screwspigot",
      "Paying Back the Pact",
      "Sister Pamela",
      "Winterfall Ritual Totem",
      "The Final Tablets",
      "Lost Thunderbrew Recipe",
-     "Cult Closure",
      "Unfrozen Deliveries",
+     "KILL ON SIGHT: High Ranking Dark Iron Officials",
      "Shards of the Felvine",
      "The Videre Elixir",
-     "Just Compensation",
      "Cleansing Winds",
      "Operative Bijou",
      "The Rise of the Machines",
@@ -4613,7 +4610,6 @@
      "The Last Element",
      "Barkskin Beginnings",
      "The Missing Kor'kron",
-     "A Thorn in the Paw",
      "Fragment of the Firelands",
      "Battle Recall",
      "Ravasaur Provisions",
@@ -4621,14 +4617,14 @@
      "Blackmaw Magic",
      "Lethtendris's Web",
      "The Heart of the Mountain",
+     "Memory Mist",
      "Commander Gor'shak",
-     "Leather for Inclement Weather",
      "In Demand - Titan Relics",
      "The Temple of Atal'Hakkar",
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1041
+    "zavrseno": 1063
    },
    "mountovi": [
     "White Kodo"
@@ -4643,10 +4639,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-06T20:49:42Z"
+   "azurirano": "2026-12-06T22:49:27Z"
   }
  },
- "provjereno": "2026-12-06T20:49:42Z",
+ "provjereno": "2026-12-06T22:49:27Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4705,7 +4701,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T19:06:28Z",
+    "zadnjiLogin": "2026-12-06T22:22:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -4716,18 +4712,18 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T19:01:59Z",
+    "zadnjiLogin": "2026-12-06T22:14:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
     "ime": "Jebothe Dan",
-    "level": 53,
+    "level": 54,
     "klasa": "Hunter",
     "rasa": "Troll",
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T14:43:52Z",
+    "zadnjiLogin": "2026-12-06T21:03:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
@@ -4738,7 +4734,7 @@
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-04T17:35:33Z",
+    "zadnjiLogin": "2026-12-06T22:39:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
