@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T04:50:03Z",
+ "azurirano": "2026-12-06T06:50:19Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2276,13 +2276,13 @@
    "azurirano": "2026-11-08T21:54:18Z"
   },
   "Nikola Roguevic": {
-   "level": 56,
-   "xp": 72960,
+   "level": 57,
+   "xp": 73272,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-05T14:21:52Z",
+   "zadnjiLogin": "2026-12-06T05:32:46Z",
    "izvor": "Blizzard API",
    "talenti": [
-    11,
+    13,
     35,
     0
    ],
@@ -2307,10 +2307,16 @@
      "opis": "Increases the duration of your Slice and Dice ability by 45%."
     },
     {
-     "ime": "Lethality",
+     "ime": "Vigor",
      "rang": 1,
      "stablo": "Assassination",
-     "opis": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 10%."
+     "opis": "Increases your maximum Energy by 5."
+    },
+    {
+     "ime": "Lethality",
+     "rang": 2,
+     "stablo": "Assassination",
+     "opis": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%."
     },
     {
      "ime": "Coup de Grace",
@@ -2441,10 +2447,10 @@
     },
     {
      "slot": "Legs",
-     "ime": "Defias Enforcer's Legguards",
+     "ime": "Devilsaur Leggings",
      "kvaliteta": "rare",
-     "wowhead": 276746,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg"
+     "wowhead": 15062,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg"
     },
     {
      "slot": "Feet",
@@ -2463,10 +2469,10 @@
     },
     {
      "slot": "Hands",
-     "ime": "Grand Gauntlets of Power",
-     "kvaliteta": "uncommon",
-     "wowhead": 15192,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132965.jpg"
+     "ime": "Devilsaur Gauntlets",
+     "kvaliteta": "rare",
+     "wowhead": 15063,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg"
     },
     {
      "slot": "Finger 1",
@@ -2508,14 +2514,16 @@
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "enchant": "Instant Poison V (143 |4Charge:Charges;)"
     },
     {
      "slot": "Off Hand",
      "ime": "Dustwallow Dirk",
      "kvaliteta": "rare",
      "wowhead": 279474,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
+     "enchant": "Instant Poison V (147 |4Charge:Charges;)"
     },
     {
      "slot": "Ranged",
@@ -2558,48 +2566,48 @@
     }
    ],
    "statovi": {
-    "hp": 3256,
-    "resurs": 100,
+    "hp": 3635,
+    "resurs": 105,
     "resursIme": "Energy",
-    "str": 91,
-    "agi": 207,
-    "sta": 147,
+    "str": 93,
+    "agi": 189,
+    "sta": 169,
     "int": 32,
-    "spi": 55,
-    "armor": 1342,
-    "ap": 629,
+    "spi": 56,
+    "armor": 1323,
+    "ap": 649,
     "spellPower": 24,
-    "crit": 14.68,
-    "spellCrit": 12.0,
-    "rangedCrit": 13.12,
-    "dodge": 16.26,
-    "parry": 10.76,
+    "crit": 15.88,
+    "spellCrit": 14.0,
+    "rangedCrit": 14.28,
+    "dodge": 14.57,
+    "parry": 10.68,
     "block": 0.0,
-    "dps": 80.1
+    "dps": 81.5
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 1905,
+     "vrijednost": 2007,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 6585,
+     "vrijednost": 6845,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 3606,
+     "vrijednost": 3783,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 2765,
+     "vrijednost": 2942,
      "max": 12000
     },
     {
@@ -2636,23 +2644,23 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 103
+     "n": 110
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 64,
+     "n": 70,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 72
+     "n": 77
     },
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 6
+     "n": 7
     },
     {
      "kat": "Consumables",
@@ -2662,7 +2670,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 159
+     "n": 165
     },
     {
      "kat": "Reputation",
@@ -2707,7 +2715,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 50
+     "n": 51
     },
     {
      "kat": "Dungeons & Raids",
@@ -2802,17 +2810,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14931
+     "n": 15400
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11767
+     "n": 12215
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 14775
+     "n": 15241
     },
     {
      "kat": "Creatures",
@@ -2822,13 +2830,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7875,
+     "n": 8141,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 145
+     "n": 148
     },
     {
      "kat": "Honorable Kills",
@@ -2849,23 +2857,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7571
+     "n": 7828
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5309
+     "n": 5436
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3468,
+     "n": 3479,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 59
+     "n": 60
     },
     {
      "kat": "Dungeons and Raids",
@@ -2910,17 +2918,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 774
+     "n": 803
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 32.25
+     "n": 33.458333333333336
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 57
+     "n": 62
     },
     {
      "kat": "Skills",
@@ -2995,7 +3003,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 256
+     "n": 261
     },
     {
      "kat": "Travel",
@@ -3016,7 +3024,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 55
+     "n": 57
     },
     {
      "kat": "Social",
@@ -3032,39 +3040,43 @@
    "questovi": {
     "uLogu": [
      "Shroud of the Winter Wilds",
-     "Yuka Screwspigot",
      "Halt the Hail",
      "The Spider God",
-     "Celastrus the Bitter",
+     "Ribbly Screwspigot",
      "Winterfall Ritual Totem",
-     "Seeds for a New Season",
-     "Notation, Notation, Notation",
+     "Mother's Milk",
      "Lost Thunderbrew Recipe",
+     "KILL ON SIGHT: High Ranking Dark Iron Officials",
      "Farsight Guided",
-     "KILL ON SIGHT: Dark Iron Dwarves",
-     "A Matter of Time",
+     "Kibler's Exotic Pets",
      "Meet at the Grave",
+     "Premiere Parts",
      "Are We There, Yeti?",
-     "A Curious Question",
      "Uncle Carlin",
+     "The Experimental Method",
      "Ursius of the Shardtooth",
-     "The Annals of Darrowshire",
-     "Disharmony of Flame",
-     "Woods Workshop",
+     "Operative Bijou",
+     "The Rise of the Machines",
+     "The Pack Mistress",
+     "Disharmony of Fire",
+     "The Dying God",
+     "The Last Element",
      "The Spirits of Southwind",
+     "Amalgamated Marrow",
      "Fragment of the Firelands",
      "Deadwood of the North",
      "More Valuable Than Gold",
-     "Rub Some Dirt In It",
-     "Hope for Hatchlings",
+     "En-Ay-Es-Tee-Why",
      "Blackmaw Magic",
      "Lethtendris's Web",
+     "The Heart of the Mountain",
+     "Commander Gor'shak",
      "Strange Sources",
      "Luck Be With You",
      "Toxic Horrors",
-     "Leaves to Ligatures"
+     "Warlord's Command"
     ],
-    "zavrseno": 863
+    "zavrseno": 892
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3083,7 +3095,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-05T14:50:54Z"
+   "azurirano": "2026-12-06T06:50:19Z"
   },
   "Arsen Deadic": {
    "level": 53,
@@ -4618,7 +4630,7 @@
    "azurirano": "2026-12-06T04:50:03Z"
   }
  },
- "provjereno": "2026-12-06T04:50:03Z",
+ "provjereno": "2026-12-06T06:50:19Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4638,13 +4650,13 @@
    },
    {
     "ime": "Nikola Roguevic",
-    "level": 56,
+    "level": 57,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T14:21:52Z",
+    "zadnjiLogin": "2026-12-06T05:32:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5888,6 +5900,11 @@
     "2026-12-05T14:50:54Z",
     56,
     72960
+   ],
+   [
+    "2026-12-06T06:50:19Z",
+    57,
+    73272
    ]
   ],
   "Arsen Deadic": [
