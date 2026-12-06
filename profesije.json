@@ -83,7 +83,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 242
+          "skill": 243
         },
         {
           "name": "First Aid",
@@ -1916,6 +1916,12 @@
       "character": "warrior",
       "profession": "Mining",
       "skill": 298
+    },
+    {
+      "date": "2026-12-06",
+      "character": "shaman",
+      "profession": "Fishing",
+      "skill": 243
     }
   ],
   "flows": [
