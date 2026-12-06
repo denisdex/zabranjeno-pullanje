@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T18:50:12Z",
+ "azurirano": "2026-12-06T20:49:42Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3878,7 +3878,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T17:19:12Z",
+   "zadnjiLogin": "2026-12-06T19:01:59Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4091,10 +4091,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Jewel of the Guard Captain",
+     "ime": "Thaelemaches' Talisman",
      "kvaliteta": "uncommon",
-     "wowhead": 270225,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg"
+     "wowhead": 276337,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg"
     },
     {
      "slot": "Back",
@@ -4160,15 +4160,15 @@
     "int": 114,
     "spi": 112,
     "armor": 1317,
-    "ap": 346,
-    "spellPower": 24,
-    "crit": 5.5,
-    "spellCrit": 9.2,
-    "rangedCrit": 5.5,
-    "dodge": 14.53,
+    "ap": 364,
+    "spellPower": 0,
+    "crit": 5.0,
+    "spellCrit": 8.7,
+    "rangedCrit": 5.0,
+    "dodge": 14.57,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 85.5
+    "dps": 86.9
    },
    "reputacije": [
     {
@@ -4229,7 +4229,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 172
+     "n": 178
     },
     {
      "kat": "Consumables",
@@ -4250,17 +4250,17 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 552
+     "n": 556
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 264
+     "n": 268
     },
     {
      "kat": "Reputation",
@@ -4380,17 +4380,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12656
+     "n": 12700
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10524
+     "n": 10568
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12510
+     "n": 12554
     },
     {
      "kat": "Creatures",
@@ -4411,23 +4411,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6280
+     "n": 6325
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5303
+     "n": 5348
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3302,
+     "n": 3347,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 123
+     "n": 124
     },
     {
      "kat": "Dungeons and Raids",
@@ -4552,7 +4552,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 288
+     "n": 290
     },
     {
      "kat": "Travel",
@@ -4643,10 +4643,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-06T18:50:12Z"
+   "azurirano": "2026-12-06T20:49:42Z"
   }
  },
- "provjereno": "2026-12-06T18:50:12Z",
+ "provjereno": "2026-12-06T20:49:42Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4705,7 +4705,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T15:15:32Z",
+    "zadnjiLogin": "2026-12-06T19:06:28Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -4716,7 +4716,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T17:19:12Z",
+    "zadnjiLogin": "2026-12-06T19:01:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
