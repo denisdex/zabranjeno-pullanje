@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T10:50:21Z",
+ "azurirano": "2026-12-06T12:50:40Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -980,7 +980,7 @@
    "level": 55,
    "xp": 80517,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T02:47:09Z",
+   "zadnjiLogin": "2026-12-06T11:36:59Z",
    "izvor": "Blizzard API",
    "talenti": [
     8,
@@ -1170,10 +1170,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Rune of the Guard Captain",
+     "ime": "Carrot on a Stick",
      "kvaliteta": "uncommon",
-     "wowhead": 19120,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -1194,16 +1194,14 @@
      "ime": "Tooth of Eranikus",
      "kvaliteta": "rare",
      "wowhead": 10837,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
-     "enchant": "Sharpened +6"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "enchant": "Sharpened +6"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Ranged",
@@ -1255,15 +1253,15 @@
     "int": 26,
     "spi": 54,
     "armor": 3034,
-    "ap": 689,
-    "spellPower": 8,
+    "ap": 675,
+    "spellPower": 24,
     "crit": 13.32,
     "spellCrit": 2.0,
     "rangedCrit": 2.0,
     "dodge": 6.28,
     "parry": 6.8,
     "block": 4.8,
-    "dps": 88.8
+    "dps": 85.3
    },
    "reputacije": [
     {
@@ -1365,7 +1363,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 22
     },
     {
      "kat": "Gear",
@@ -1405,7 +1403,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 41
+     "n": 42
     },
     {
      "kat": "Dungeons & Raids",
@@ -1688,7 +1686,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 297
+     "n": 298
     },
     {
      "kat": "Professions",
@@ -1698,7 +1696,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 175
+     "n": 176
     },
     {
      "kat": "Travel",
@@ -1714,7 +1712,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 84
+     "n": 85
     },
     {
      "kat": "Social",
@@ -1726,6 +1724,7 @@
     "uLogu": [
      "Pusillin and the Elder Azj'Tordin",
      "Taking Back Silithus",
+     "The Lost Tablets of Mosh'aru",
      "Ribbly Screwspigot",
      "Mother's Milk",
      "The Darkmoon Faire",
@@ -1769,7 +1768,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-06T02:50:29Z"
+   "azurirano": "2026-12-06T12:50:40Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4630,7 +4629,7 @@
    "azurirano": "2026-12-06T04:50:03Z"
   }
  },
- "provjereno": "2026-12-06T10:50:21Z",
+ "provjereno": "2026-12-06T12:50:40Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4667,7 +4666,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T02:47:09Z",
+    "zadnjiLogin": "2026-12-06T11:36:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -4689,7 +4688,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T21:45:22Z",
+    "zadnjiLogin": "2026-12-06T12:24:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
