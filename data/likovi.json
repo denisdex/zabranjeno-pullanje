@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T06:50:19Z",
+ "azurirano": "2026-12-06T10:50:21Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2279,7 +2279,7 @@
    "level": 57,
    "xp": 73272,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T05:32:46Z",
+   "zadnjiLogin": "2026-12-06T10:46:20Z",
    "izvor": "Blizzard API",
    "talenti": [
     13,
@@ -2578,7 +2578,7 @@
     "ap": 649,
     "spellPower": 24,
     "crit": 15.88,
-    "spellCrit": 14.0,
+    "spellCrit": 9.0,
     "rangedCrit": 14.28,
     "dodge": 14.57,
     "parry": 10.68,
@@ -3095,7 +3095,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-06T06:50:19Z"
+   "azurirano": "2026-12-06T10:50:21Z"
   },
   "Arsen Deadic": {
    "level": 53,
@@ -4630,7 +4630,7 @@
    "azurirano": "2026-12-06T04:50:03Z"
   }
  },
- "provjereno": "2026-12-06T08:50:36Z",
+ "provjereno": "2026-12-06T10:50:21Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4656,7 +4656,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T05:32:46Z",
+    "zadnjiLogin": "2026-12-06T10:46:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
