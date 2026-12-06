@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-05T22:50:40Z",
+ "azurirano": "2026-12-06T00:50:16Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3852,7 +3852,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-05T15:49:10Z",
+   "zadnjiLogin": "2026-12-05T23:51:04Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4030,10 +4030,10 @@
     },
     {
      "slot": "Wrist",
-     "ime": "Projectile Redirectors",
-     "kvaliteta": "uncommon",
-     "wowhead": 270102,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg"
+     "ime": "Feralheart Bands",
+     "kvaliteta": "rare",
+     "wowhead": 226788,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg"
     },
     {
      "slot": "Hands",
@@ -4096,7 +4096,7 @@
    "profesije": [
     {
      "name": "Leatherworking",
-     "skill": 275,
+     "skill": 284,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -4126,24 +4126,24 @@
     }
    ],
    "statovi": {
-    "hp": 3374,
-    "resurs": 2524,
+    "hp": 3515,
+    "resurs": 2674,
     "resursIme": "Mana",
-    "str": 152,
-    "agi": 197,
-    "sta": 134,
-    "int": 104,
+    "str": 157,
+    "agi": 195,
+    "sta": 143,
+    "int": 114,
     "spi": 117,
-    "armor": 1324,
-    "ap": 330,
+    "armor": 1340,
+    "ap": 340,
     "spellPower": 0,
     "crit": 5.0,
-    "spellCrit": 8.54,
+    "spellCrit": 8.7,
     "rangedCrit": 5.0,
-    "dodge": 14.59,
+    "dodge": 14.53,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 84.3
+    "dps": 85.0
    },
    "reputacije": [
     {
@@ -4204,7 +4204,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 159
+     "n": 163
     },
     {
      "kat": "Consumables",
@@ -4230,12 +4230,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 515
+     "n": 519
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 261
+     "n": 263
     },
     {
      "kat": "Reputation",
@@ -4355,17 +4355,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 12158
+     "n": 12211
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 10029
+     "n": 10082
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 12012
+     "n": 12065
     },
     {
      "kat": "Creatures",
@@ -4386,17 +4386,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6131
+     "n": 6184
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5154
+     "n": 5207
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3178,
+     "n": 3231,
      "opis": "Kalimdor"
     },
     {
@@ -4442,7 +4442,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 899
+     "n": 904
     },
     {
      "kat": "Quests",
@@ -4512,12 +4512,12 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 275
+     "n": 284
     },
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 195
+     "n": 199
     },
     {
      "kat": "Professions",
@@ -4527,7 +4527,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 268
+     "n": 273
     },
     {
      "kat": "Travel",
@@ -4563,10 +4563,8 @@
    ],
    "questovi": {
     "uLogu": [
-     "An Earnest Proposition",
-     "Yuka Screwspigot",
-     "Securing the Supply Lines",
      "Maerion's Misery",
+     "Ribbly Screwspigot",
      "Paying Back the Pact",
      "Sister Pamela",
      "Winterfall Ritual Totem",
@@ -4581,13 +4579,13 @@
      "Operative Bijou",
      "The Darkstone Tablet",
      "The Pack Mistress",
+     "Stepping Up Security",
      "Elven Legends",
      "A Revenge Now Bitter",
      "Twisted Tools",
      "Barkskin Beginnings",
      "The Missing Kor'kron",
      "A Thorn in the Paw",
-     "Show Me the Money!",
      "Battle Recall",
      "Ravasaur Provisions",
      "Proving Grounds",
@@ -4595,11 +4593,12 @@
      "Lethtendris's Web",
      "Leather for Inclement Weather",
      "In Demand - Titan Relics",
+     "The Ectoplasmic Distiller",
      "The Temple of Atal'Hakkar",
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1009
+    "zavrseno": 1030
    },
    "mountovi": [
     "White Kodo"
@@ -4614,10 +4613,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-05T16:50:26Z"
+   "azurirano": "2026-12-06T00:50:16Z"
   }
  },
- "provjereno": "2026-12-05T22:50:40Z",
+ "provjereno": "2026-12-06T00:50:16Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4687,7 +4686,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-05T15:49:10Z",
+    "zadnjiLogin": "2026-12-05T23:51:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
