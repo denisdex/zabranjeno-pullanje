@@ -224,7 +224,7 @@ window.HORDE = {
         { naziv: "Un'Goro iz Marshal's Refugea", od: 50, do: 53, gotovo: true },
         { naziv: "Felwood iz Bloodvenom Posta, usput Mithril; pa Winterspring ili Western Plaguelands oko 55", od: 52, do: 56, gotovo: false },
         { naziv: "BS 186–200: Heavy Mithril Gauntlet (6 Mithril Bar + 4 Mageweave), oko 85 Mithril Bar i 56 Mageweavea", od: 50, do: 56, gotovo: false },
-        { naziv: "Mining: bodove daju samo žile (topljenje Mithrila i Truesilvera u Foreveru ne daje bod); na 200 Artisan Mining 5 g, na 250 Smelt Thorium 2 g", od: 50, do: 56, gotovo: false },
+        { naziv: "Mining: bodove daju samo žile (topljenje Mithrila i Truesilvera u Foreveru ne daje bod); na 200 Artisan Mining 5 g, na 250 Smelt Thorium 2 g, oboje kod Breka Stonehoofa (Thunder Bluff 34.5, 57.5), Makarua (Orgrimmar 73, 26.7) ili Pikklea (Gadgetzan 51, 28)", od: 50, do: 56, gotovo: false },
         { naziv: "BS 200: Artisan Blacksmithing kod Brikka Keencrafta u Booty Bayu, inače staješ na 225", od: 50, do: 58, gotovo: false },
         { naziv: "BS 200: Armorsmith quest kod Okothosa Ironragera (Orgrimmar 79.8, 23.8): 4 Ornate Mithril Helm, 2 Boots, 1 Breastplate", od: 50, do: 58, gotovo: false },
         { naziv: "BS 200–225: kod Brikka Keencrafta (Booty Bay) Artisan 5 g, Mithril Plate Pants (12 Mithril Bar) do 205, pa Mithril Coif ili Heavy Mithril Breastplate (16 Mithril Bar)", od: 50, do: 58, gotovo: false },
