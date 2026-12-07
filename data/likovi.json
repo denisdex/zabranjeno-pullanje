@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-07T10:48:59Z",
+ "azurirano": "2026-12-07T12:49:19Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-07T09:58:50Z",
+   "zadnjiLogin": "2026-12-07T12:24:42Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -213,17 +213,17 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Rune of the Guard Captain",
-     "kvaliteta": "uncommon",
-     "wowhead": 19120,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
-    },
-    {
-     "slot": "Trinket 2",
      "ime": "Jewel of the Guard Captain",
      "kvaliteta": "uncommon",
      "wowhead": 270225,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg"
+    },
+    {
+     "slot": "Trinket 2",
+     "ime": "Hyjal Postal Clasp",
+     "kvaliteta": "uncommon",
+     "wowhead": 260308,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/959837.jpg"
     },
     {
      "slot": "Back",
@@ -238,7 +238,7 @@
      "kvaliteta": "epic",
      "wowhead": 19323,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
-     "enchant": "Enchanted: Crusader"
+     "enchant": "Enchanted: Crusader; Windfury 4"
     },
     {
      "slot": "Ranged",
@@ -290,7 +290,7 @@
     "int": 153,
     "spi": 128,
     "armor": 2257,
-    "ap": 781,
+    "ap": 767,
     "spellPower": 79,
     "crit": 18.01,
     "spellCrit": 17.39,
@@ -298,7 +298,7 @@
     "dodge": 5.47,
     "parry": 4.96,
     "block": 4.96,
-    "dps": 112.3
+    "dps": 111.3
    },
    "reputacije": [
     {
@@ -359,7 +359,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 65
+     "n": 76
     },
     {
      "kat": "Consumables",
@@ -385,7 +385,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1033
+     "n": 1040
     },
     {
      "kat": "Consumables",
@@ -620,17 +620,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 23420
+     "n": 23531
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 17698
+     "n": 17809
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 22304
+     "n": 22415
     },
     {
      "kat": "Creatures",
@@ -640,7 +640,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12261,
+     "n": 12372,
      "opis": "Humanoid"
     },
     {
@@ -698,17 +698,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8944
+     "n": 9057
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6354
+     "n": 6467
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3665,
+     "n": 3778,
      "opis": "Kalimdor"
     },
     {
@@ -910,7 +910,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 442
+     "n": 444
     },
     {
      "kat": "Travel",
@@ -981,7 +981,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-07T10:48:59Z"
+   "azurirano": "2026-12-07T12:49:19Z"
   },
   "Melee Kitic": {
    "level": 56,
@@ -4693,7 +4693,7 @@
    "azurirano": "2026-12-07T04:48:52Z"
   }
  },
- "provjereno": "2026-12-07T10:48:59Z",
+ "provjereno": "2026-12-07T12:49:19Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4708,7 +4708,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-07T09:58:50Z",
+    "zadnjiLogin": "2026-12-07T12:24:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
