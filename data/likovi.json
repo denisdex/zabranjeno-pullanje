@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-07T04:48:52Z",
+ "azurirano": "2026-12-07T06:49:07Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2313,29 +2313,29 @@
    "azurirano": "2026-11-08T21:54:18Z"
   },
   "Nikola Roguevic": {
-   "level": 58,
-   "xp": 31919,
+   "level": 59,
+   "xp": 153951,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-06T16:27:31Z",
+   "zadnjiLogin": "2026-12-07T05:02:00Z",
    "izvor": "Blizzard API",
    "talenti": [
-    14,
+    15,
     35,
     0
    ],
    "specka": "Combat",
    "talentiPopis": [
     {
-     "ime": "Remorseless Attacks",
-     "rang": 2,
-     "stablo": "Assassination",
-     "opis": "After killing a non-trivial enemy, gives you a 40% increased critical strike chance on your next Sinister Strike, Backstab, Ambush, Mutilate, or Ghostly Strike. Lasts 20 sec."
-    },
-    {
      "ime": "Malice",
      "rang": 5,
      "stablo": "Assassination",
      "opis": "Increases your critical strike chance with all attacks and Poisons by 5%."
+    },
+    {
+     "ime": "Ruthlessness",
+     "rang": 3,
+     "stablo": "Assassination",
+     "opis": "Gives your finishing moves a 60% chance to add a Combo Point to your target."
     },
     {
      "ime": "Improved Slice and Dice",
@@ -2374,16 +2374,16 @@
      "opis": "Increases your Dodge chance by 1%."
     },
     {
-     "ime": "Deflection",
-     "rang": 3,
-     "stablo": "Combat",
-     "opis": "Increases your Parry chance by 6%."
-    },
-    {
      "ime": "Precision",
      "rang": 3,
      "stablo": "Combat",
      "opis": "Improves your chance to hit by 3%."
+    },
+    {
+     "ime": "Improved Sprint",
+     "rang": 2,
+     "stablo": "Combat",
+     "opis": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability."
     },
     {
      "ime": "Endurance",
@@ -2392,10 +2392,10 @@
      "opis": "Reduces the cooldown of your Sprint and Evasion abilities by 60%."
     },
     {
-     "ime": "Riposte",
-     "rang": 1,
+     "ime": "Composure",
+     "rang": 2,
      "stablo": "Combat",
-     "opis": "A strike that becomes active after parrying an opponent's attack.  This attack deals 150% weapon damage and disarms the target for 6 sec."
+     "opis": "Increases the Energy cost reduction of your Poised ability by 10."
     },
     {
      "ime": "Flawless Execution",
@@ -2470,10 +2470,10 @@
     },
     {
      "slot": "Chest",
-     "ime": "Praetorian Padded Armor of the Bandit",
-     "kvaliteta": "uncommon",
-     "wowhead": 15179,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132629.jpg"
+     "ime": "Ghansurok Hide Tunic",
+     "kvaliteta": "rare",
+     "wowhead": 275708,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg"
     },
     {
      "slot": "Waist",
@@ -2534,10 +2534,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Jewel of the Guard Captain",
+     "ime": "Thaelemaches' Talisman",
      "kvaliteta": "uncommon",
-     "wowhead": 270225,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg"
+     "wowhead": 276337,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg"
     },
     {
      "slot": "Back",
@@ -2551,16 +2551,14 @@
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "enchant": "Instant Poison V (107 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Dustwallow Dirk",
      "kvaliteta": "rare",
      "wowhead": 279474,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
-     "enchant": "Instant Poison V (131 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg"
     },
     {
      "slot": "Ranged",
@@ -2603,72 +2601,72 @@
     }
    ],
    "statovi": {
-    "hp": 3700,
+    "hp": 3666,
     "resurs": 110,
     "resursIme": "Energy",
-    "str": 94,
-    "agi": 192,
-    "sta": 170,
-    "int": 32,
+    "str": 96,
+    "agi": 212,
+    "sta": 165,
+    "int": 33,
     "spi": 57,
-    "armor": 1329,
-    "ap": 655,
-    "spellPower": 24,
-    "crit": 15.75,
-    "spellCrit": 14.0,
-    "rangedCrit": 14.07,
-    "dodge": 14.4,
-    "parry": 10.6,
+    "armor": 1393,
+    "ap": 676,
+    "spellPower": 0,
+    "crit": 15.94,
+    "spellCrit": 13.5,
+    "rangedCrit": 14.22,
+    "dodge": 15.67,
+    "parry": 4.68,
     "block": 0.0,
-    "dps": 82.0
+    "dps": 83.5
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 2007,
+     "vrijednost": 2232,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 6845,
+     "vrijednost": 7163,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 3783,
+     "vrijednost": 3915,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 2942,
+     "vrijednost": 3186,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 4817,
+     "vrijednost": 4855,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 4614,
+     "vrijednost": 4651,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 4228,
+     "vrijednost": 4265,
      "max": 6000
     },
     {
      "ime": "Everlook",
      "status": "Friendly",
-     "vrijednost": 3123,
+     "vrijednost": 3198,
      "max": 6000
     }
    ],
@@ -2676,28 +2674,28 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 103
+     "n": 105
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 113
+     "n": 117
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 73,
+     "n": 75,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 79
+     "n": 87
     },
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 7
+     "n": 8
     },
     {
      "kat": "Consumables",
@@ -2707,7 +2705,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 169
+     "n": 184
     },
     {
      "kat": "Reputation",
@@ -2747,12 +2745,12 @@
     {
      "kat": "World",
      "ime": "Duels won",
-     "n": 2
+     "n": 4
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 51
+     "n": 52
     },
     {
      "kat": "Dungeons & Raids",
@@ -2845,19 +2843,24 @@
      "n": 3
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Emperor Dagran Thaurissan kills (Blackrock Depths)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15514
+     "n": 16710
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 12326
+     "n": 12948
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15355
+     "n": 16551
     },
     {
      "kat": "Creatures",
@@ -2867,7 +2870,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8209,
+     "n": 9202,
      "opis": "Humanoid"
     },
     {
@@ -2894,33 +2897,33 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7944
+     "n": 8394
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5552
+     "n": 5704
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3479,
+     "n": 3507,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 63
+     "n": 67
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 21
+     "n": 23
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 15
+     "n": 17
     },
     {
      "kat": "Dungeons and Raids",
@@ -2939,8 +2942,13 @@
     },
     {
      "kat": "Resurrection",
+     "ime": "Rebirthed by druids",
+     "n": 1
+    },
+    {
+     "kat": "Resurrection",
      "ime": "Revived by druids",
-     "n": 4
+     "n": 6
     },
     {
      "kat": "Resurrection",
@@ -2955,17 +2963,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 832
+     "n": 878
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 33.28
+     "n": 35.12
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 66
+     "n": 69
     },
     {
      "kat": "Skills",
@@ -3040,7 +3048,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 262
+     "n": 279
     },
     {
      "kat": "Travel",
@@ -3061,7 +3069,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 57
+     "n": 59
     },
     {
      "kat": "Social",
@@ -3077,46 +3085,41 @@
    "questovi": {
     "uLogu": [
      "Shroud of the Winter Wilds",
-     "Flags of Our Forebears",
-     "Stemming the Demon Tide",
+     "The Dark Crystal",
      "Halt the Hail",
      "Ribbly Screwspigot",
      "Winterfall Ritual Totem",
      "Mother's Milk",
+     "Operation: Death to Angerforge",
+     "Dark Iron Legacy",
      "Lost Thunderbrew Recipe",
-     "KILL ON SIGHT: High Ranking Dark Iron Officials",
+     "Are We There, Yeti?",
+     "Essence of Seeping Slimes",
      "Kibler's Exotic Pets",
      "Meet at the Grave",
-     "Premiere Parts",
      "Wake Memories",
+     "Blood Tinged Skies",
      "Aid from Moonglade",
-     "Are We There, Yeti?",
-     "Uncle Carlin",
      "Ursius of the Shardtooth",
-     "Cleansing Winds",
+     "Demon Dogs",
      "Operative Bijou",
-     "The Rise of the Machines",
+     "The Darkstone Tablet",
      "The Pack Mistress",
-     "Disharmony of Fire",
-     "Siphoned Ephemeral Essence",
-     "A Revenge Now Bitter",
-     "The Last Element",
+     "Carrion Grubbage",
+     "The Love Potion",
      "Barkskin Beginnings",
      "Fragment of the Firelands",
-     "Tribal Colors",
      "En-Ay-Es-Tee-Why",
      "Blackmaw Magic",
      "Lethtendris's Web",
-     "Windswept Wards",
      "The Heart of the Mountain",
      "Commander Gor'shak",
-     "Kits and Cats",
      "Strange Sources",
      "Luck Be With You",
      "Toxic Horrors",
      "Warlord's Command"
     ],
-    "zavrseno": 926
+    "zavrseno": 972
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3135,7 +3138,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-06T16:49:59Z"
+   "azurirano": "2026-12-07T06:49:07Z"
   },
   "Arsen Deadic": {
    "level": 54,
@@ -4713,7 +4716,7 @@
    "azurirano": "2026-12-07T04:48:52Z"
   }
  },
- "provjereno": "2026-12-07T04:48:52Z",
+ "provjereno": "2026-12-07T06:49:07Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4733,13 +4736,13 @@
    },
    {
     "ime": "Nikola Roguevic",
-    "level": 58,
+    "level": 59,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T16:27:31Z",
+    "zadnjiLogin": "2026-12-07T05:02:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -6008,6 +6011,11 @@
     "2026-12-06T16:49:59Z",
     58,
     31919
+   ],
+   [
+    "2026-12-07T06:49:07Z",
+    59,
+    153951
    ]
   ],
   "Arsen Deadic": [
