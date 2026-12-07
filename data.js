@@ -227,7 +227,7 @@ window.HORDE = {
         { naziv: "Mining: sav Mithril topi u Mithril Bar (i topljenje daje bod); na 200 Artisan Mining u Orgrimmaru", od: 50, do: 56, gotovo: false },
         { naziv: "BS 200: Artisan Blacksmithing kod Brikka Keencrafta u Booty Bayu, inače staješ na 225", od: 50, do: 58, gotovo: false },
         { naziv: "BS 200: Armorsmith quest kod Okothosa Ironragera (Orgrimmar 79.8, 23.8): 4 Ornate Mithril Helm, 2 Boots, 1 Breastplate", od: 50, do: 58, gotovo: false },
-        { naziv: "BS 200–225: Steel Plate Helm do 205, pa Mithril Coif ili Heavy Mithril Breastplate (uče se kod Brikka Keencrafta u Booty Bayu, ne kod Sarua)", od: 50, do: 58, gotovo: false },
+        { naziv: "BS 200–225: kod Brikka Keencrafta (Booty Bay) Artisan 5 g, Mithril Plate Pants (12 Mithril Bar) do 205, pa Mithril Coif ili Heavy Mithril Breastplate (16 Mithril Bar)", od: 50, do: 58, gotovo: false },
         { naziv: "BS 225–230: Dense Sharpening Stone, 1 Dense Stone po komadu", od: 52, do: 60, gotovo: false },
         { naziv: "A Taste of Flame: molt Cyrusu (Burning Steppes 94.8, 31.6), pa Bael'Gar u BRD-u", od: 52, do: 58, gotovo: false },
         { naziv: "The Knight of Mourning (Tirisfal 17.5, 67.5), pa The Reliquary of Tyr; solo oko 56", od: 55, do: 60, gotovo: false },
