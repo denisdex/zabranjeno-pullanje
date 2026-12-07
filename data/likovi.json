@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-07T16:49:55Z",
+ "azurirano": "2026-12-07T18:49:42Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-07T12:24:42Z",
+   "zadnjiLogin": "2026-12-07T17:46:44Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -354,12 +354,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 219
+     "n": 222
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 76
+     "n": 81
     },
     {
      "kat": "Consumables",
@@ -375,7 +375,7 @@
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 13
+     "n": 17
     },
     {
      "kat": "Consumables",
@@ -385,7 +385,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1040
+     "n": 1046
     },
     {
      "kat": "Consumables",
@@ -505,7 +505,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 71
+     "n": 72
     },
     {
      "kat": "Dungeons & Raids",
@@ -620,7 +620,7 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 23531
+     "n": 23789
     },
     {
      "kat": "Kills",
@@ -630,7 +630,7 @@
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 22415
+     "n": 22666
     },
     {
      "kat": "Creatures",
@@ -640,13 +640,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12372,
+     "n": 12402,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 251
+     "n": 258
     },
     {
      "kat": "Honorable Kills",
@@ -698,17 +698,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9057
+     "n": 9278
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6467
+     "n": 6473
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3778,
+     "n": 3784,
      "opis": "Kalimdor"
     },
     {
@@ -740,7 +740,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 343
+     "n": 344
     },
     {
      "kat": "Battlegrounds",
@@ -770,12 +770,12 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 42
+     "n": 43
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 33
+     "n": 34
     },
     {
      "kat": "Dungeons and Raids",
@@ -910,7 +910,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 444
+     "n": 445
     },
     {
      "kat": "Travel",
@@ -981,7 +981,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-07T12:49:19Z"
+   "azurirano": "2026-12-07T18:49:42Z"
   },
   "Melee Kitic": {
    "level": 56,
@@ -3926,7 +3926,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-07T04:01:06Z",
+   "zadnjiLogin": "2026-12-07T18:40:01Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4330,7 +4330,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 26
+     "n": 25
     },
     {
      "kat": "Gear",
@@ -4365,7 +4365,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 38
+     "n": 39
     },
     {
      "kat": "Dungeons & Raids",
@@ -4405,7 +4405,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Amnennar the Coldbringer kills (Razorfen Downs)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -4440,17 +4440,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 13852
+     "n": 13923
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11150
+     "n": 11151
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13706
+     "n": 13776
     },
     {
      "kat": "Creatures",
@@ -4460,28 +4460,28 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7453,
+     "n": 7501,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 146
+     "n": 147
     },
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6506
+     "n": 6567
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5464
+     "n": 5512
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3456,
+     "n": 3504,
      "opis": "Kalimdor"
     },
     {
@@ -4532,7 +4532,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 938
+     "n": 939
     },
     {
      "kat": "Quests",
@@ -4602,7 +4602,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 284
+     "n": 290
     },
     {
      "kat": "Professions",
@@ -4617,7 +4617,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 306
+     "n": 307
     },
     {
      "kat": "Travel",
@@ -4638,7 +4638,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 88
+     "n": 89
     },
     {
      "kat": "Social",
@@ -4707,10 +4707,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-07T04:48:52Z"
+   "azurirano": "2026-12-07T18:49:42Z"
   }
  },
- "provjereno": "2026-12-07T16:49:55Z",
+ "provjereno": "2026-12-07T18:49:42Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4725,7 +4725,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-07T12:24:42Z",
+    "zadnjiLogin": "2026-12-07T17:46:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4780,7 +4780,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-07T04:01:06Z",
+    "zadnjiLogin": "2026-12-07T18:40:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -4791,7 +4791,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-06T21:03:20Z",
+    "zadnjiLogin": "2026-12-07T18:47:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {

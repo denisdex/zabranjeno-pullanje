@@ -9,8 +9,17 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-05T02:51:21Z",
+ "azurirano": "2026-12-07T18:49:42Z",
  "stavke": [
+  {
+   "datum": "2026-12-07T18:01:31Z",
+   "naslov": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+   "link": "https://us.forums.blizzard.com/en/wow/t/watch-the-wow-forever-short-story-%E2%80%9Cthe-road-to-eternity%E2%80%9D/2442441/1",
+   "izvor": "Blizzard",
+   "sazetak": "Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King. View Full Article",
+   "oznake": [],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-05T02:13:31Z",
    "naslov": "WoW: Forever Hotfixes - December 4, 2026",
@@ -310,15 +319,6 @@
    "oznake": [
     "Intervju"
    ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-16T17:29:40Z",
-   "naslov": "WoW: Forever Will Have Addon Changes from Midnight",
-   "link": "https://www.wowhead.com/news=382921/wow-forever-will-have-addon-changes-from-midnight",
-   "izvor": "Wowhead",
-   "sazetak": "Blizzard has announced through the WoW UI Discord that the Midnight addon disarmament changes will be active in WoW: Forever. Continue reading »",
-   "oznake": [],
    "vrsta": "vijest"
   }
  ]
