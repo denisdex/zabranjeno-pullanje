@@ -53,7 +53,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 150
+          "skill": 182
         }
       ]
     },
@@ -174,7 +174,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 188,
+          "skill": 240,
           "phase": "stalno"
         }
       ],
@@ -1946,6 +1946,18 @@
       "character": "venos",
       "profession": "Leatherworking",
       "skill": 290
+    },
+    {
+      "date": "2026-12-07",
+      "character": "warrior",
+      "profession": "First Aid",
+      "skill": 182
+    },
+    {
+      "date": "2026-12-07",
+      "character": "paladin",
+      "profession": "Blacksmithing",
+      "skill": 240
     }
   ],
   "flows": [
