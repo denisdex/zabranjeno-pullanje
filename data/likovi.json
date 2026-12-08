@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-08T14:04:09Z",
+ "azurirano": "2026-12-08T18:04:10Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -991,9 +991,9 @@
   },
   "Melee Kitic": {
    "level": 57,
-   "xp": 2557,
+   "xp": 72497,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-08T11:56:03Z",
+   "zadnjiLogin": "2026-12-08T17:13:54Z",
    "izvor": "Blizzard API",
    "talenti": [
     10,
@@ -1144,11 +1144,11 @@
     },
     {
      "slot": "Legs",
-     "ime": "Overlord's Legplates of the Tiger",
+     "ime": "Leggings of the Ursa",
      "kvaliteta": "uncommon",
-     "wowhead": 10208,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134581.jpg",
-     "enchant": "Enchanted: Attack Power +8 and Armor +32"
+     "wowhead": 21316,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134662.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Feet",
@@ -1189,17 +1189,17 @@
     },
     {
      "slot": "Trinket 1",
+     "ime": "Diamond Flask",
+     "kvaliteta": "rare",
+     "wowhead": 20130,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg"
+    },
+    {
+     "slot": "Trinket 2",
      "ime": "Hand of Justice",
      "kvaliteta": "rare",
      "wowhead": 11815,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg"
-    },
-    {
-     "slot": "Trinket 2",
-     "ime": "Rune of the Guard Captain",
-     "kvaliteta": "uncommon",
-     "wowhead": 19120,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
     },
     {
      "slot": "Back",
@@ -1213,14 +1213,16 @@
      "ime": "Tooth of Eranikus",
      "kvaliteta": "rare",
      "wowhead": 10837,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
+     "enchant": "Sharpened +6"
     },
     {
      "slot": "Off Hand",
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "enchant": "Sharpened +6"
     },
     {
      "slot": "Ranged",
@@ -1263,24 +1265,24 @@
     }
    ],
    "statovi": {
-    "hp": 4175,
+    "hp": 4250,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 226,
-    "agi": 116,
-    "sta": 198,
+    "str": 229,
+    "agi": 102,
+    "sta": 203,
     "int": 26,
     "spi": 63,
-    "armor": 3272,
-    "ap": 739,
+    "armor": 3291,
+    "ap": 695,
     "spellPower": 0,
-    "crit": 12.93,
-    "spellCrit": 2.0,
-    "rangedCrit": 2.0,
-    "dodge": 5.93,
-    "parry": 6.76,
-    "block": 4.76,
-    "dps": 89.9
+    "crit": 13.39,
+    "spellCrit": 3.0,
+    "rangedCrit": 3.0,
+    "dodge": 5.35,
+    "parry": 6.92,
+    "block": 4.92,
+    "dps": 89.2
    },
    "reputacije": [
     {
@@ -1309,26 +1311,26 @@
     },
     {
      "ime": "Ratchet",
-     "status": "Friendly",
-     "vrijednost": 5912,
-     "max": 6000
+     "status": "Honored",
+     "vrijednost": 112,
+     "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Friendly",
-     "vrijednost": 5148,
+     "vrijednost": 5348,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 4688,
+     "vrijednost": 4888,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 4618,
+     "vrijednost": 4818,
      "max": 6000
     }
    ],
@@ -1341,7 +1343,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 161
+     "n": 165
     },
     {
      "kat": "Consumables",
@@ -1352,7 +1354,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 75
+     "n": 78
     },
     {
      "kat": "Consumables",
@@ -1362,7 +1364,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 190
+     "n": 198
     },
     {
      "kat": "Consumables",
@@ -1377,7 +1379,7 @@
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Reputation",
@@ -1512,17 +1514,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14042
+     "n": 14176
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11168
+     "n": 11300
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13921
+     "n": 14053
     },
     {
      "kat": "Creatures",
@@ -1532,13 +1534,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8017,
+     "n": 8104,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 120
+     "n": 122
     },
     {
      "kat": "Honorable Kills",
@@ -1559,23 +1561,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6972
+     "n": 7101
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4773
+     "n": 4902
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2556,
+     "n": 2685,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 119
+     "n": 120
     },
     {
      "kat": "Dungeons and Raids",
@@ -1635,17 +1637,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 732
+     "n": 740
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 104.57142857142857
+     "n": 105.71428571428571
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 72
+     "n": 74
     },
     {
      "kat": "Skills",
@@ -1758,18 +1760,27 @@
     "uLogu": [
      "Pusillin and the Elder Azj'Tordin",
      "The Lost Tablets of Mosh'aru",
+     "Halt the Hail",
      "Ley of the Land",
      "Ribbly Screwspigot",
+     "Winterfall Ritual Totem",
      "Mother's Milk",
      "The Darkmoon Faire",
      "Lost Thunderbrew Recipe",
+     "A Strange One",
+     "Winterfall Activity",
      "Crystalline Elements",
      "The Champion of the Banshee Queen",
+     "Shroud of the Winter Wilds",
+     "The Videre Elixir",
      "Demon Hunter's Hunter",
      "Unstable Magic",
      "Kibler's Exotic Pets",
      "Vivian Lagrave and the Darkstone Tablet",
+     "Are We There, Yeti?",
      "The Strength of Corruption",
+     "Ursius of the Shardtooth",
+     "Return to Tinkee",
      "Operative Bijou",
      "Grark Lorkrub",
      "Vek'zol",
@@ -1782,10 +1793,12 @@
      "Lethtendris's Web",
      "The Heart of the Mountain",
      "Commander Gor'shak",
-     "The Temple of Atal'Hakkar",
+     "Strange Sources",
+     "Luck Be With You",
+     "Toxic Horrors",
      "Warlord's Command"
     ],
-    "zavrseno": 807
+    "zavrseno": 815
    },
    "mountovi": [
     "Brown Wolf"
@@ -1799,7 +1812,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-08T12:04:33Z"
+   "azurirano": "2026-12-08T18:04:10Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4719,7 +4732,7 @@
    "azurirano": "2026-12-08T14:04:09Z"
   }
  },
- "provjereno": "2026-12-08T16:04:22Z",
+ "provjereno": "2026-12-08T18:04:10Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4756,7 +4769,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T11:56:03Z",
+    "zadnjiLogin": "2026-12-08T17:13:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5635,6 +5648,11 @@
     "2026-12-08T12:04:33Z",
     57,
     2557
+   ],
+   [
+    "2026-12-08T18:04:10Z",
+    57,
+    72497
    ]
   ],
   "Janica Frostelich": [
