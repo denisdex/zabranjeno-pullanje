@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-08T02:05:27Z",
+ "azurirano": "2026-12-08T04:04:59Z",
  "stavke": [
+  {
+   "datum": "2026-12-08T02:37:10Z",
+   "naslov": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
+   "link": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
+   "izvor": "Wowhead",
+   "sazetak": "Blizzard has revealed new World of Warcraft stats for all three versions of the game! Continue reading »",
+   "oznake": [
+    "Klase"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-08T01:19:46Z",
    "naslov": "WoW: Forever Hotfixes - December 7, 2026",
@@ -305,17 +316,6 @@
    "link": "https://www.wowhead.com/news=382967/world-of-warcraft-live-q-a-liveblog-midnight-and-forever",
    "izvor": "Wowhead",
    "sazetak": "Blizzard is answering the community's questions for both Midnight and World of Warcraft: Forever! Join us as we liveblog all the answers for the upcoming WoW content! Continue reading »",
-   "oznake": [
-    "Intervju"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-17T15:30:00Z",
-   "naslov": "Stat Squish for Modern & A Spookier Duskwood in Forever - But Why Tho? Interview",
-   "link": "https://www.wowhead.com/news=382939/stat-squish-for-modern-and-a-spookier-duskwood-in-forever-but-why-tho-interview",
-   "izvor": "Wowhead",
-   "sazetak": "In an interview with But Why Tho?, Blizzard discussed an upcoming stat squish for Modern WoW, how Duskwood is spookier in WoW Forever, and more! Continue reading »",
    "oznake": [
     "Intervju"
    ],

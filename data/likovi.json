@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-08T02:05:27Z",
+ "azurirano": "2026-12-08T04:05:00Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-08T00:36:29Z",
+   "zadnjiLogin": "2026-12-08T02:10:41Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -238,7 +238,7 @@
      "kvaliteta": "epic",
      "wowhead": 19323,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
-     "enchant": "Enchanted: Crusader; Rockbiter 7"
+     "enchant": "Enchanted: Crusader"
     },
     {
      "slot": "Ranged",
@@ -257,8 +257,8 @@
     },
     {
      "name": "Alchemy",
-     "skill": 110,
-     "max": 150,
+     "skill": 300,
+     "max": 300,
      "vrsta": "primarna"
     },
     {
@@ -290,7 +290,7 @@
     "int": 153,
     "spi": 128,
     "armor": 2257,
-    "ap": 1550,
+    "ap": 767,
     "spellPower": 95,
     "crit": 18.01,
     "spellCrit": 17.39,
@@ -298,7 +298,7 @@
     "dodge": 5.47,
     "parry": 4.96,
     "block": 4.96,
-    "dps": 167.3
+    "dps": 111.3
    },
    "reputacije": [
     {
@@ -840,12 +840,12 @@
     {
      "kat": "Skills",
      "ime": "Professions learned",
-     "n": 3
+     "n": 2
     },
     {
      "kat": "Skills",
      "ime": "Professions at maximum skill",
-     "n": 3
+     "n": 2
     },
     {
      "kat": "Skills",
@@ -870,7 +870,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "First Aid skill",
-     "n": 410
+     "n": 600
     },
     {
      "kat": "Secondary Skills",
@@ -895,12 +895,12 @@
     {
      "kat": "Professions",
      "ime": "Highest Alchemy skill",
-     "n": 110
+     "n": 300
     },
     {
      "kat": "Professions",
      "ime": "Alchemy Recipes learned",
-     "n": 22
+     "n": 48
     },
     {
      "kat": "Professions",
@@ -913,14 +913,9 @@
      "n": 180
     },
     {
-     "kat": "Professions",
-     "ime": "Highest Skinning skill",
-     "n": 300
-    },
-    {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 454
+     "n": 461
     },
     {
      "kat": "Travel",
@@ -992,7 +987,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-08T02:05:27Z"
+   "azurirano": "2026-12-08T04:05:00Z"
   },
   "Melee Kitic": {
    "level": 56,
@@ -2314,13 +2309,13 @@
    "azurirano": "2026-11-08T21:54:18Z"
   },
   "Nikola Roguevic": {
-   "level": 59,
-   "xp": 153951,
+   "level": 60,
+   "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-07T05:02:00Z",
+   "zadnjiLogin": "2026-12-08T02:17:51Z",
    "izvor": "Blizzard API",
    "talenti": [
-    15,
+    16,
     35,
     0
    ],
@@ -2355,6 +2350,12 @@
      "rang": 2,
      "stablo": "Assassination",
      "opis": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%."
+    },
+    {
+     "ime": "Cold Blood",
+     "rang": 1,
+     "stablo": "Assassination",
+     "opis": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%."
     },
     {
      "ime": "Coup de Grace",
@@ -2514,17 +2515,17 @@
     },
     {
      "slot": "Finger 1",
-     "ime": "Bloodsport Band",
-     "kvaliteta": "rare",
-     "wowhead": 275044,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg"
-    },
-    {
-     "slot": "Finger 2",
      "ime": "Masons Fraternity Ring",
      "kvaliteta": "rare",
      "wowhead": 9533,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+    },
+    {
+     "slot": "Finger 2",
+     "ime": "Dark Iron Signet",
+     "kvaliteta": "uncommon",
+     "wowhead": 270119,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -2563,10 +2564,10 @@
     },
     {
      "slot": "Ranged",
-     "ime": "Gutcutter Hatchet",
+     "ime": "Houndmaster's Rifle",
      "kvaliteta": "rare",
-     "wowhead": 274643,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg"
+     "wowhead": 11629,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg"
     }
    ],
    "profesije": [
@@ -2602,72 +2603,72 @@
     }
    ],
    "statovi": {
-    "hp": 3666,
+    "hp": 3628,
     "resurs": 110,
     "resursIme": "Energy",
-    "str": 96,
-    "agi": 212,
-    "sta": 165,
+    "str": 97,
+    "agi": 218,
+    "sta": 159,
     "int": 33,
-    "spi": 57,
-    "armor": 1393,
-    "ap": 676,
+    "spi": 58,
+    "armor": 1405,
+    "ap": 649,
     "spellPower": 0,
-    "crit": 15.94,
-    "spellCrit": 13.5,
-    "rangedCrit": 14.22,
-    "dodge": 15.67,
-    "parry": 4.68,
+    "crit": 16.48,
+    "spellCrit": 14.0,
+    "rangedCrit": 9.0,
+    "dodge": 15.68,
+    "parry": 4.64,
     "block": 0.0,
-    "dps": 83.5
+    "dps": 81.5
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 2232,
+     "vrijednost": 2357,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 7163,
+     "vrijednost": 7288,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 3915,
+     "vrijednost": 4115,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 3186,
+     "vrijednost": 3611,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 4855,
+     "vrijednost": 4942,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 4651,
+     "vrijednost": 4739,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 4265,
+     "vrijednost": 4353,
      "max": 6000
     },
     {
      "ime": "Everlook",
      "status": "Friendly",
-     "vrijednost": 3198,
+     "vrijednost": 3373,
      "max": 6000
     }
    ],
@@ -2675,17 +2676,17 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 105
+     "n": 108
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 117
+     "n": 122
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 75,
+     "n": 80,
      "opis": "Heavy Silk Bandage"
     },
     {
@@ -2696,7 +2697,7 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "Consumables",
@@ -2706,7 +2707,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 184
+     "n": 186
     },
     {
      "kat": "Reputation",
@@ -2726,7 +2727,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 25
     },
     {
      "kat": "Gear",
@@ -2851,17 +2852,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 16710
+     "n": 16924
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 12948
+     "n": 13160
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 16551
+     "n": 16765
     },
     {
      "kat": "Creatures",
@@ -2871,7 +2872,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9202,
+     "n": 9299,
      "opis": "Humanoid"
     },
     {
@@ -2898,12 +2899,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8394
+     "n": 8571
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5704
+     "n": 5881
     },
     {
      "kat": "Killing Blows",
@@ -2964,17 +2965,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 878
+     "n": 905
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 35.12
+     "n": 34.80769230769231
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 69
+     "n": 70
     },
     {
      "kat": "Skills",
@@ -3049,7 +3050,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 279
+     "n": 287
     },
     {
      "kat": "Travel",
@@ -3075,7 +3076,7 @@
     {
      "kat": "Social",
      "ime": "Total times LOL'd",
-     "n": 103
+     "n": 106
     },
     {
      "kat": "Social",
@@ -3087,21 +3088,21 @@
     "uLogu": [
      "Shroud of the Winter Wilds",
      "The Dark Crystal",
-     "Halt the Hail",
+     "Are We There, Yeti?",
      "Ribbly Screwspigot",
+     "Paying Back the Pact",
+     "A Reliquary of Purity",
      "Winterfall Ritual Totem",
      "Mother's Milk",
      "Operation: Death to Angerforge",
      "Dark Iron Legacy",
      "Lost Thunderbrew Recipe",
-     "Are We There, Yeti?",
+     "Crystalline Elements",
      "Essence of Seeping Slimes",
      "Kibler's Exotic Pets",
      "Meet at the Grave",
      "Wake Memories",
      "Blood Tinged Skies",
-     "Aid from Moonglade",
-     "Ursius of the Shardtooth",
      "Demon Dogs",
      "Operative Bijou",
      "The Darkstone Tablet",
@@ -3109,18 +3110,15 @@
      "Carrion Grubbage",
      "The Love Potion",
      "Barkskin Beginnings",
-     "Fragment of the Firelands",
      "En-Ay-Es-Tee-Why",
      "Blackmaw Magic",
      "Lethtendris's Web",
      "The Heart of the Mountain",
      "Commander Gor'shak",
-     "Strange Sources",
-     "Luck Be With You",
      "Toxic Horrors",
      "Warlord's Command"
     ],
-    "zavrseno": 972
+    "zavrseno": 999
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3139,7 +3137,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-07T06:49:07Z"
+   "azurirano": "2026-12-08T04:05:00Z"
   },
   "Arsen Deadic": {
    "level": 55,
@@ -4727,7 +4725,7 @@
    "azurirano": "2026-12-08T02:05:27Z"
   }
  },
- "provjereno": "2026-12-08T02:05:27Z",
+ "provjereno": "2026-12-08T04:05:00Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4742,18 +4740,18 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T00:36:29Z",
+    "zadnjiLogin": "2026-12-08T02:10:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
     "ime": "Nikola Roguevic",
-    "level": 59,
+    "level": 60,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-07T05:02:00Z",
+    "zadnjiLogin": "2026-12-08T02:17:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -6037,6 +6035,11 @@
     "2026-12-07T06:49:07Z",
     59,
     153951
+   ],
+   [
+    "2026-12-08T04:05:00Z",
+    60,
+    0
    ]
   ],
   "Arsen Deadic": [
