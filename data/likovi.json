@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-08T20:04:56Z",
+ "azurirano": "2026-12-08T22:05:15Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-08T10:08:10Z",
+   "zadnjiLogin": "2026-12-08T21:24:11Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -295,9 +295,9 @@
     "crit": 18.01,
     "spellCrit": 17.39,
     "rangedCrit": 12.5,
-    "dodge": 5.47,
-    "parry": 4.96,
-    "block": 4.96,
+    "dodge": 5.51,
+    "parry": 5.0,
+    "block": 5.0,
     "dps": 111.3
    },
    "reputacije": [
@@ -359,7 +359,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 81
+     "n": 90
     },
     {
      "kat": "Consumables",
@@ -370,12 +370,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 4
+     "n": 8
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 17
+     "n": 24
     },
     {
      "kat": "Consumables",
@@ -385,12 +385,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1047
+     "n": 1075
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 214
+     "n": 215
     },
     {
      "kat": "Reputation",
@@ -620,17 +620,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 23882
+     "n": 24239
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 17810
+     "n": 18164
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 22758
+     "n": 23115
     },
     {
      "kat": "Creatures",
@@ -640,7 +640,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12456,
+     "n": 12477,
      "opis": "Humanoid"
     },
     {
@@ -698,17 +698,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9371
+     "n": 9727
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6566
+     "n": 6922
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3784,
+     "n": 4140,
      "opis": "Kalimdor"
     },
     {
@@ -740,7 +740,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 344
+     "n": 345
     },
     {
      "kat": "Battlegrounds",
@@ -825,17 +825,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 955
+     "n": 983
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 50.26315789473684
+     "n": 51.73684210526316
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 118
+     "n": 119
     },
     {
      "kat": "Skills",
@@ -875,7 +875,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "First Aid Manuals learned",
-     "n": 36
+     "n": 38
     },
     {
      "kat": "Secondary Skills",
@@ -900,7 +900,7 @@
     {
      "kat": "Professions",
      "ime": "Alchemy Recipes learned",
-     "n": 44
+     "n": 52
     },
     {
      "kat": "Professions",
@@ -910,12 +910,12 @@
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 180
+     "n": 209
     },
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 462
+     "n": 472
     },
     {
      "kat": "Travel",
@@ -941,20 +941,19 @@
    "questovi": {
     "uLogu": [
      "A Taste of Flame",
-     "Deadwood Ritual Totem",
-     "Winterfall Ritual Totem",
      "The Darkmoon Faire",
      "Anthion's Strange Request",
      "The Great Ezra Grimm",
+     "Blackmaw Pouches",
      "Lost Thunderbrew Recipe",
      "KILL ON SIGHT: High Ranking Dark Iron Officials",
-     "Return to Quinn (Again)",
      "The Active Agent",
      "Capture a Mine",
      "Operative Bijou",
      "Irondeep Supplies",
      "The Darkstone Tablet",
      "The Pack Mistress",
+     "Blackmaw Reclamation",
      "The Love Potion",
      "Elven Legends",
      "A Revenge Now Bitter",
@@ -967,11 +966,12 @@
      "Houses of the Holy",
      "For Great Honor",
      "Plagued Hatchlings",
+     "The Twin Bears",
      "It's Dangerous to Go Alone",
      "Now We're Cooking",
      "Warlord's Command"
     ],
-    "zavrseno": 1124
+    "zavrseno": 1155
    },
    "mountovi": [
     "Black Wolf",
@@ -987,7 +987,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-08T12:04:33Z"
+   "azurirano": "2026-12-08T22:05:15Z"
   },
   "Melee Kitic": {
    "level": 57,
@@ -3945,7 +3945,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-08T13:42:43Z",
+   "zadnjiLogin": "2026-12-08T21:12:10Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4072,32 +4072,31 @@
    "oprema": [
     {
      "slot": "Head",
-     "ime": "Tracker's Headband of the Tiger",
-     "kvaliteta": "uncommon",
-     "wowhead": 9921,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133119.jpg"
+     "ime": "Chief Architect's Monocle",
+     "kvaliteta": "rare",
+     "wowhead": 11839,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg"
     },
     {
      "slot": "Neck",
-     "ime": "Mark of Fordring",
+     "ime": "Horn of Ve'han",
      "kvaliteta": "rare",
-     "wowhead": 15411,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+     "wowhead": 275736,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg"
     },
     {
      "slot": "Shoulder",
-     "ime": "Failed Flying Experiment",
+     "ime": "Snarkshaw Spaulders",
      "kvaliteta": "uncommon",
-     "wowhead": 9647,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg"
+     "wowhead": 11871,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135046.jpg"
     },
     {
      "slot": "Chest",
-     "ime": "Grizzled Pelt",
+     "ime": "Spiderchitin Wrap",
      "kvaliteta": "rare",
-     "wowhead": 22274,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "wowhead": 280016,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132742.jpg"
     },
     {
      "slot": "Waist",
@@ -4108,26 +4107,24 @@
     },
     {
      "slot": "Legs",
-     "ime": "Forest Troll Leggings",
-     "kvaliteta": "uncommon",
-     "wowhead": 270111,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "ime": "Leggings of Freedom and Sorrow",
+     "kvaliteta": "rare",
+     "wowhead": 270115,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134591.jpg"
     },
     {
      "slot": "Feet",
-     "ime": "Shadefiend Boots",
+     "ime": "Potent Treads",
      "kvaliteta": "rare",
-     "wowhead": 11675,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "wowhead": 279906,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
     },
     {
      "slot": "Wrist",
-     "ime": "Feralheart Bands",
-     "kvaliteta": "rare",
-     "wowhead": 226788,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg"
+     "ime": "War Painted Cuffs",
+     "kvaliteta": "uncommon",
+     "wowhead": 277222,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132607.jpg"
     },
     {
      "slot": "Hands",
@@ -4153,17 +4150,17 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Carrot on a Stick",
+     "ime": "Toy Soldier",
      "kvaliteta": "uncommon",
-     "wowhead": 11122,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
+     "wowhead": 274386,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133070.jpg"
     },
     {
      "slot": "Trinket 2",
-     "ime": "Thaelemaches' Talisman",
-     "kvaliteta": "uncommon",
-     "wowhead": 276337,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg"
+     "ime": "Cannonball Runner",
+     "kvaliteta": "rare",
+     "wowhead": 13382,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg"
     },
     {
      "slot": "Back",
@@ -4174,10 +4171,10 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Beastslayer's Trident",
+     "ime": "Nature's Cull",
      "kvaliteta": "rare",
-     "wowhead": 279910,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135127.jpg"
+     "wowhead": 281588,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135572.jpg"
     },
     {
      "slot": "Ranged",
@@ -4190,7 +4187,7 @@
    "profesije": [
     {
      "name": "Leatherworking",
-     "skill": 294,
+     "skill": 300,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -4220,24 +4217,24 @@
     }
    ],
    "statovi": {
-    "hp": 3878,
-    "resurs": 3019,
+    "hp": 5012,
+    "resurs": 3454,
     "resursIme": "Mana",
-    "str": 169,
-    "agi": 197,
-    "sta": 166,
-    "int": 137,
-    "spi": 120,
-    "armor": 1452,
-    "ap": 382,
+    "str": 131,
+    "agi": 118,
+    "sta": 238,
+    "int": 166,
+    "spi": 123,
+    "armor": 1307,
+    "ap": 285,
     "spellPower": 0,
-    "crit": 5.0,
-    "spellCrit": 9.09,
-    "rangedCrit": 5.0,
-    "dodge": 14.67,
+    "crit": 4.0,
+    "spellCrit": 8.57,
+    "rangedCrit": 4.0,
+    "dodge": 11.8,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 88.3
+    "dps": 78.9
    },
    "reputacije": [
     {
@@ -4319,17 +4316,17 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 11
+     "n": 12
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 619
+     "n": 621
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 278
+     "n": 282
     },
     {
      "kat": "Reputation",
@@ -4459,17 +4456,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14049
+     "n": 14134
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11265
+     "n": 11350
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13902
+     "n": 13987
     },
     {
      "kat": "Creatures",
@@ -4479,7 +4476,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7513,
+     "n": 7514,
      "opis": "Humanoid"
     },
     {
@@ -4490,17 +4487,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6694
+     "n": 6779
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5639
+     "n": 5724
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3585,
+     "n": 3670,
      "opis": "Kalimdor"
     },
     {
@@ -4551,7 +4548,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 954
+     "n": 957
     },
     {
      "kat": "Quests",
@@ -4591,7 +4588,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "Cooking Recipes known",
-     "n": 80
+     "n": 82
     },
     {
      "kat": "Secondary Skills",
@@ -4636,7 +4633,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 314
+     "n": 315
     },
     {
      "kat": "Travel",
@@ -4657,7 +4654,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 90
+     "n": 91
     },
     {
      "kat": "Social",
@@ -4683,10 +4680,8 @@
      "Sister Pamela",
      "Winterfall Ritual Totem",
      "Operation: Death to Angerforge",
-     "Desert Recipe",
      "The Final Tablets",
      "Lost Thunderbrew Recipe",
-     "Deadly Desert Venom",
      "Shards of the Felvine",
      "The Videre Elixir",
      "A Plague Upon Thee",
@@ -4697,8 +4692,8 @@
      "The Darkstone Tablet",
      "The Pack Mistress",
      "Scarlet Diversions",
+     "Noggle's Last Hope",
      "The Love Potion",
-     "Stepping Up Security",
      "Elven Legends",
      "Barkskin Beginnings",
      "The Missing Kor'kron",
@@ -4709,12 +4704,13 @@
      "Lethtendris's Web",
      "The Swamp Talker",
      "The Heart of the Mountain",
+     "Kitchen Assistance",
      "Commander Gor'shak",
      "In Demand - Titan Relics",
      "The Temple of Atal'Hakkar",
      "Warlord's Command"
     ],
-    "zavrseno": 1099
+    "zavrseno": 1103
    },
    "mountovi": [
     "White Kodo"
@@ -4729,10 +4725,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-08T14:04:09Z"
+   "azurirano": "2026-12-08T22:05:15Z"
   }
  },
- "provjereno": "2026-12-08T20:04:56Z",
+ "provjereno": "2026-12-08T22:05:15Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4747,7 +4743,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T10:08:10Z",
+    "zadnjiLogin": "2026-12-08T21:24:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4791,7 +4787,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T13:12:40Z",
+    "zadnjiLogin": "2026-12-08T21:26:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -4802,7 +4798,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T13:42:43Z",
+    "zadnjiLogin": "2026-12-08T21:12:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -4813,7 +4809,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T18:18:53Z",
+    "zadnjiLogin": "2026-12-08T20:29:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
