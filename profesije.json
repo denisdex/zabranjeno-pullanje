@@ -71,8 +71,8 @@
           "phase": "stalno"
         },
         {
-          "name": "Skinning",
-          "skill": 300,
+          "name": "Alchemy",
+          "skill": 110,
           "phase": "stalno"
         }
       ],
@@ -101,7 +101,7 @@
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 290,
+          "skill": 294,
           "phase": "stalno"
         },
         {
@@ -169,7 +169,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 187,
+          "skill": 188,
           "phase": "stalno"
         },
         {
@@ -1970,6 +1970,24 @@
       "character": "paladin",
       "profession": "Blacksmithing",
       "skill": 245
+    },
+    {
+      "date": "2026-12-08",
+      "character": "shaman",
+      "profession": "Alchemy",
+      "skill": 110
+    },
+    {
+      "date": "2026-12-08",
+      "character": "venos",
+      "profession": "Leatherworking",
+      "skill": 294
+    },
+    {
+      "date": "2026-12-08",
+      "character": "paladin",
+      "profession": "Mining",
+      "skill": 188
     }
   ],
   "flows": [
