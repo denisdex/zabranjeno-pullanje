@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-08T04:05:00Z",
+ "azurirano": "2026-12-08T12:04:33Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-08T02:10:41Z",
+   "zadnjiLogin": "2026-12-08T10:08:10Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -291,7 +291,7 @@
     "spi": 128,
     "armor": 2257,
     "ap": 767,
-    "spellPower": 95,
+    "spellPower": 79,
     "crit": 18.01,
     "spellCrit": 17.39,
     "rangedCrit": 12.5,
@@ -900,7 +900,7 @@
     {
      "kat": "Professions",
      "ime": "Alchemy Recipes learned",
-     "n": 48
+     "n": 44
     },
     {
      "kat": "Professions",
@@ -915,7 +915,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 461
+     "n": 462
     },
     {
      "kat": "Travel",
@@ -987,16 +987,16 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-08T04:05:00Z"
+   "azurirano": "2026-12-08T12:04:33Z"
   },
   "Melee Kitic": {
-   "level": 56,
-   "xp": 134902,
+   "level": 57,
+   "xp": 2557,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-07T15:01:56Z",
+   "zadnjiLogin": "2026-12-08T11:56:03Z",
    "izvor": "Blizzard API",
    "talenti": [
-    9,
+    10,
     38,
     0
    ],
@@ -1022,9 +1022,9 @@
     },
     {
      "ime": "Improved Overpower",
-     "rang": 1,
+     "rang": 2,
      "stablo": "Arms",
-     "opis": "Increases the critical strike chance of your Overpower ability by 25%."
+     "opis": "Increases the critical strike chance of your Overpower ability by 50%."
     },
     {
      "ime": "Cruelty",
@@ -1263,48 +1263,48 @@
     }
    ],
    "statovi": {
-    "hp": 4081,
+    "hp": 4175,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 224,
-    "agi": 114,
-    "sta": 196,
+    "str": 226,
+    "agi": 116,
+    "sta": 198,
     "int": 26,
     "spi": 63,
-    "armor": 3268,
-    "ap": 732,
+    "armor": 3272,
+    "ap": 739,
     "spellPower": 0,
-    "crit": 13.15,
+    "crit": 12.93,
     "spellCrit": 2.0,
     "rangedCrit": 2.0,
-    "dodge": 6.11,
-    "parry": 6.92,
-    "block": 4.92,
-    "dps": 89.4
+    "dodge": 5.93,
+    "parry": 6.76,
+    "block": 4.76,
+    "dps": 89.9
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 508,
+     "vrijednost": 1016,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 7710,
+     "vrijednost": 7883,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 5365,
+     "vrijednost": 5538,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 4168,
+     "vrijednost": 4530,
      "max": 12000
     },
     {
@@ -1352,7 +1352,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 74
+     "n": 75
     },
     {
      "kat": "Consumables",
@@ -1362,7 +1362,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 188
+     "n": 190
     },
     {
      "kat": "Consumables",
@@ -1512,17 +1512,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14004
+     "n": 14042
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11131
+     "n": 11168
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13884
+     "n": 13921
     },
     {
      "kat": "Creatures",
@@ -1532,13 +1532,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7999,
+     "n": 8017,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 119
+     "n": 120
     },
     {
      "kat": "Honorable Kills",
@@ -1559,23 +1559,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6934
+     "n": 6972
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4735
+     "n": 4773
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2518,
+     "n": 2556,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 118
+     "n": 119
     },
     {
      "kat": "Dungeons and Raids",
@@ -1635,12 +1635,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 720
+     "n": 732
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 120
+     "n": 104.57142857142857
     },
     {
      "kat": "Quests",
@@ -1725,7 +1725,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 189
+     "n": 192
     },
     {
      "kat": "Travel",
@@ -1741,7 +1741,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 90
+     "n": 92
     },
     {
      "kat": "Social",
@@ -1758,25 +1758,22 @@
     "uLogu": [
      "Pusillin and the Elder Azj'Tordin",
      "The Lost Tablets of Mosh'aru",
+     "Ley of the Land",
      "Ribbly Screwspigot",
-     "Seals of the Sin'dorei",
      "Mother's Milk",
      "The Darkmoon Faire",
      "Lost Thunderbrew Recipe",
-     "The Legashi Threat",
      "Crystalline Elements",
      "The Champion of the Banshee Queen",
-     "A Sample of Slime...",
-     "Seeping Corruption",
      "Demon Hunter's Hunter",
      "Unstable Magic",
      "Kibler's Exotic Pets",
+     "Vivian Lagrave and the Darkstone Tablet",
      "The Strength of Corruption",
-     "Blue Gold",
      "Operative Bijou",
      "Grark Lorkrub",
+     "Vek'zol",
      "The Pack Mistress",
-     "Xylem's Payment to Jediga",
      "The Love Potion",
      "Elven Legends",
      "Get to the Roots of It",
@@ -1788,7 +1785,7 @@
      "The Temple of Atal'Hakkar",
      "Warlord's Command"
     ],
-    "zavrseno": 795
+    "zavrseno": 807
    },
    "mountovi": [
     "Brown Wolf"
@@ -1802,7 +1799,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-07T16:49:55Z"
+   "azurirano": "2026-12-08T12:04:33Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4725,7 +4722,7 @@
    "azurirano": "2026-12-08T02:05:27Z"
   }
  },
- "provjereno": "2026-12-08T10:04:54Z",
+ "provjereno": "2026-12-08T12:04:33Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4740,7 +4737,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T02:10:41Z",
+    "zadnjiLogin": "2026-12-08T10:08:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4756,13 +4753,13 @@
    },
    {
     "ime": "Melee Kitic",
-    "level": 56,
+    "level": 57,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-07T15:01:56Z",
+    "zadnjiLogin": "2026-12-08T11:56:03Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5636,6 +5633,11 @@
     "2026-12-07T16:49:55Z",
     56,
     134902
+   ],
+   [
+    "2026-12-08T12:04:33Z",
+    57,
+    2557
    ]
   ],
   "Janica Frostelich": [
