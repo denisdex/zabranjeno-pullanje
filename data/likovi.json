@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-09T20:07:27Z",
+ "azurirano": "2026-12-09T22:08:03Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T14:52:26Z",
+   "zadnjiLogin": "2026-12-09T21:55:42Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -988,7 +988,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-09T16:07:02Z"
+   "azurirano": "2026-12-09T22:08:03Z"
   },
   "Melee Kitic": {
    "level": 57,
@@ -2315,7 +2315,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T19:10:08Z",
+   "zadnjiLogin": "2026-12-09T20:38:41Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2615,15 +2615,15 @@
     "int": 33,
     "spi": 58,
     "armor": 1405,
-    "ap": 649,
+    "ap": 677,
     "spellPower": 0,
     "crit": 16.52,
-    "spellCrit": 9.0,
+    "spellCrit": 14.0,
     "rangedCrit": 9.0,
     "dodge": 15.84,
     "parry": 4.8,
     "block": 0.0,
-    "dps": 81.5
+    "dps": 83.5
    },
    "reputacije": [
     {
@@ -2700,7 +2700,7 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 10
+     "n": 12
     },
     {
      "kat": "Consumables",
@@ -2740,7 +2740,7 @@
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
-     "n": 1
+     "n": 3
     },
     {
      "kat": "Player vs. Player",
@@ -2902,12 +2902,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8786
+     "n": 8788
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6096
+     "n": 6098
     },
     {
      "kat": "Killing Blows",
@@ -2918,7 +2918,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 68
+     "n": 70
     },
     {
      "kat": "Dungeons and Raids",
@@ -2968,17 +2968,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 925
+     "n": 931
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 33.035714285714285
+     "n": 33.25
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 71
+     "n": 73
     },
     {
      "kat": "Skills",
@@ -3053,7 +3053,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 288
+     "n": 293
     },
     {
      "kat": "Travel",
@@ -3094,6 +3094,8 @@
      "The Pack Mistress",
      "Mother's Milk",
      "The Archivist",
+     "Praise",
+     "Hol'anyee's Big Book of Big Lizards",
      "Plagued Hatchlings",
      "Dark Iron Legacy",
      "The Great Ezra Grimm",
@@ -3108,7 +3110,6 @@
      "Lethtendris's Web",
      "Toxic Horrors",
      "A Reliquary of Purity",
-     "The Love Potion",
      "Commander Gor'shak",
      "Warlord's Command",
      "Kibler's Exotic Pets",
@@ -3116,8 +3117,6 @@
      "The Heart of the Mountain",
      "Winterfall Ritual Totem",
      "The Flesh Does Not Lie",
-     "Meet at the Grave",
-     "Wake Memories",
      "Barkskin Beginnings",
      "Crystalline Elements",
      "Essence of Seeping Slimes",
@@ -3126,7 +3125,7 @@
      "Blackmaw Magic",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 1021
+    "zavrseno": 1027
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3145,7 +3144,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-09T20:07:27Z"
+   "azurirano": "2026-12-09T22:08:03Z"
   },
   "Arsen Deadic": {
    "level": 56,
@@ -4743,7 +4742,7 @@
    "azurirano": "2026-12-09T18:06:52Z"
   }
  },
- "provjereno": "2026-12-09T20:07:27Z",
+ "provjereno": "2026-12-09T22:08:03Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4758,7 +4757,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T14:52:26Z",
+    "zadnjiLogin": "2026-12-09T21:55:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4769,7 +4768,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T19:10:08Z",
+    "zadnjiLogin": "2026-12-09T20:38:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4824,7 +4823,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T20:29:55Z",
+    "zadnjiLogin": "2026-12-09T20:45:21Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
