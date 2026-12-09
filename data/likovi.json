@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-09T12:07:03Z",
+ "azurirano": "2026-12-09T14:06:46Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3941,7 +3941,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T11:09:36Z",
+   "zadnjiLogin": "2026-12-09T12:59:45Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4123,10 +4123,10 @@
     },
     {
      "slot": "Wrist",
-     "ime": "War Painted Cuffs",
-     "kvaliteta": "uncommon",
-     "wowhead": 277222,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132607.jpg"
+     "ime": "Blackmist Armguards",
+     "kvaliteta": "rare",
+     "wowhead": 12966,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg"
     },
     {
      "slot": "Hands",
@@ -4159,17 +4159,17 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Heart of Wyrmthalak",
-     "kvaliteta": "rare",
-     "wowhead": 22321,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
+     "ime": "Carrot on a Stick",
+     "kvaliteta": "uncommon",
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Back",
-     "ime": "Deep River Cloak",
-     "kvaliteta": "uncommon",
-     "wowhead": 15789,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg"
+     "ime": "Shadow Prowler's Cloak",
+     "kvaliteta": "rare",
+     "wowhead": 22269,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg"
     },
     {
      "slot": "Main Hand",
@@ -4219,24 +4219,24 @@
     }
    ],
    "statovi": {
-    "hp": 4917,
+    "hp": 5012,
     "resurs": 3274,
     "resursIme": "Mana",
-    "str": 109,
-    "agi": 108,
-    "sta": 232,
+    "str": 114,
+    "agi": 113,
+    "sta": 238,
     "int": 154,
     "spi": 123,
-    "armor": 1303,
-    "ap": 265,
+    "armor": 1333,
+    "ap": 275,
     "spellPower": 0,
     "crit": 6.0,
     "spellCrit": 9.37,
     "rangedCrit": 6.0,
-    "dodge": 12.5,
+    "dodge": 12.51,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 75.9
+    "dps": 76.7
    },
    "reputacije": [
     {
@@ -4292,7 +4292,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 117
+     "n": 118
     },
     {
      "kat": "Consumables",
@@ -4323,12 +4323,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 621
+     "n": 622
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 286
+     "n": 289
     },
     {
      "kat": "Reputation",
@@ -4348,7 +4348,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 25
+     "n": 26
     },
     {
      "kat": "Gear",
@@ -4388,7 +4388,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 4
+     "n": 5
     },
     {
      "kat": "Boss Kills",
@@ -4463,22 +4463,22 @@
     {
      "kat": "Boss Kills",
      "ime": "General Drakkisath kills (Upper Blackrock Spire)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14506
+     "n": 14721
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11692
+     "n": 11876
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 14348
+     "n": 14556
     },
     {
      "kat": "Creatures",
@@ -4488,23 +4488,23 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7698,
+     "n": 7807,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 158
+     "n": 165
     },
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6821
+     "n": 6837
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5724
+     "n": 5731
     },
     {
      "kat": "Killing Blows",
@@ -4560,7 +4560,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 967
+     "n": 975
     },
     {
      "kat": "Quests",
@@ -4645,28 +4645,28 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 321
+     "n": 323
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Travel",
      "ime": "Mage Portals taken",
-     "n": 3
+     "n": 5
     },
     {
      "kat": "Travel",
      "ime": "Mage portal taken most",
-     "n": 3,
+     "n": 4,
      "opis": "Portal to Undercity"
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 94
+     "n": 95
     },
     {
      "kat": "Social",
@@ -4692,6 +4692,7 @@
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
      "Mother's Milk",
+     "Uncle Carlin",
      "Dreadmaul Rock",
      "Ravasaur Provisions",
      "Elven Legends",
@@ -4701,8 +4702,8 @@
      "Secret Communication",
      "Shards of the Felvine",
      "The Swamp Talker",
+     "Emberstrife",
      "Operation: Death to Angerforge",
-     "The Testament of Rexxar",
      "Noggle's Last Hope",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
@@ -4712,17 +4713,17 @@
      "A Plague Upon Thee",
      "The Love Potion",
      "Commander Gor'shak",
-     "Sister Pamela",
      "Kibler's Exotic Pets",
      "The Heart of the Mountain",
      "Proving Grounds",
      "Winterfall Ritual Totem",
      "Kitchen Assistance",
+     "Brother Carlin",
      "Barkskin Beginnings",
-     "Blackmaw Magic",
-     "Fragment of the Firelands"
+     "In Demand - Blackrock Legal Records",
+     "Blackmaw Magic"
     ],
-    "zavrseno": 1113
+    "zavrseno": 1122
    },
    "mountovi": [
     "White Kodo"
@@ -4738,10 +4739,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-09T12:07:03Z"
+   "azurirano": "2026-12-09T14:06:46Z"
   }
  },
- "provjereno": "2026-12-09T12:07:03Z",
+ "provjereno": "2026-12-09T14:06:46Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4811,7 +4812,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T11:09:36Z",
+    "zadnjiLogin": "2026-12-09T12:59:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
