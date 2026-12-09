@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-08T22:05:15Z",
+ "azurirano": "2026-12-09T00:04:56Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3945,12 +3945,12 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-08T21:12:10Z",
+   "zadnjiLogin": "2026-12-08T23:50:39Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
-    31,
-    11
+    33,
+    9
    ],
    "specka": "Feral Combat",
    "talentiPopis": [
@@ -3974,9 +3974,9 @@
     },
     {
      "ime": "Ferocity",
-     "rang": 4,
+     "rang": 5,
      "stablo": "Feral Combat",
-     "opis": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 4 Rage or Energy."
+     "opis": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 5 Rage or Energy."
     },
     {
      "ime": "Furor",
@@ -4015,6 +4015,12 @@
      "opis": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
     },
     {
+     "ime": "Lacerate",
+     "rang": 1,
+     "stablo": "Feral Combat",
+     "opis": "Lacerates the enemy target, making them bleed for 23 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+    },
+    {
      "ime": "Predatory Discipline",
      "rang": 1,
      "stablo": "Feral Combat",
@@ -4040,15 +4046,21 @@
     },
     {
      "ime": "Rend and Tear",
-     "rang": 5,
+     "rang": 4,
      "stablo": "Feral Combat",
-     "opis": "Increases damage done by your melee abilities on Bleeding targets by 15%."
+     "opis": "Increases damage done by your melee abilities on Bleeding targets by 12%."
+    },
+    {
+     "ime": "Primal Bite",
+     "rang": 1,
+     "stablo": "Feral Combat",
+     "opis": "Bite the target, dealing 100% normal damage plus 45 and generating a high amount of threat."
     },
     {
      "ime": "Shifting Power",
      "rang": 1,
      "stablo": "Feral Combat",
-     "opis": "Instantly convert 580 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
+     "opis": "Instantly convert 644 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
     },
     {
      "ime": "Heart of the Wild",
@@ -4058,15 +4070,9 @@
     },
     {
      "ime": "Naturalist",
-     "rang": 5,
+     "rang": 4,
      "stablo": "Restoration",
-     "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.5 sec and increases all damage you deal by 10%."
-    },
-    {
-     "ime": "Natural Shapeshifter",
-     "rang": 1,
-     "stablo": "Restoration",
-     "opis": "Reduces the mana cost of all shapeshifting by 10%."
+     "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.4 sec and increases all damage you deal by 8%."
     }
    ],
    "oprema": [
@@ -4100,9 +4106,9 @@
     },
     {
      "slot": "Waist",
-     "ime": "Feralheart Girdle",
+     "ime": "Vosh'gajin's Strand",
      "kvaliteta": "rare",
-     "wowhead": 226789,
+     "wowhead": 13962,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg"
     },
     {
@@ -4157,10 +4163,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Cannonball Runner",
+     "ime": "Heart of Wyrmthalak",
      "kvaliteta": "rare",
-     "wowhead": 13382,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg"
+     "wowhead": 22321,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
     },
     {
      "slot": "Back",
@@ -4217,42 +4223,42 @@
     }
    ],
    "statovi": {
-    "hp": 5012,
-    "resurs": 3454,
+    "hp": 4933,
+    "resurs": 3274,
     "resursIme": "Mana",
-    "str": 131,
-    "agi": 118,
-    "sta": 238,
-    "int": 166,
+    "str": 121,
+    "agi": 108,
+    "sta": 233,
+    "int": 154,
     "spi": 123,
-    "armor": 1307,
-    "ap": 285,
+    "armor": 1280,
+    "ap": 265,
     "spellPower": 0,
-    "crit": 4.0,
-    "spellCrit": 8.57,
-    "rangedCrit": 4.0,
-    "dodge": 11.8,
+    "crit": 5.0,
+    "spellCrit": 9.37,
+    "rangedCrit": 5.0,
+    "dodge": 12.5,
     "parry": 0.0,
     "block": 0.0,
-    "dps": 78.9
+    "dps": 75.9
    },
    "reputacije": [
     {
      "ime": "Thunder Bluff",
      "status": "Revered",
-     "vrijednost": 922,
+     "vrijednost": 1035,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 6977,
+     "vrijednost": 7427,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 5142,
+     "vrijednost": 5255,
      "max": 12000
     },
     {
@@ -4264,25 +4270,25 @@
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 2881,
+     "vrijednost": 2931,
      "max": 12000
     },
     {
      "ime": "Booty Bay",
      "status": "Honored",
-     "vrijednost": 2787,
+     "vrijednost": 2887,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 2094,
+     "vrijednost": 2144,
      "max": 12000
     },
     {
      "ime": "Powderfuse",
      "status": "Honored",
-     "vrijednost": 1619,
+     "vrijednost": 1669,
      "max": 12000
     }
    ],
@@ -4326,7 +4332,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 282
+     "n": 284
     },
     {
      "kat": "Reputation",
@@ -4369,6 +4375,11 @@
      "n": 1
     },
     {
+     "kat": "Gear",
+     "ime": "Vanity pets owned",
+     "n": 1
+    },
+    {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
      "n": 3
@@ -4386,7 +4397,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Boss Kills",
@@ -4454,19 +4465,24 @@
      "n": 1
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14134
+     "n": 14342
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11350
+     "n": 11550
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 13987
+     "n": 14188
     },
     {
      "kat": "Creatures",
@@ -4476,18 +4492,18 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7514,
+     "n": 7616,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 147
+     "n": 154
     },
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6779
+     "n": 6812
     },
     {
      "kat": "Killing Blows",
@@ -4548,7 +4564,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 957
+     "n": 964
     },
     {
      "kat": "Quests",
@@ -4618,7 +4634,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Leatherworking skill",
-     "n": 294
+     "n": 300
     },
     {
      "kat": "Professions",
@@ -4633,7 +4649,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 315
+     "n": 318
     },
     {
      "kat": "Travel",
@@ -4654,7 +4670,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 91
+     "n": 93
     },
     {
      "kat": "Social",
@@ -4679,18 +4695,20 @@
      "Ribbly Screwspigot",
      "Sister Pamela",
      "Winterfall Ritual Totem",
+     "Mother's Milk",
      "Operation: Death to Angerforge",
+     "For The Horde!",
      "The Final Tablets",
      "Lost Thunderbrew Recipe",
      "Shards of the Felvine",
      "The Videre Elixir",
      "A Plague Upon Thee",
+     "Kibler's Exotic Pets",
      "Secret Communication",
-     "Operative Bijou",
+     "Urok Doomhowl",
      "The Rise of the Machines",
      "Dreadmaul Rock",
      "The Darkstone Tablet",
-     "The Pack Mistress",
      "Scarlet Diversions",
      "Noggle's Last Hope",
      "The Love Potion",
@@ -4707,16 +4725,16 @@
      "Kitchen Assistance",
      "Commander Gor'shak",
      "In Demand - Titan Relics",
-     "The Temple of Atal'Hakkar",
-     "Warlord's Command"
+     "The Temple of Atal'Hakkar"
     ],
-    "zavrseno": 1103
+    "zavrseno": 1110
    },
    "mountovi": [
     "White Kodo"
    ],
    "petovi": [
     "Mechanical Chicken",
+    "Smolderweb Hatchling",
     "Sprite Darter Hatchling"
    ],
    "pvp": {
@@ -4725,10 +4743,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-08T22:05:15Z"
+   "azurirano": "2026-12-09T00:04:56Z"
   }
  },
- "provjereno": "2026-12-08T22:05:15Z",
+ "provjereno": "2026-12-09T00:04:56Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4798,7 +4816,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-08T21:12:10Z",
+    "zadnjiLogin": "2026-12-08T23:50:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
