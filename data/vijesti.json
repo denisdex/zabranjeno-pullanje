@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-08T20:04:56Z",
+ "azurirano": "2026-12-09T02:05:14Z",
  "stavke": [
+  {
+   "datum": "2026-12-09T01:09:16Z",
+   "naslov": "WoW: Forever Hotfixes - December 8, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+   "izvor": "Blizzard",
+   "sazetak": "December 8, 2026 Classes Hunter Fixed an issue where Hunter pets were not gaining the correct amount of hit from their master. Hunter pets were gaining too much hit chance, and now they gain hit chance from the Hunter’s Ranged Hit Chance…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-08T02:37:10Z",
    "naslov": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
@@ -21,17 +32,6 @@
     "Klase"
    ],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-08T01:19:46Z",
-   "naslov": "WoW: Forever Hotfixes - December 7, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
-   "izvor": "Blizzard",
-   "sazetak": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-12-07T18:01:31Z",
