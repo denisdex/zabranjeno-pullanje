@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-10T02:07:55Z",
+ "azurirano": "2026-12-10T04:08:18Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2322,7 +2322,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T20:38:41Z",
+   "zadnjiLogin": "2026-12-10T02:47:36Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2468,10 +2468,10 @@
     },
     {
      "slot": "Neck",
-     "ime": "Sentimental Locket",
+     "ime": "Mark of Fordring",
      "kvaliteta": "rare",
-     "wowhead": 276740,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133300.jpg"
+     "wowhead": 15411,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
     },
     {
      "slot": "Shoulder",
@@ -2616,69 +2616,69 @@
     "hp": 3628,
     "resurs": 110,
     "resursIme": "Energy",
-    "str": 97,
+    "str": 90,
     "agi": 218,
     "sta": 159,
     "int": 33,
     "spi": 58,
     "armor": 1405,
-    "ap": 677,
+    "ap": 696,
     "spellPower": 0,
-    "crit": 16.52,
-    "spellCrit": 14.0,
-    "rangedCrit": 9.0,
-    "dodge": 15.84,
-    "parry": 4.8,
+    "crit": 17.52,
+    "spellCrit": 15.0,
+    "rangedCrit": 10.0,
+    "dodge": 15.92,
+    "parry": 4.88,
     "block": 0.0,
-    "dps": 83.5
+    "dps": 84.9
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 2867,
+     "vrijednost": 2967,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 7416,
+     "vrijednost": 7441,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4242,
+     "vrijednost": 4267,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 3738,
+     "vrijednost": 3763,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 4942,
+     "vrijednost": 5017,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 4739,
+     "vrijednost": 4814,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 4353,
+     "vrijednost": 4428,
      "max": 6000
     },
     {
      "ime": "Everlook",
      "status": "Friendly",
-     "vrijednost": 3373,
+     "vrijednost": 3523,
      "max": 6000
     }
    ],
@@ -2691,7 +2691,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 125
+     "n": 127
     },
     {
      "kat": "Consumables",
@@ -2702,7 +2702,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 89
+     "n": 92
     },
     {
      "kat": "Consumables",
@@ -2717,7 +2717,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 188
+     "n": 189
     },
     {
      "kat": "Reputation",
@@ -2762,7 +2762,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 52
+     "n": 53
     },
     {
      "kat": "Dungeons & Raids",
@@ -2862,17 +2862,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 17197
+     "n": 17589
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13431
+     "n": 13700
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 17038
+     "n": 17353
     },
     {
      "kat": "Creatures",
@@ -2882,13 +2882,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9344,
+     "n": 9458,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 148
+     "n": 225
     },
     {
      "kat": "Honorable Kills",
@@ -2909,33 +2909,33 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8788
+     "n": 8934
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6098
+     "n": 6121
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3722,
+     "n": 3731,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 70
+     "n": 74
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 23
+     "n": 25
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 17
+     "n": 19
     },
     {
      "kat": "Dungeons and Raids",
@@ -2955,7 +2955,7 @@
     {
      "kat": "Resurrection",
      "ime": "Rebirthed by druids",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Resurrection",
@@ -2970,22 +2970,22 @@
     {
      "kat": "Resurrection",
      "ime": "Redeemed by paladins",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 931
+     "n": 947
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 33.25
+     "n": 33.82142857142857
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 73
+     "n": 76
     },
     {
      "kat": "Skills",
@@ -3060,7 +3060,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 293
+     "n": 296
     },
     {
      "kat": "Travel",
@@ -3081,12 +3081,12 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 59
+     "n": 61
     },
     {
      "kat": "Social",
      "ime": "Total times LOL'd",
-     "n": 107
+     "n": 108
     },
     {
      "kat": "Social",
@@ -3100,20 +3100,15 @@
      "Houses of the Holy",
      "The Pack Mistress",
      "Mother's Milk",
-     "The Archivist",
      "Praise",
-     "Hol'anyee's Big Book of Big Lizards",
      "Plagued Hatchlings",
      "Dark Iron Legacy",
      "The Great Ezra Grimm",
      "Operative Bijou",
      "Operation: Death to Angerforge",
-     "The Crimson Courier",
-     "Are We There, Yeti?",
      "Ramstein",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
-     "Of Love and Family",
      "Lethtendris's Web",
      "Toxic Horrors",
      "A Reliquary of Purity",
@@ -3124,15 +3119,17 @@
      "The Heart of the Mountain",
      "Winterfall Ritual Totem",
      "The Flesh Does Not Lie",
+     "An Earnest Proposition",
+     "A Cousin Abroad",
      "Barkskin Beginnings",
      "Crystalline Elements",
      "Essence of Seeping Slimes",
      "The Dark Crystal",
      "Paying Back the Pact",
      "Blackmaw Magic",
-     "Shroud of the Winter Wilds"
+     "Swift as the Wind"
     ],
-    "zavrseno": 1027
+    "zavrseno": 1043
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3151,7 +3148,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-09T22:08:03Z"
+   "azurirano": "2026-12-10T04:08:18Z"
   },
   "Arsen Deadic": {
    "level": 57,
@@ -4755,7 +4752,7 @@
    "azurirano": "2026-12-10T02:07:55Z"
   }
  },
- "provjereno": "2026-12-10T02:07:55Z",
+ "provjereno": "2026-12-10T04:08:18Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4781,7 +4778,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T20:38:41Z",
+    "zadnjiLogin": "2026-12-10T02:47:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
