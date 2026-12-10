@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-09T22:08:03Z",
+ "azurirano": "2026-12-10T00:08:21Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -991,13 +991,13 @@
    "azurirano": "2026-12-09T22:08:03Z"
   },
   "Melee Kitic": {
-   "level": 57,
-   "xp": 172183,
+   "level": 58,
+   "xp": 77868,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T15:46:54Z",
+   "zadnjiLogin": "2026-12-09T23:59:47Z",
    "izvor": "Blizzard API",
    "talenti": [
-    10,
+    11,
     38,
     0
    ],
@@ -1026,6 +1026,12 @@
      "rang": 2,
      "stablo": "Arms",
      "opis": "Increases the critical strike chance of your Overpower ability by 50%."
+    },
+    {
+     "ime": "Anger Management",
+     "rang": 1,
+     "stablo": "Arms",
+     "opis": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%."
     },
     {
      "ime": "Cruelty",
@@ -1190,10 +1196,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Rune of the Guard Captain",
-     "kvaliteta": "uncommon",
-     "wowhead": 19120,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
+     "ime": "Argent Dawn Commission",
+     "kvaliteta": "common",
+     "wowhead": 12846,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -1264,72 +1270,72 @@
     }
    ],
    "statovi": {
-    "hp": 4250,
+    "hp": 4346,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 229,
-    "agi": 102,
-    "sta": 203,
-    "int": 26,
-    "spi": 63,
-    "armor": 3291,
-    "ap": 737,
+    "str": 231,
+    "agi": 103,
+    "sta": 205,
+    "int": 27,
+    "spi": 64,
+    "armor": 3293,
+    "ap": 702,
     "spellPower": 0,
-    "crit": 13.39,
+    "crit": 13.33,
     "spellCrit": 3.0,
     "rangedCrit": 3.0,
-    "dodge": 5.43,
+    "dodge": 5.37,
     "parry": 7.0,
     "block": 5.0,
-    "dps": 89.7
+    "dps": 87.2
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 1118,
+     "vrijednost": 1125,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 8061,
+     "vrijednost": 8067,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 5866,
+     "vrijednost": 5872,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 4640,
+     "vrijednost": 4665,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 374,
+     "vrijednost": 537,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Friendly",
-     "vrijednost": 5611,
+     "vrijednost": 5773,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 5151,
+     "vrijednost": 5313,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 5081,
+     "vrijednost": 5243,
      "max": 6000
     }
    ],
@@ -1353,17 +1359,17 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 79
+     "n": 82
     },
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 203
+     "n": 217
     },
     {
      "kat": "Consumables",
@@ -1428,7 +1434,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 43
+     "n": 45
     },
     {
      "kat": "Dungeons & Raids",
@@ -1513,17 +1519,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14250
+     "n": 14645
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11374
+     "n": 11648
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 14127
+     "n": 14447
     },
     {
      "kat": "Creatures",
@@ -1533,13 +1539,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8134,
+     "n": 8263,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 122
+     "n": 197
     },
     {
      "kat": "Honorable Kills",
@@ -1560,33 +1566,33 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7162
+     "n": 7294
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4963
+     "n": 4998
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2746,
+     "n": 2769,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 121
+     "n": 129
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 34
+     "n": 39
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 28
+     "n": 33
     },
     {
      "kat": "Dungeons and Raids",
@@ -1621,7 +1627,7 @@
     {
      "kat": "Resurrection",
      "ime": "Revived by druids",
-     "n": 2
+     "n": 4
     },
     {
      "kat": "Resurrection",
@@ -1631,22 +1637,22 @@
     {
      "kat": "Resurrection",
      "ime": "Redeemed by paladins",
-     "n": 5
+     "n": 7
     },
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 755
+     "n": 763
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 94.375
+     "n": 84.77777777777777
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 76
+     "n": 77
     },
     {
      "kat": "Skills",
@@ -1726,7 +1732,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 196
+     "n": 201
     },
     {
      "kat": "Travel",
@@ -1742,7 +1748,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 93
+     "n": 95
     },
     {
      "kat": "Social",
@@ -1758,14 +1764,16 @@
    "questovi": {
     "uLogu": [
      "Lost Thunderbrew Recipe",
+     "Houses of the Holy",
      "The Pack Mistress",
      "Mother's Milk",
      "Shy-Rotam",
      "Demon Hunter's Hunter",
+     "The Archivist",
      "Vivian Lagrave and the Darkstone Tablet",
-     "Are We There, Yeti?",
      "Elven Legends",
-     "The Champion of the Banshee Queen",
+     "The Ranger Lord's Behest",
+     "The Great Ezra Grimm",
      "Operative Bijou",
      "Pusillin and the Elder Azj'Tordin",
      "Return to Tinkee",
@@ -1775,7 +1783,6 @@
      "Lethtendris's Web",
      "Deadwood Ritual Totem",
      "The Darkmoon Faire",
-     "Strange Sources",
      "The Love Potion",
      "Commander Gor'shak",
      "Warlord's Command",
@@ -1783,15 +1790,15 @@
      "En-Ay-Es-Tee-Why",
      "The Heart of the Mountain",
      "Winterfall Ritual Totem",
+     "The Flesh Does Not Lie",
      "Ley of the Land",
      "Get to the Roots of It",
      "Crystalline Elements",
      "Vek'zol",
-     "Halt the Hail",
      "Blackmaw Magic",
      "Unstable Magic"
     ],
-    "zavrseno": 830
+    "zavrseno": 840
    },
    "mountovi": [
     "Brown Wolf"
@@ -1805,7 +1812,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-09T16:07:02Z"
+   "azurirano": "2026-12-10T00:08:21Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4742,7 +4749,7 @@
    "azurirano": "2026-12-09T18:06:52Z"
   }
  },
- "provjereno": "2026-12-09T22:08:03Z",
+ "provjereno": "2026-12-10T00:08:21Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4773,13 +4780,13 @@
    },
    {
     "ime": "Melee Kitic",
-    "level": 57,
+    "level": 58,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T15:46:54Z",
+    "zadnjiLogin": "2026-12-09T23:59:47Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5668,6 +5675,11 @@
     "2026-12-09T16:07:02Z",
     57,
     172183
+   ],
+   [
+    "2026-12-10T00:08:21Z",
+    58,
+    77868
    ]
   ],
   "Janica Frostelich": [
