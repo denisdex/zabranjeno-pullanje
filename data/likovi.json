@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-10T14:11:47Z",
+ "azurirano": "2026-12-10T16:12:05Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3152,9 +3152,9 @@
   },
   "Arsen Deadic": {
    "level": 57,
-   "xp": 104870,
+   "xp": 107333,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T11:14:32Z",
+   "zadnjiLogin": "2026-12-10T14:38:18Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -3221,7 +3221,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 116 Holy damage, 221 to 233 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 115 Holy damage, 221 to 231 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3511,7 +3511,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 442
+     "n": 443
     },
     {
      "kat": "Consumables",
@@ -3646,17 +3646,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15406
+     "n": 15417
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13074
+     "n": 13085
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15213
+     "n": 15224
     },
     {
      "kat": "Creatures",
@@ -3666,7 +3666,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8381,
+     "n": 8392,
      "opis": "Humanoid"
     },
     {
@@ -3693,23 +3693,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5463
+     "n": 5465
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4379
+     "n": 4381
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2649,
+     "n": 2651,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 119
+     "n": 121
     },
     {
      "kat": "Dungeons and Raids",
@@ -3779,7 +3779,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 164
+     "n": 165
     },
     {
      "kat": "Skills",
@@ -3886,6 +3886,7 @@
      "Pamela's Doll",
      "The Great Ezra Grimm",
      "That's Asking A Lot",
+     "In Dreams",
      "Nathanos' Ruse",
      "Are We There, Yeti?",
      "Ramstein",
@@ -3934,7 +3935,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-10T12:08:01Z"
+   "azurirano": "2026-12-10T16:12:05Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4751,7 +4752,7 @@
    "azurirano": "2026-12-10T14:11:47Z"
   }
  },
- "provjereno": "2026-12-10T14:11:47Z",
+ "provjereno": "2026-12-10T16:12:05Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4799,7 +4800,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T11:14:32Z",
+    "zadnjiLogin": "2026-12-10T14:38:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -6468,6 +6469,11 @@
     "2026-12-10T12:08:01Z",
     57,
     104870
+   ],
+   [
+    "2026-12-10T16:12:05Z",
+    57,
+    107333
    ]
   ],
   "Venos Xx": [
