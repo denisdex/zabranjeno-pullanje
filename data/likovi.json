@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-10T10:07:46Z",
+ "azurirano": "2026-12-10T12:08:01Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -994,7 +994,7 @@
    "level": 58,
    "xp": 77868,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T23:59:47Z",
+   "zadnjiLogin": "2026-12-10T11:19:33Z",
    "izvor": "Blizzard API",
    "talenti": [
     11,
@@ -1652,7 +1652,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 77
+     "n": 79
     },
     {
      "kat": "Skills",
@@ -1732,7 +1732,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 201
+     "n": 202
     },
     {
      "kat": "Travel",
@@ -1781,7 +1781,6 @@
      "Grark Lorkrub",
      "Ribbly Screwspigot",
      "Lethtendris's Web",
-     "Deadwood Ritual Totem",
      "The Darkmoon Faire",
      "The Love Potion",
      "Commander Gor'shak",
@@ -1789,13 +1788,13 @@
      "Kibler's Exotic Pets",
      "En-Ay-Es-Tee-Why",
      "The Heart of the Mountain",
-     "Winterfall Ritual Totem",
      "The Flesh Does Not Lie",
      "Ley of the Land",
      "Get to the Roots of It",
      "Crystalline Elements",
      "Vek'zol",
      "Blackmaw Magic",
+     "An Earnest Proposition",
      "Unstable Magic"
     ],
     "zavrseno": 840
@@ -1812,7 +1811,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-10T00:08:21Z"
+   "azurirano": "2026-12-10T12:08:01Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -3152,9 +3151,9 @@
   },
   "Arsen Deadic": {
    "level": 57,
-   "xp": 100906,
+   "xp": 104870,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T01:48:23Z",
+   "zadnjiLogin": "2026-12-10T11:14:32Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -3221,7 +3220,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 111 to 116 Holy damage, 222 to 230 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 116 Holy damage, 221 to 233 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3418,7 +3417,7 @@
     "armor": 3566,
     "ap": 707,
     "spellPower": 101,
-    "crit": 10.83,
+    "crit": 10.87,
     "spellCrit": 11.5,
     "rangedCrit": 1.55,
     "dodge": 6.11,
@@ -3506,12 +3505,12 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 18
+     "n": 19
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 440
+     "n": 442
     },
     {
      "kat": "Consumables",
@@ -3646,17 +3645,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15395
+     "n": 15406
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13063
+     "n": 13074
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15202
+     "n": 15213
     },
     {
      "kat": "Creatures",
@@ -3666,7 +3665,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8370,
+     "n": 8381,
      "opis": "Humanoid"
     },
     {
@@ -3693,17 +3692,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5460
+     "n": 5463
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4376
+     "n": 4379
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2646,
+     "n": 2649,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -3779,7 +3778,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 163
+     "n": 164
     },
     {
      "kat": "Skills",
@@ -3839,7 +3838,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Mining skill",
-     "n": 225
+     "n": 226
     },
     {
      "kat": "Professions",
@@ -3886,7 +3885,6 @@
      "Pamela's Doll",
      "The Great Ezra Grimm",
      "That's Asking A Lot",
-     "In Dreams",
      "Nathanos' Ruse",
      "Are We There, Yeti?",
      "Ramstein",
@@ -3935,7 +3933,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-10T02:07:55Z"
+   "azurirano": "2026-12-10T12:08:01Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4221,26 +4219,6 @@
      "vrsta": "sekundarna"
     }
    ],
-   "statovi": {
-    "hp": 4067,
-    "resurs": 3019,
-    "resursIme": "Mana",
-    "str": 159,
-    "agi": 192,
-    "sta": 178,
-    "int": 137,
-    "spi": 120,
-    "armor": 1484,
-    "ap": 368,
-    "spellPower": 0,
-    "crit": 6.0,
-    "spellCrit": 9.09,
-    "rangedCrit": 6.0,
-    "dodge": 14.46,
-    "parry": 0.0,
-    "block": 0.0,
-    "dps": 85.7
-   },
    "reputacije": [
     {
      "ime": "Thunder Bluff",
@@ -4749,10 +4727,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-10T10:07:46Z"
+   "azurirano": "2026-12-10T12:08:01Z"
   }
  },
- "provjereno": "2026-12-10T10:07:46Z",
+ "provjereno": "2026-12-10T12:08:01Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4789,7 +4767,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T23:59:47Z",
+    "zadnjiLogin": "2026-12-10T11:19:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -4800,7 +4778,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T01:48:23Z",
+    "zadnjiLogin": "2026-12-10T11:14:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -4811,7 +4789,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T19:54:56Z",
+    "zadnjiLogin": "2026-12-10T12:02:38Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -6459,6 +6437,11 @@
     "2026-12-10T02:07:55Z",
     57,
     100906
+   ],
+   [
+    "2026-12-10T12:08:01Z",
+    57,
+    104870
    ]
   ],
   "Venos Xx": [
