@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-10T04:08:18Z",
+ "azurirano": "2026-12-10T10:07:46Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-09T21:55:42Z",
+   "zadnjiLogin": "2026-12-10T09:13:49Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -338,15 +338,15 @@
      "max": 12000
     },
     {
-     "ime": "Gadgetzan",
+     "ime": "Durotar Supply and Logistics",
      "status": "Honored",
-     "vrijednost": 580,
+     "vrijednost": 825,
      "max": 12000
     },
     {
-     "ime": "Booty Bay",
+     "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 262,
+     "vrijednost": 580,
      "max": 12000
     }
    ],
@@ -405,7 +405,7 @@
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Reputation",
@@ -825,12 +825,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 984
+     "n": 986
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 49.2
+     "n": 46.95238095238095
     },
     {
      "kat": "Quests",
@@ -910,12 +910,12 @@
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 209
+     "n": 213
     },
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 476
+     "n": 485
     },
     {
      "kat": "Travel",
@@ -972,7 +972,7 @@
      "Now We're Cooking",
      "Blackmaw Pouches"
     ],
-    "zavrseno": 1152
+    "zavrseno": 1159
    },
    "mountovi": [
     "Black Wolf",
@@ -988,7 +988,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-09T22:08:03Z"
+   "azurirano": "2026-12-10T10:07:46Z"
   },
   "Melee Kitic": {
    "level": 58,
@@ -3941,7 +3941,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T00:14:52Z",
+   "zadnjiLogin": "2026-12-10T09:59:56Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4568,7 +4568,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 986
+     "n": 987
     },
     {
      "kat": "Quests",
@@ -4749,10 +4749,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-10T02:07:55Z"
+   "azurirano": "2026-12-10T10:07:46Z"
   }
  },
- "provjereno": "2026-12-10T08:07:27Z",
+ "provjereno": "2026-12-10T10:07:46Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4767,7 +4767,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-09T21:55:42Z",
+    "zadnjiLogin": "2026-12-10T09:13:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4822,7 +4822,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T00:14:52Z",
+    "zadnjiLogin": "2026-12-10T09:59:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
