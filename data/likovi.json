@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-10T12:08:01Z",
+ "azurirano": "2026-12-10T14:11:47Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -992,9 +992,9 @@
   },
   "Melee Kitic": {
    "level": 58,
-   "xp": 77868,
+   "xp": 78518,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T11:19:33Z",
+   "zadnjiLogin": "2026-12-10T13:06:30Z",
    "izvor": "Blizzard API",
    "talenti": [
     11,
@@ -1394,7 +1394,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 24
     },
     {
      "kat": "Gear",
@@ -1642,12 +1642,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 763
+     "n": 764
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 84.77777777777777
+     "n": 84.88888888888889
     },
     {
      "kat": "Quests",
@@ -1732,7 +1732,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 202
+     "n": 204
     },
     {
      "kat": "Travel",
@@ -1781,7 +1781,6 @@
      "Grark Lorkrub",
      "Ribbly Screwspigot",
      "Lethtendris's Web",
-     "The Darkmoon Faire",
      "The Love Potion",
      "Commander Gor'shak",
      "Warlord's Command",
@@ -1797,7 +1796,7 @@
      "An Earnest Proposition",
      "Unstable Magic"
     ],
-    "zavrseno": 840
+    "zavrseno": 841
    },
    "mountovi": [
     "Brown Wolf"
@@ -1811,7 +1810,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-10T12:08:01Z"
+   "azurirano": "2026-12-10T14:11:47Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -2321,7 +2320,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T02:47:36Z",
+   "zadnjiLogin": "2026-12-10T13:47:57Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2562,14 +2561,16 @@
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "enchant": "Instant Poison VI (232 |4Charge:Charges;)"
     },
     {
      "slot": "Off Hand",
      "ime": "Dustwallow Dirk",
      "kvaliteta": "rare",
      "wowhead": 279474,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
+     "enchant": "Instant Poison VI (238 |4Charge:Charges;)"
     },
     {
      "slot": "Ranged",
@@ -2861,17 +2862,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 17589
+     "n": 17600
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13700
+     "n": 13711
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 17353
+     "n": 17364
     },
     {
      "kat": "Creatures",
@@ -2881,7 +2882,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9458,
+     "n": 9469,
      "opis": "Humanoid"
     },
     {
@@ -2908,23 +2909,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8934
+     "n": 8937
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6121
+     "n": 6124
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3731,
+     "n": 3734,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 74
+     "n": 76
     },
     {
      "kat": "Dungeons and Raids",
@@ -2974,12 +2975,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 947
+     "n": 948
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 33.82142857142857
+     "n": 32.689655172413794
     },
     {
      "kat": "Quests",
@@ -3059,7 +3060,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 296
+     "n": 297
     },
     {
      "kat": "Travel",
@@ -3100,6 +3101,7 @@
      "The Pack Mistress",
      "Mother's Milk",
      "Praise",
+     "Shards of the Felvine",
      "Plagued Hatchlings",
      "Dark Iron Legacy",
      "The Great Ezra Grimm",
@@ -3110,7 +3112,6 @@
      "The Darkstone Tablet",
      "Lethtendris's Web",
      "Toxic Horrors",
-     "A Reliquary of Purity",
      "Commander Gor'shak",
      "Warlord's Command",
      "Kibler's Exotic Pets",
@@ -3128,7 +3129,7 @@
      "Blackmaw Magic",
      "Swift as the Wind"
     ],
-    "zavrseno": 1043
+    "zavrseno": 1044
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3147,7 +3148,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-10T04:08:18Z"
+   "azurirano": "2026-12-10T14:11:47Z"
   },
   "Arsen Deadic": {
    "level": 57,
@@ -4219,6 +4220,26 @@
      "vrsta": "sekundarna"
     }
    ],
+   "statovi": {
+    "hp": 4067,
+    "resurs": 3019,
+    "resursIme": "Mana",
+    "str": 159,
+    "agi": 192,
+    "sta": 178,
+    "int": 137,
+    "spi": 120,
+    "armor": 1484,
+    "ap": 368,
+    "spellPower": 0,
+    "crit": 6.0,
+    "spellCrit": 9.09,
+    "rangedCrit": 6.0,
+    "dodge": 14.46,
+    "parry": 0.0,
+    "block": 0.0,
+    "dps": 85.7
+   },
    "reputacije": [
     {
      "ime": "Thunder Bluff",
@@ -4727,10 +4748,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-10T12:08:01Z"
+   "azurirano": "2026-12-10T14:11:47Z"
   }
  },
- "provjereno": "2026-12-10T12:08:01Z",
+ "provjereno": "2026-12-10T14:11:47Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4756,7 +4777,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T02:47:36Z",
+    "zadnjiLogin": "2026-12-10T13:47:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4767,7 +4788,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T11:19:33Z",
+    "zadnjiLogin": "2026-12-10T13:06:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5661,6 +5682,11 @@
     "2026-12-10T00:08:21Z",
     58,
     77868
+   ],
+   [
+    "2026-12-10T14:11:47Z",
+    58,
+    78518
    ]
   ],
   "Janica Frostelich": [
