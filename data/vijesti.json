@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-10T20:11:56Z",
+ "azurirano": "2026-12-11T00:11:20Z",
  "stavke": [
+  {
+   "datum": "2026-12-10T23:20:04Z",
+   "naslov": "WoW Forever Raid Adjustments – December 10",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+   "izvor": "Blizzard",
+   "sazetak": "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing…",
+   "oznake": [
+    "Raid"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-10T19:08:37Z",
    "naslov": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
@@ -82,18 +93,6 @@
    "izvor": "Blizzard",
    "sazetak": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are now available. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair. View Full Article",
    "oznake": [
-    "Raid"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-03T18:02:05Z",
-   "naslov": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
-   "link": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
-   "izvor": "Blizzard",
-   "sazetak": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast",
-   "oznake": [
-    "Podcast",
     "Raid"
    ],
    "vrsta": "vijest"
