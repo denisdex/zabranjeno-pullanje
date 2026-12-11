@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-11T08:12:46Z",
+ "azurirano": "2026-12-11T12:12:02Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T03:24:36Z",
+   "zadnjiLogin": "2026-12-11T10:20:47Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -824,12 +824,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 994
+     "n": 997
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 45.18181818181818
+     "n": 45.31818181818182
     },
     {
      "kat": "Quests",
@@ -988,7 +988,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-11T04:12:48Z"
+   "azurirano": "2026-12-11T12:12:02Z"
   },
   "Melee Kitic": {
    "level": 59,
@@ -3173,7 +3173,7 @@
    "level": 58,
    "xp": 84267,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T03:10:39Z",
+   "zadnjiLogin": "2026-12-11T10:54:12Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -3414,7 +3414,7 @@
     },
     {
      "name": "Blacksmithing",
-     "skill": 245,
+     "skill": 273,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -3567,7 +3567,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 24
     },
     {
      "kat": "Gear",
@@ -3805,7 +3805,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 691
+     "n": 693
     },
     {
      "kat": "Quests",
@@ -3870,7 +3870,7 @@
     {
      "kat": "Professions",
      "ime": "Blacksmithing Plans learned",
-     "n": 90
+     "n": 92
     },
     {
      "kat": "Professions",
@@ -3885,7 +3885,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 249
+     "n": 251
     },
     {
      "kat": "Travel",
@@ -3952,7 +3952,7 @@
      "Halt the Hail",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 766
+    "zavrseno": 768
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3972,13 +3972,13 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-11T04:12:48Z"
+   "azurirano": "2026-12-11T12:12:02Z"
   },
   "Venos Xx": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T03:02:36Z",
+   "zadnjiLogin": "2026-12-11T12:01:18Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4610,7 +4610,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 992
+     "n": 993
     },
     {
      "kat": "Quests",
@@ -4792,10 +4792,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-11T04:12:48Z"
+   "azurirano": "2026-12-11T12:12:02Z"
   }
  },
- "provjereno": "2026-12-11T10:12:29Z",
+ "provjereno": "2026-12-11T12:12:02Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4810,7 +4810,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T03:24:36Z",
+    "zadnjiLogin": "2026-12-11T10:20:47Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4843,7 +4843,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T03:10:39Z",
+    "zadnjiLogin": "2026-12-11T10:54:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -4865,7 +4865,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T03:02:36Z",
+    "zadnjiLogin": "2026-12-11T12:01:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
