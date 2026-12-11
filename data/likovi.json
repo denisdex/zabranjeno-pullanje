@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-11T04:12:48Z",
+ "azurirano": "2026-12-11T08:12:46Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -992,9 +992,9 @@
   },
   "Melee Kitic": {
    "level": 59,
-   "xp": 29733,
+   "xp": 55922,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T20:49:51Z",
+   "zadnjiLogin": "2026-12-11T07:59:02Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -1285,7 +1285,7 @@
     "int": 27,
     "spi": 64,
     "armor": 3309,
-    "ap": 717,
+    "ap": 745,
     "spellPower": 0,
     "crit": 14.72,
     "spellCrit": 4.0,
@@ -1293,7 +1293,7 @@
     "dodge": 5.84,
     "parry": 6.92,
     "block": 4.92,
-    "dps": 88.3
+    "dps": 90.3
    },
    "reputacije": [
     {
@@ -1525,17 +1525,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 14977
+     "n": 14978
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 11962
+     "n": 11963
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 14766
+     "n": 14767
     },
     {
      "kat": "Creatures",
@@ -1572,23 +1572,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7442
+     "n": 7443
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5046
+     "n": 5047
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2769,
+     "n": 2770,
      "opis": "Kalimdor"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 129
+     "n": 130
     },
     {
      "kat": "Dungeons and Raids",
@@ -1613,7 +1613,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "World",
@@ -1648,12 +1648,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 775
+     "n": 779
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 77.5
+     "n": 77.9
     },
     {
      "kat": "Quests",
@@ -1738,7 +1738,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 211
+     "n": 212
     },
     {
      "kat": "Travel",
@@ -1754,7 +1754,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 96
+     "n": 97
     },
     {
      "kat": "Social",
@@ -1775,6 +1775,7 @@
      "Mother's Milk",
      "Shy-Rotam",
      "Demon Hunter's Hunter",
+     "Farsight Guided",
      "Elven Legends",
      "Grain of Memory",
      "Zaeldarr the Outcast",
@@ -1792,17 +1793,24 @@
      "Commander Gor'shak",
      "Kibler's Exotic Pets",
      "The Heart of the Mountain",
+     "Notation, Notation, Notation",
+     "A Curious Question",
      "The Flesh Does Not Lie",
      "Defenders of Darrowshire",
      "Ley of the Land",
      "Get to the Roots of It",
      "Crystalline Elements",
+     "Violence Into Verdure",
+     "Leaves to Ligatures",
+     "Celastrus the Bitter",
      "Vek'zol",
+     "The Bounty of Nature",
+     "Rub Some Dirt In It",
+     "Woods Workshop",
      "Blackmaw Magic",
-     "An Earnest Proposition",
-     "Unstable Magic"
+     "An Earnest Proposition"
     ],
-    "zavrseno": 852
+    "zavrseno": 856
    },
    "mountovi": [
     "Brown Wolf"
@@ -1816,7 +1824,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-10T22:11:41Z"
+   "azurirano": "2026-12-11T08:12:46Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4787,7 +4795,7 @@
    "azurirano": "2026-12-11T04:12:48Z"
   }
  },
- "provjereno": "2026-12-11T06:12:33Z",
+ "provjereno": "2026-12-11T08:12:46Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4824,7 +4832,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T20:49:51Z",
+    "zadnjiLogin": "2026-12-11T07:59:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5728,6 +5736,11 @@
     "2026-12-10T22:11:41Z",
     59,
     29733
+   ],
+   [
+    "2026-12-11T08:12:46Z",
+    59,
+    55922
    ]
   ],
   "Janica Frostelich": [
