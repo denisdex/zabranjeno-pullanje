@@ -9,8 +9,20 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-11T04:12:48Z",
+ "azurirano": "2026-12-11T20:12:46Z",
  "stavke": [
+  {
+   "datum": "2026-12-11T18:19:48Z",
+   "naslov": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
+   "link": "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly",
+   "izvor": "Wowhead",
+   "sazetak": "Blizzard has released a recap of the biggest WoW news this week, which includes the WoW: Forever raids, a new WoW: Forever podcast, and details about Midnight Season 3 delves. Continue reading »",
+   "oznake": [
+    "Podcast",
+    "Raid"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-11T02:13:30Z",
    "naslov": "WoW: Forever Hotfixes - December 10, 2026",
@@ -287,17 +299,6 @@
    "izvor": "Wowhead",
    "sazetak": "Want to check out the world of WoW: Forever but haven't been able to get into the Beta yet? Check out Wowhead's new World Map tool! Continue reading »",
    "oznake": [],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-18T04:00:58Z",
-   "naslov": "Comment to Win Big with Wowhead's Forever Sweepstakes",
-   "link": "https://www.wowhead.com/news=382985/comment-to-win-big-with-wowheads-forever-sweepstakes",
-   "izvor": "Wowhead",
-   "sazetak": "World of Warcraft Forever's beta is here, and we're celebrating! We're giving away Warcraft Forever Collections, WoW: Forever Epic Packs, and Beta access in our latest sweepstakes. Continue reading »",
-   "oznake": [
-    "Event"
-   ],
    "vrsta": "vijest"
   }
  ]
