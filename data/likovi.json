@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-11T00:11:20Z",
+ "azurirano": "2026-12-11T04:12:48Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T09:13:49Z",
+   "zadnjiLogin": "2026-12-11T03:24:36Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -191,11 +191,10 @@
     },
     {
      "slot": "Hands",
-     "ime": "Fists of The Five Thunders",
+     "ime": "Gauntlets of The Five Thunders",
      "kvaliteta": "epic",
-     "wowhead": 227022,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "wowhead": 227006,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg"
     },
     {
      "slot": "Finger 1",
@@ -213,10 +212,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Jewel of the Guard Captain",
+     "ime": "Rune of the Guard Captain",
      "kvaliteta": "uncommon",
-     "wowhead": 270225,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg"
+     "wowhead": 19120,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -281,20 +280,20 @@
     }
    ],
    "statovi": {
-    "hp": 4600,
-    "resurs": 3535,
+    "hp": 4555,
+    "resurs": 3595,
     "resursIme": "Mana",
-    "str": 201,
+    "str": 192,
     "agi": 75,
-    "sta": 240,
-    "int": 153,
-    "spi": 128,
-    "armor": 2257,
+    "sta": 237,
+    "int": 157,
+    "spi": 137,
+    "armor": 2217,
     "ap": 767,
-    "spellPower": 79,
-    "crit": 18.01,
-    "spellCrit": 17.39,
-    "rangedCrit": 12.5,
+    "spellPower": 76,
+    "crit": 16.51,
+    "spellCrit": 15.95,
+    "rangedCrit": 11.0,
     "dodge": 5.51,
     "parry": 5.0,
     "block": 5.0,
@@ -310,31 +309,31 @@
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 2931,
+     "vrijednost": 3381,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 9043,
+     "vrijednost": 9156,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 7101,
+     "vrijednost": 7213,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 4918,
+     "vrijednost": 5031,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 1240,
+     "vrijednost": 1290,
      "max": 12000
     },
     {
@@ -346,7 +345,7 @@
     {
      "ime": "Gadgetzan",
      "status": "Honored",
-     "vrijednost": 580,
+     "vrijednost": 630,
      "max": 12000
     }
    ],
@@ -354,7 +353,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 223
+     "n": 227
     },
     {
      "kat": "Consumables",
@@ -370,12 +369,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 8
+     "n": 10
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 24
+     "n": 25
     },
     {
      "kat": "Consumables",
@@ -385,7 +384,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1075
+     "n": 1097
     },
     {
      "kat": "Consumables",
@@ -405,7 +404,7 @@
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 10
+     "n": 11
     },
     {
      "kat": "Reputation",
@@ -425,7 +424,7 @@
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 6
+     "n": 7
     },
     {
      "kat": "Gear",
@@ -505,12 +504,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 73
+     "n": 74
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Boss Kills",
@@ -541,11 +540,6 @@
      "kat": "Boss Kills",
      "ime": "Blazeroar Kills (Alcaz Prison)",
      "n": 2
-    },
-    {
-     "kat": "Boss Kills",
-     "ime": "Bazzalan kills (Ragefire Chasm)",
-     "n": 1
     },
     {
      "kat": "Boss Kills",
@@ -609,28 +603,33 @@
     },
     {
      "kat": "Boss Kills",
+     "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
      "ime": "Darkmaster Gandling kills (Scholomance)",
      "n": 2
     },
     {
      "kat": "Boss Kills",
      "ime": "Baron Rivendare kills (Stratholme)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 24239
+     "n": 24937
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 18164
+     "n": 18714
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 23115
+     "n": 23798
     },
     {
      "kat": "Creatures",
@@ -640,13 +639,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12477,
+     "n": 12730,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 258
+     "n": 273
     },
     {
      "kat": "Honorable Kills",
@@ -698,12 +697,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9727
+     "n": 9925
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6922
+     "n": 6934
     },
     {
      "kat": "Killing Blows",
@@ -740,7 +739,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 345
+     "n": 352
     },
     {
      "kat": "Battlegrounds",
@@ -770,17 +769,17 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 43
+     "n": 50
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 34
+     "n": 37
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 9
+     "n": 13
     },
     {
      "kat": "World",
@@ -800,17 +799,17 @@
     {
      "kat": "Resurrection",
      "ime": "Resurrected by priests",
-     "n": 2
-    },
-    {
-     "kat": "Resurrection",
-     "ime": "Rebirthed by druids",
      "n": 3
     },
     {
      "kat": "Resurrection",
+     "ime": "Rebirthed by druids",
+     "n": 4
+    },
+    {
+     "kat": "Resurrection",
      "ime": "Revived by druids",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Resurrection",
@@ -825,12 +824,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 986
+     "n": 994
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 46.95238095238095
+     "n": 45.18181818181818
     },
     {
      "kat": "Quests",
@@ -900,7 +899,7 @@
     {
      "kat": "Professions",
      "ime": "Alchemy Recipes learned",
-     "n": 52
+     "n": 54
     },
     {
      "kat": "Professions",
@@ -915,7 +914,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 485
+     "n": 495
     },
     {
      "kat": "Travel",
@@ -941,26 +940,27 @@
    "questovi": {
     "uLogu": [
      "Lost Thunderbrew Recipe",
+     "Urok Doomhowl",
      "Houses of the Holy",
-     "The Pack Mistress",
+     "Mother's Milk",
      "Twisted Tools",
      "A Revenge Now Bitter",
      "Elven Legends",
      "Anthion's Strange Request",
      "Hameya's Plea",
      "Plagued Hatchlings",
+     "For The Horde!",
+     "The Restless Souls",
      "A Taste of Flame",
      "The Great Ezra Grimm",
-     "Operative Bijou",
      "Capture a Mine",
      "Grark Lorkrub",
      "The Darkstone Tablet",
      "For Great Honor",
      "Lethtendris's Web",
-     "The Darkmoon Faire",
      "It's Dangerous to Go Alone",
      "The Love Potion",
-     "Warlord's Command",
+     "En-Ay-Es-Tee-Why",
      "The Heart of the Mountain",
      "Irondeep Supplies",
      "The Active Agent",
@@ -972,7 +972,7 @@
      "Now We're Cooking",
      "Blackmaw Pouches"
     ],
-    "zavrseno": 1159
+    "zavrseno": 1167
    },
    "mountovi": [
     "Black Wolf",
@@ -988,7 +988,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-10T10:07:46Z"
+   "azurirano": "2026-12-11T04:12:48Z"
   },
   "Melee Kitic": {
    "level": 59,
@@ -2326,7 +2326,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T13:47:57Z",
+   "zadnjiLogin": "2026-12-11T02:58:22Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2507,11 +2507,10 @@
     },
     {
      "slot": "Feet",
-     "ime": "Sandstalker Ankleguards",
+     "ime": "Pads of the Dread Wolf",
      "kvaliteta": "rare",
-     "wowhead": 12470,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132603.jpg",
-     "enchant": "Enchanted: Stamina +4 and Armor +32"
+     "wowhead": 13210,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg"
     },
     {
      "slot": "Wrist",
@@ -2567,16 +2566,14 @@
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "enchant": "Instant Poison VI (232 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Dustwallow Dirk",
      "kvaliteta": "rare",
      "wowhead": 279474,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
-     "enchant": "Instant Poison VI (238 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg"
     },
     {
      "slot": "Ranged",
@@ -2619,72 +2616,72 @@
     }
    ],
    "statovi": {
-    "hp": 3628,
+    "hp": 3778,
     "resurs": 110,
     "resursIme": "Energy",
-    "str": 90,
-    "agi": 218,
-    "sta": 159,
+    "str": 84,
+    "agi": 201,
+    "sta": 169,
     "int": 33,
-    "spi": 58,
-    "armor": 1405,
-    "ap": 696,
+    "spi": 55,
+    "armor": 1360,
+    "ap": 713,
     "spellPower": 0,
-    "crit": 17.52,
+    "crit": 16.93,
     "spellCrit": 15.0,
     "rangedCrit": 10.0,
-    "dodge": 15.92,
-    "parry": 4.88,
+    "dodge": 14.79,
+    "parry": 4.92,
     "block": 0.0,
-    "dps": 84.9
+    "dps": 86.1
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 2967,
+     "vrijednost": 3155,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 7441,
+     "vrijednost": 7816,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4267,
+     "vrijednost": 4380,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 3763,
+     "vrijednost": 3876,
      "max": 12000
     },
     {
      "ime": "Ratchet",
      "status": "Friendly",
-     "vrijednost": 5017,
+     "vrijednost": 5067,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 4814,
+     "vrijednost": 4914,
      "max": 6000
     },
     {
      "ime": "Powderfuse",
      "status": "Friendly",
-     "vrijednost": 4428,
+     "vrijednost": 4478,
      "max": 6000
     },
     {
      "ime": "Everlook",
      "status": "Friendly",
-     "vrijednost": 3523,
+     "vrijednost": 3573,
      "max": 6000
     }
    ],
@@ -2708,7 +2705,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 92
+     "n": 96
     },
     {
      "kat": "Consumables",
@@ -2723,7 +2720,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 189
+     "n": 190
     },
     {
      "kat": "Reputation",
@@ -2751,6 +2748,11 @@
      "n": 3
     },
     {
+     "kat": "Gear",
+     "ime": "Vanity pets owned",
+     "n": 1
+    },
+    {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
      "n": 3
@@ -2768,12 +2770,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 53
+     "n": 54
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 3
+     "n": 5
     },
     {
      "kat": "Boss Kills",
@@ -2799,11 +2801,6 @@
      "kat": "Boss Kills",
      "ime": "Blazeroar Kills (Alcaz Prison)",
      "n": 5
-    },
-    {
-     "kat": "Boss Kills",
-     "ime": "Bazzalan kills (Ragefire Chasm)",
-     "n": 1
     },
     {
      "kat": "Boss Kills",
@@ -2866,19 +2863,29 @@
      "n": 1
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Baron Rivendare kills (Stratholme)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 17600
+     "n": 18286
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13711
+     "n": 14258
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 17364
+     "n": 18035
     },
     {
      "kat": "Creatures",
@@ -2888,13 +2895,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9469,
+     "n": 9711,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 225
+     "n": 240
     },
     {
      "kat": "Honorable Kills",
@@ -2915,38 +2922,38 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8937
+     "n": 9140
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6124
+     "n": 6125
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3734,
+     "n": 3735,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 76
+     "n": 80
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 25
+     "n": 29
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 19
+     "n": 20
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 6
+     "n": 9
     },
     {
      "kat": "World",
@@ -2956,7 +2963,7 @@
     {
      "kat": "Resurrection",
      "ime": "Resurrected by priests",
-     "n": 1
+     "n": 3
     },
     {
      "kat": "Resurrection",
@@ -2981,17 +2988,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 948
+     "n": 960
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 32.689655172413794
+     "n": 33.10344827586207
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 76
+     "n": 78
     },
     {
      "kat": "Skills",
@@ -3066,7 +3073,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 297
+     "n": 303
     },
     {
      "kat": "Travel",
@@ -3087,7 +3094,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 61
+     "n": 62
     },
     {
      "kat": "Social",
@@ -3103,39 +3110,36 @@
    "questovi": {
     "uLogu": [
      "Lost Thunderbrew Recipe",
-     "Houses of the Holy",
-     "The Pack Mistress",
+     "Urok Doomhowl",
      "Mother's Milk",
-     "Praise",
      "Shards of the Felvine",
      "Plagued Hatchlings",
      "Dark Iron Legacy",
+     "Eitrigg's Wisdom",
      "The Great Ezra Grimm",
-     "Operative Bijou",
      "Operation: Death to Angerforge",
-     "Ramstein",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
      "Lethtendris's Web",
      "Toxic Horrors",
      "Commander Gor'shak",
-     "Warlord's Command",
      "Kibler's Exotic Pets",
-     "En-Ay-Es-Tee-Why",
      "The Heart of the Mountain",
+     "Soldier's Solace",
      "Winterfall Ritual Totem",
-     "The Flesh Does Not Lie",
+     "The Active Agent",
      "An Earnest Proposition",
-     "A Cousin Abroad",
      "Barkskin Beginnings",
      "Crystalline Elements",
      "Essence of Seeping Slimes",
      "The Dark Crystal",
+     "In Demand - Blackrock Legal Records",
      "Paying Back the Pact",
      "Blackmaw Magic",
+     "Show Me the Money!",
      "Swift as the Wind"
     ],
-    "zavrseno": 1044
+    "zavrseno": 1057
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3146,6 +3150,7 @@
     "Mini Diablo",
     "Pachimari",
     "Panda Cub",
+    "Smolderweb Hatchling",
     "Zergling"
    ],
    "pvp": {
@@ -3154,56 +3159,104 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-10T14:11:47Z"
+   "azurirano": "2026-12-11T04:12:48Z"
   },
   "Arsen Deadic": {
-   "level": 57,
-   "xp": 107333,
+   "level": 58,
+   "xp": 84267,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T14:38:18Z",
+   "zadnjiLogin": "2026-12-11T03:10:39Z",
    "izvor": "Blizzard API",
    "talenti": [
-    12,
-    5,
-    31
+    0,
+    35,
+    14
    ],
-   "specka": "Retribution",
+   "specka": "Protection",
    "talentiPopis": [
     {
-     "ime": "Divine Strength",
-     "rang": 5,
-     "stablo": "Holy",
-     "opis": "Increases your Strength by 10%."
-    },
-    {
-     "ime": "Reverence",
-     "rang": 2,
-     "stablo": "Holy",
-     "opis": "Allows 30% of your Mana regeneration to continue while casting."
-    },
-    {
-     "ime": "Improved Seals",
-     "rang": 5,
-     "stablo": "Holy",
-     "opis": "Increases the damage done by your Seals and Judgements by 15%."
-    },
-    {
-     "ime": "Divine Intellect",
+     "ime": "Redoubt",
      "rang": 5,
      "stablo": "Protection",
-     "opis": "Increases your total Intellect by 10%."
+     "opis": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 30%.  Lasts 10 sec or 5 blocks."
+    },
+    {
+     "ime": "Precision",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Improves your chance to hit by 3%."
+    },
+    {
+     "ime": "Sacred Duty",
+     "rang": 2,
+     "stablo": "Protection",
+     "opis": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec."
+    },
+    {
+     "ime": "Templar's Bulwark",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 50 sec. Cannot be cast while Forbearance is active."
+    },
+    {
+     "ime": "Shield Specialization",
+     "rang": 2,
+     "stablo": "Protection",
+     "opis": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec."
+    },
+    {
+     "ime": "Toughness",
+     "rang": 5,
+     "stablo": "Protection",
+     "opis": "Increases your armor value from items by 10%."
+    },
+    {
+     "ime": "Swift Judgement",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability."
+    },
+    {
+     "ime": "Improved Righteous Fury",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "While Righteous Fury is active, all damage taken is reduced by 12%."
+    },
+    {
+     "ime": "Anticipation",
+     "rang": 5,
+     "stablo": "Protection",
+     "opis": "Increases your Defense Skill by 20."
+    },
+    {
+     "ime": "Holy Shield",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Increases chance to block by 30% for 10 sec, and deals 69 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+    },
+    {
+     "ime": "Reckoning",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Gives you a 24% chance after Blocking and a 60% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec."
+    },
+    {
+     "ime": "Iron Creed",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 6% for 6 sec."
+    },
+    {
+     "ime": "Shieldsworn",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec."
     },
     {
      "ime": "Deflection",
      "rang": 5,
      "stablo": "Retribution",
      "opis": "Increases your Parry chance by 5%."
-    },
-    {
-     "ime": "Benediction",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Reduces the Mana cost of all instant cast spells and abilities by 2%."
     },
     {
      "ime": "Improved Judgement",
@@ -3224,52 +3277,10 @@
      "opis": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal."
     },
     {
-     "ime": "Seal of Command",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 115 Holy damage, 221 to 231 if the target is stunned or incapacitated."
-    },
-    {
      "ime": "Pursuit of Justice",
-     "rang": 2,
-     "stablo": "Retribution",
-     "opis": "Increases movement speed and mounted movement speed by 15%.  This does not stack with other movement speed increasing effects."
-    },
-    {
-     "ime": "Sacred Arbiter",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target."
-    },
-    {
-     "ime": "Two-Handed Weapon Specialization",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Increases the Physical and Holy damage you deal by 6%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped."
-    },
-    {
-     "ime": "Repentance",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids."
-    },
-    {
-     "ime": "Vengeance",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times."
-    },
-    {
-     "ime": "Champion of the Light",
-     "rang": 5,
-     "stablo": "Retribution",
-     "opis": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec."
-    },
-    {
-     "ime": "Unsealed Wrath",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack."
+     "opis": "Increases movement speed and mounted movement speed by 8%.  This does not stack with other movement speed increasing effects."
     }
    ],
    "oprema": [
@@ -3289,17 +3300,17 @@
     },
     {
      "slot": "Shoulder",
-     "ime": "Krol'dok Warplate Pauldrons",
+     "ime": "Acid-etched Pauldrons",
      "kvaliteta": "rare",
-     "wowhead": 287014,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135053.jpg"
+     "wowhead": 13533,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg"
     },
     {
      "slot": "Chest",
-     "ime": "Krol'dok Warplate Chest",
+     "ime": "Plate of the Shaman King",
      "kvaliteta": "rare",
-     "wowhead": 275005,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132736.jpg"
+     "wowhead": 13168,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132748.jpg"
     },
     {
      "slot": "Waist",
@@ -3310,18 +3321,17 @@
     },
     {
      "slot": "Legs",
-     "ime": "Silvershell Leggings",
+     "ime": "Legplates of the Eternal Guardian",
      "kvaliteta": "rare",
-     "wowhead": 10633,
+     "wowhead": 11927,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
     },
     {
      "slot": "Feet",
-     "ime": "Worgbinder's Treads",
-     "kvaliteta": "rare",
-     "wowhead": 275003,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg",
-     "enchant": "Enchanted: Stamina +5 and Armor +40"
+     "ime": "Cragplate Greaves",
+     "kvaliteta": "uncommon",
+     "wowhead": 11919,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132589.jpg"
     },
     {
      "slot": "Wrist",
@@ -3339,24 +3349,24 @@
     },
     {
      "slot": "Finger 1",
+     "ime": "Royal Seal of Alexis",
+     "kvaliteta": "rare",
+     "wowhead": 18022,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133372.jpg"
+    },
+    {
+     "slot": "Finger 2",
      "ime": "Blood Ritual Ring",
      "kvaliteta": "rare",
      "wowhead": 274642,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
     },
     {
-     "slot": "Finger 2",
-     "ime": "Quicksilver Ring of the Bear",
-     "kvaliteta": "uncommon",
-     "wowhead": 11991,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
-    },
-    {
      "slot": "Trinket 1",
-     "ime": "Carrot on a Stick",
-     "kvaliteta": "uncommon",
-     "wowhead": 11122,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
+     "ime": "Heart of Wyrmthalak",
+     "kvaliteta": "rare",
+     "wowhead": 22321,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -3374,10 +3384,17 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Lavastone Hammer",
+     "ime": "Hammer of the Fallen Thane",
      "kvaliteta": "rare",
-     "wowhead": 22208,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg"
+     "wowhead": 227935,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133720.jpg"
+    },
+    {
+     "slot": "Off Hand",
+     "ime": "Rhombeard Protector",
+     "kvaliteta": "rare",
+     "wowhead": 13205,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg"
     }
    ],
    "profesije": [
@@ -3413,48 +3430,48 @@
     }
    ],
    "statovi": {
-    "hp": 4692,
-    "resurs": 2846,
+    "hp": 4539,
+    "resurs": 2903,
     "resursIme": "Mana",
-    "str": 257,
-    "agi": 82,
-    "sta": 248,
-    "int": 112,
-    "spi": 100,
-    "armor": 3566,
-    "ap": 707,
-    "spellPower": 101,
-    "crit": 10.87,
-    "spellCrit": 11.5,
-    "rangedCrit": 1.55,
-    "dodge": 6.11,
-    "parry": 11.0,
-    "block": 6.0,
-    "dps": 106.2
+    "str": 198,
+    "agi": 83,
+    "sta": 235,
+    "int": 115,
+    "spi": 106,
+    "armor": 6536,
+    "ap": 564,
+    "spellPower": 119,
+    "crit": 10.61,
+    "spellCrit": 11.48,
+    "rangedCrit": 1.29,
+    "dodge": 7.21,
+    "parry": 12.16,
+    "block": 9.16,
+    "dps": 66.0
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 1288,
+     "vrijednost": 1413,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5426,
+     "vrijednost": 5551,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 1992,
+     "vrijednost": 2042,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 1862,
+     "vrijednost": 1912,
      "max": 12000
     },
     {
@@ -3486,7 +3503,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 230
+     "n": 235
     },
     {
      "kat": "Consumables",
@@ -3502,27 +3519,27 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 50
+     "n": 51
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 38
+     "n": 47
     },
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 19
+     "n": 21
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 443
+     "n": 483
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 170
+     "n": 176
     },
     {
      "kat": "Reputation",
@@ -3562,12 +3579,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 40
+     "n": 41
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Boss Kills",
@@ -3593,11 +3610,6 @@
      "kat": "Boss Kills",
      "ime": "Blazeroar Kills (Alcaz Prison)",
      "n": 5
-    },
-    {
-     "kat": "Boss Kills",
-     "ime": "Bazzalan kills (Ragefire Chasm)",
-     "n": 1
     },
     {
      "kat": "Boss Kills",
@@ -3650,19 +3662,29 @@
      "n": 1
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
+     "n": 1
+    },
+    {
+     "kat": "Boss Kills",
+     "ime": "Baron Rivendare kills (Stratholme)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15417
+     "n": 16099
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13085
+     "n": 13630
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15224
+     "n": 15891
     },
     {
      "kat": "Creatures",
@@ -3672,13 +3694,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8392,
+     "n": 8634,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 188
+     "n": 203
     },
     {
      "kat": "Honorable Kills",
@@ -3699,38 +3721,38 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5465
+     "n": 5620
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4381
+     "n": 4382
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2651,
+     "n": 2652,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 121
+     "n": 126
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 46
+     "n": 50
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 41
+     "n": 43
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 5
+     "n": 7
     },
     {
      "kat": "World",
@@ -3755,7 +3777,7 @@
     {
      "kat": "Resurrection",
      "ime": "Rebirthed by druids",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Resurrection",
@@ -3775,7 +3797,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 683
+     "n": 691
     },
     {
      "kat": "Quests",
@@ -3785,7 +3807,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 165
+     "n": 166
     },
     {
      "kat": "Skills",
@@ -3855,7 +3877,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 246
+     "n": 249
     },
     {
      "kat": "Travel",
@@ -3871,7 +3893,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 36
+     "n": 39
     },
     {
      "kat": "Social",
@@ -3887,26 +3909,28 @@
    "questovi": {
     "uLogu": [
      "Lost Thunderbrew Recipe",
-     "Houses of the Holy",
+     "Urok Doomhowl",
+     "Mother's Milk",
      "Craftsman's Writ: Ornate Spyglass",
+     "Plagued Hatchlings",
      "Pamela's Doll",
      "The Great Ezra Grimm",
      "That's Asking A Lot",
      "In Dreams",
      "Nathanos' Ruse",
      "Are We There, Yeti?",
-     "Ramstein",
      "Ribbly Screwspigot",
      "The Love Potion",
      "Commander Gor'shak",
+     "Kibler's Exotic Pets",
      "Past Wing and Claw",
      "The Heart of the Mountain",
      "Notation, Notation, Notation",
      "Winterfall Ritual Totem",
      "Taste of Ash",
-     "The Flesh Does Not Lie",
      "Seeds for a New Season",
      "Hope for Hatchlings",
+     "The Active Agent",
      "Leaves to Ligatures",
      "Celastrus the Bitter",
      "Feathers in Flight",
@@ -3918,10 +3942,9 @@
      "Stemming the Demon Tide",
      "Blight No More",
      "Halt the Hail",
-     "A Wee Bit O' Necromancy",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 758
+    "zavrseno": 766
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3941,13 +3964,13 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-10T16:12:05Z"
+   "azurirano": "2026-12-11T04:12:48Z"
   },
   "Venos Xx": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-10T09:59:56Z",
+   "zadnjiLogin": "2026-12-11T03:02:36Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4242,7 +4265,7 @@
     "crit": 6.0,
     "spellCrit": 9.09,
     "rangedCrit": 6.0,
-    "dodge": 14.46,
+    "dodge": 14.5,
     "parry": 0.0,
     "block": 0.0,
     "dps": 85.7
@@ -4301,7 +4324,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 118
+     "n": 120
     },
     {
      "kat": "Consumables",
@@ -4317,7 +4340,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 91
+     "n": 92
     },
     {
      "kat": "Consumables",
@@ -4332,12 +4355,12 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 628
+     "n": 639
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 298
+     "n": 305
     },
     {
      "kat": "Reputation",
@@ -4392,12 +4415,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 40
+     "n": 43
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Boss Kills",
@@ -4467,7 +4490,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -4475,19 +4498,24 @@
      "n": 2
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Baron Rivendare kills (Stratholme)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15128
+     "n": 15808
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 12152
+     "n": 12694
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 14882
+     "n": 15547
     },
     {
      "kat": "Creatures",
@@ -4497,18 +4525,18 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 7907,
+     "n": 8147,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 246
+     "n": 261
     },
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6934
+     "n": 7064
     },
     {
      "kat": "Killing Blows",
@@ -4524,22 +4552,22 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 144
+     "n": 147
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 33
+     "n": 36
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 28
+     "n": 29
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 5
+     "n": 7
     },
     {
      "kat": "World",
@@ -4574,7 +4602,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 987
+     "n": 992
     },
     {
      "kat": "Quests",
@@ -4659,7 +4687,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 340
+     "n": 343
     },
     {
      "kat": "Travel",
@@ -4680,7 +4708,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 98
+     "n": 99
     },
     {
      "kat": "Social",
@@ -4700,7 +4728,6 @@
    ],
    "questovi": {
     "uLogu": [
-     "The Final Tablets",
      "The Rise of the Machines",
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
@@ -4709,18 +4736,20 @@
      "Dreadmaul Rock",
      "Ravasaur Provisions",
      "Elven Legends",
-     "Dead Man's Plea",
      "The Temple of Atal'Hakkar",
+     "Anthion's Strange Request",
      "Barov Family Fortune",
      "The Ranger Lord's Behest",
      "Secret Communication",
      "Shards of the Felvine",
+     "Plagued Hatchlings",
      "The Swamp Talker",
      "The Restless Souls",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
      "Blood of the Black Dragon Champion",
      "Noggle's Last Hope",
+     "The Hand of Rastakhan",
      "Ribbly Screwspigot",
      "Lethtendris's Web",
      "The Videre Elixir",
@@ -4732,14 +4761,14 @@
      "The Heart of the Mountain",
      "Proving Grounds",
      "Winterfall Ritual Totem",
-     "The Flesh Does Not Lie",
+     "The Active Agent",
      "Villains of Darrowshire",
      "Kitchen Assistance",
      "Barkskin Beginnings",
      "In Demand - Blackrock Legal Records",
      "Blackmaw Magic"
     ],
-    "zavrseno": 1133
+    "zavrseno": 1139
    },
    "mountovi": [
     "White Kodo"
@@ -4755,10 +4784,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-10T14:11:47Z"
+   "azurirano": "2026-12-11T04:12:48Z"
   }
  },
- "provjereno": "2026-12-11T02:10:54Z",
+ "provjereno": "2026-12-11T04:12:48Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4773,7 +4802,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T09:13:49Z",
+    "zadnjiLogin": "2026-12-11T03:24:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4784,7 +4813,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T13:47:57Z",
+    "zadnjiLogin": "2026-12-11T02:58:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4800,13 +4829,13 @@
    },
    {
     "ime": "Arsen Deadic",
-    "level": 57,
+    "level": 58,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T14:38:18Z",
+    "zadnjiLogin": "2026-12-11T03:10:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -4828,7 +4857,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T09:59:56Z",
+    "zadnjiLogin": "2026-12-11T03:02:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -6485,6 +6514,11 @@
     "2026-12-10T16:12:05Z",
     57,
     107333
+   ],
+   [
+    "2026-12-11T04:12:48Z",
+    58,
+    84267
    ]
   ],
   "Venos Xx": [

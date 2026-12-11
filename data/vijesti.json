@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-11T00:11:20Z",
+ "azurirano": "2026-12-11T04:12:48Z",
  "stavke": [
+  {
+   "datum": "2026-12-11T02:13:30Z",
+   "naslov": "WoW: Forever Hotfixes - December 10, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040/23",
+   "izvor": "Blizzard",
+   "sazetak": "December 10, 2026 Classes Hunter Fixed an issue where Explosive Trap was not hitting consistently on targets. Fixed an issue where Explosive Trap was not able to be present on targets by multiple Hunters at the same time. Fixed an issue…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-10T23:20:04Z",
    "naslov": "WoW Forever Raid Adjustments – December 10",
@@ -32,17 +43,6 @@
     "Podcast"
    ],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-09T21:48:47Z",
-   "naslov": "WoW: Forever Hotfixes - December 9, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
-   "izvor": "Blizzard",
-   "sazetak": "December 9, 2026 Dungeons Stratholme Premium Grimm Tobacco should now consistently spawn Ezra Grimm. Grand Crusader Dathrohan should now always transform when his health reaches 40%. Items and Spells The Warchief’s Blessing, Might of…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-12-08T02:37:10Z",
@@ -297,17 +297,6 @@
    "sazetak": "World of Warcraft Forever's beta is here, and we're celebrating! We're giving away Warcraft Forever Collections, WoW: Forever Epic Packs, and Beta access in our latest sweepstakes. Continue reading »",
    "oznake": [
     "Event"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-17T17:41:56Z",
-   "naslov": "Download the Wowhead Client for WoW: Forever Beta",
-   "link": "https://www.wowhead.com/news=382927/download-the-wowhead-client-for-wow-forever-beta",
-   "izvor": "Wowhead",
-   "sazetak": "Forever Beta is here! Download the Wowhead Client to help build the database with everything you'll need to dig into Classic+. Continue reading »",
-   "oznake": [
-    "Beta"
    ],
    "vrsta": "vijest"
   }
