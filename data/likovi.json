@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-11T12:12:02Z",
+ "azurirano": "2026-12-11T14:12:21Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T10:20:47Z",
+   "zadnjiLogin": "2026-12-11T13:00:59Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -988,7 +988,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-11T12:12:02Z"
+   "azurirano": "2026-12-11T14:12:21Z"
   },
   "Melee Kitic": {
    "level": 59,
@@ -4795,7 +4795,7 @@
    "azurirano": "2026-12-11T12:12:02Z"
   }
  },
- "provjereno": "2026-12-11T12:12:02Z",
+ "provjereno": "2026-12-11T14:12:21Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4810,7 +4810,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T10:20:47Z",
+    "zadnjiLogin": "2026-12-11T13:00:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4887,7 +4887,7 @@
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-10T22:59:49Z",
+    "zadnjiLogin": "2026-12-11T14:12:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
