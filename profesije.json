@@ -174,7 +174,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 273,
+          "skill": 275,
           "phase": "stalno"
         }
       ],
@@ -2042,6 +2042,12 @@
       "character": "paladin",
       "profession": "Blacksmithing",
       "skill": 273
+    },
+    {
+      "date": "2026-12-11",
+      "character": "paladin",
+      "profession": "Blacksmithing",
+      "skill": 275
     }
   ],
   "flows": [
