@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-12T02:12:06Z",
+ "azurirano": "2026-12-12T06:12:05Z",
  "stavke": [
+  {
+   "datum": "2026-12-12T05:56:24Z",
+   "naslov": "WoW Forever Class Tuning Incoming - December 15",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
+   "izvor": "Blizzard",
+   "sazetak": "We’re working on shoring up Warrior performance, especially in PvP situations where several spells are underperforming. With scheduled weekly maintenance next week, we’ll make the following changes. Classes Warrior Arms Spearing Strike now…",
+   "oznake": [
+    "Klase"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-12T01:35:54Z",
    "naslov": "WoW Forever Raid Items Update Incoming",
