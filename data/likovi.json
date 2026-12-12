@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T12:10:40Z",
+ "azurirano": "2026-12-12T12:19:19Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3149,14 +3149,14 @@
    "azurirano": "2026-12-12T12:10:40Z"
   },
   "Arsen Deadic": {
-   "level": 59,
-   "xp": 85608,
+   "level": 60,
+   "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T01:51:01Z",
+   "zadnjiLogin": "2026-12-12T12:18:52Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
-    7,
+    8,
     31
    ],
    "specka": "Retribution",
@@ -3187,9 +3187,9 @@
     },
     {
      "ime": "Precision",
-     "rang": 2,
+     "rang": 3,
      "stablo": "Protection",
-     "opis": "Improves your chance to hit by 2%."
+     "opis": "Improves your chance to hit by 3%."
     },
     {
      "ime": "Deflection",
@@ -3225,7 +3225,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 117 to 123 Holy damage, 231 to 245 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 118 to 124 Holy damage, 241 to 252 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3308,16 +3308,16 @@
     },
     {
      "slot": "Legs",
-     "ime": "Legplates of the Eternal Guardian",
+     "ime": "Silvershell Leggings",
      "kvaliteta": "rare",
-     "wowhead": 11927,
+     "wowhead": 10633,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
     },
     {
      "slot": "Feet",
-     "ime": "Cragplate Greaves",
+     "ime": "Plaguecrusher Greaves",
      "kvaliteta": "uncommon",
-     "wowhead": 11919,
+     "wowhead": 276341,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132589.jpg"
     },
     {
@@ -3374,7 +3374,8 @@
      "ime": "Lavastone Hammer",
      "kvaliteta": "rare",
      "wowhead": 22208,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg",
+     "enchant": "Weighted +8"
     }
    ],
    "profesije": [
@@ -3410,24 +3411,24 @@
     }
    ],
    "statovi": {
-    "hp": 4747,
-    "resurs": 2915,
+    "hp": 4866,
+    "resurs": 2957,
     "resursIme": "Mana",
-    "str": 234,
-    "agi": 84,
-    "sta": 246,
-    "int": 114,
-    "spi": 101,
-    "armor": 3870,
-    "ap": 639,
-    "spellPower": 127,
-    "crit": 10.77,
-    "spellCrit": 11.44,
-    "rangedCrit": 1.09,
-    "dodge": 6.29,
-    "parry": 11.24,
-    "block": 8.24,
-    "dps": 101.1
+    "str": 259,
+    "agi": 85,
+    "sta": 251,
+    "int": 115,
+    "spi": 112,
+    "armor": 3678,
+    "ap": 692,
+    "spellPower": 137,
+    "crit": 10.68,
+    "spellCrit": 11.42,
+    "rangedCrit": 0.84,
+    "dodge": 5.48,
+    "parry": 10.48,
+    "block": 5.48,
+    "dps": 107.6
    },
    "reputacije": [
     {
@@ -3499,7 +3500,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 52
+     "n": 56
     },
     {
      "kat": "Consumables",
@@ -3509,17 +3510,17 @@
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 22
+     "n": 24
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 489
+     "n": 495
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 177
+     "n": 182
     },
     {
      "kat": "Reputation",
@@ -3654,17 +3655,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 16330
+     "n": 16459
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13830
+     "n": 13948
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 16105
+     "n": 16234
     },
     {
      "kat": "Creatures",
@@ -3674,7 +3675,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8731,
+     "n": 8791,
      "opis": "Humanoid"
     },
     {
@@ -3701,12 +3702,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5752
+     "n": 5828
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4514
+     "n": 4590
     },
     {
      "kat": "Killing Blows",
@@ -3717,7 +3718,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 126
+     "n": 127
     },
     {
      "kat": "Dungeons and Raids",
@@ -3777,7 +3778,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 729
+     "n": 749
     },
     {
      "kat": "Quests",
@@ -3857,7 +3858,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 257
+     "n": 260
     },
     {
      "kat": "Travel",
@@ -3873,7 +3874,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 39
+     "n": 40
     },
     {
      "kat": "Social",
@@ -3891,7 +3892,6 @@
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
      "Mother's Milk",
-     "Twisted Tools",
      "Aid from Moonglade",
      "Craftsman's Writ: Ornate Spyglass",
      "Plagued Hatchlings",
@@ -3906,18 +3906,19 @@
      "Kibler's Exotic Pets",
      "The Heart of the Mountain",
      "Winterfall Ritual Totem",
-     "Cult Closure",
      "The Active Agent",
+     "Summit Sentries",
      "Wake Memories",
-     "A Thorn in the Paw",
-     "Head Scratcher",
-     "Flags of Our Forebears",
-     "Siphoned Ephemeral Essence",
-     "Stemming the Demon Tide",
+     "Barkskin Beginnings",
+     "Cleansing Winds",
+     "Eyes of the Watchers",
+     "Mending Communications",
+     "A Worthy Endeavor",
+     "Windswept Wards",
      "Halt the Hail",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 808
+    "zavrseno": 828
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3937,7 +3938,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-12T02:12:07Z"
+   "azurirano": "2026-12-12T12:19:19Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4760,7 +4761,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T12:10:40Z",
+ "provjereno": "2026-12-12T12:19:19Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4790,6 +4791,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
+    "ime": "Arsen Deadic",
+    "level": 60,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "arsen-deadic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T12:18:52Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
+   },
+   {
     "ime": "Melee Kitic",
     "level": 60,
     "klasa": "Warrior",
@@ -4799,17 +4811,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-12T10:03:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
-   },
-   {
-    "ime": "Arsen Deadic",
-    "level": 59,
-    "klasa": "Paladin",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "arsen-deadic",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-12T01:51:01Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
     "ime": "Divlji Druid",
@@ -6517,6 +6518,11 @@
     "2026-12-12T02:12:07Z",
     59,
     85608
+   ],
+   [
+    "2026-12-12T12:19:19Z",
+    60,
+    0
    ]
   ],
   "Venos Xx": [
