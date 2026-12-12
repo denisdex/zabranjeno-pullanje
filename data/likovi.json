@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-11T22:13:03Z",
+ "azurirano": "2026-12-12T00:12:35Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4775,7 +4775,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-11T22:13:03Z",
+ "provjereno": "2026-12-12T00:12:35Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4850,24 +4850,24 @@
    },
    {
     "ime": "Jebothe Dan",
-    "level": 55,
+    "level": 56,
     "klasa": "Hunter",
     "rasa": "Troll",
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T18:51:52Z",
+    "zadnjiLogin": "2026-12-11T23:37:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
     "ime": "Mate Bullic",
-    "level": 40,
+    "level": 41,
     "klasa": "Shaman",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T14:12:42Z",
+    "zadnjiLogin": "2026-12-11T22:23:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
