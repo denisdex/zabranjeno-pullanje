@@ -9,8 +9,30 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-11T22:13:03Z",
+ "azurirano": "2026-12-12T02:12:06Z",
  "stavke": [
+  {
+   "datum": "2026-12-12T01:35:54Z",
+   "naslov": "WoW Forever Raid Items Update Incoming",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
+   "izvor": "Blizzard",
+   "sazetak": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements…",
+   "oznake": [
+    "Raid"
+   ],
+   "vrsta": "vijest"
+  },
+  {
+   "datum": "2026-12-12T01:07:21Z",
+   "naslov": "WoW: Forever Hotfixes - December 11, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
+   "izvor": "Blizzard",
+   "sazetak": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-11T18:19:48Z",
    "naslov": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
@@ -22,17 +44,6 @@
     "Raid"
    ],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-11T02:13:30Z",
-   "naslov": "WoW: Forever Hotfixes - December 10, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040/23",
-   "izvor": "Blizzard",
-   "sazetak": "December 10, 2026 Classes Hunter Fixed an issue where Explosive Trap was not hitting consistently on targets. Fixed an issue where Explosive Trap was not able to be present on targets by multiple Hunters at the same time. Fixed an issue…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-12-10T23:20:04Z",
@@ -82,17 +93,6 @@
    "link": "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
    "izvor": "Wowhead",
    "sazetak": "Blizzard has provided a recap of some of the biggest news for World of Warcraft over the last week, including the Patch 12.2 PTR, Talebound and the WoW: Forever podcast. Continue reading »",
-   "oznake": [
-    "Podcast"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-04T18:00:16Z",
-   "naslov": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
-   "link": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880/1",
-   "izvor": "Blizzard",
-   "sazetak": "Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore Talebound’s twisted tales, where danger lurks on every page, and more. Then tune in to the WoW: Forever Podcast as the developers…",
    "oznake": [
     "Podcast"
    ],

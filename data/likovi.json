@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T00:12:35Z",
+ "azurirano": "2026-12-12T02:12:07Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -991,13 +991,13 @@
    "azurirano": "2026-12-11T14:12:21Z"
   },
   "Melee Kitic": {
-   "level": 59,
-   "xp": 174634,
+   "level": 60,
+   "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T15:38:18Z",
+   "zadnjiLogin": "2026-12-12T01:00:55Z",
    "izvor": "Blizzard API",
    "talenti": [
-    12,
+    13,
     38,
     0
    ],
@@ -1035,9 +1035,9 @@
     },
     {
      "ime": "Deep Wounds",
-     "rang": 1,
+     "rang": 2,
      "stablo": "Arms",
-     "opis": "Your critical strikes cause your opponent to Bleed, dealing 20% of your melee weapon's average damage over 12 sec."
+     "opis": "Your critical strikes cause your opponent to Bleed, dealing 40% of your melee weapon's average damage over 12 sec."
     },
     {
      "ime": "Cruelty",
@@ -1276,48 +1276,48 @@
     }
    ],
    "statovi": {
-    "hp": 4369,
+    "hp": 4469,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 230,
-    "agi": 116,
-    "sta": 202,
+    "str": 232,
+    "agi": 117,
+    "sta": 204,
     "int": 27,
-    "spi": 64,
-    "armor": 3309,
-    "ap": 745,
+    "spi": 65,
+    "armor": 3311,
+    "ap": 724,
     "spellPower": 0,
-    "crit": 14.8,
+    "crit": 14.53,
     "spellCrit": 4.0,
     "rangedCrit": 4.0,
-    "dodge": 5.88,
-    "parry": 6.96,
-    "block": 4.96,
-    "dps": 90.3
+    "dodge": 5.61,
+    "parry": 6.76,
+    "block": 4.76,
+    "dps": 88.8
    },
    "reputacije": [
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 1527,
+     "vrijednost": 1627,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 8170,
+     "vrijednost": 8195,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 5975,
+     "vrijednost": 6000,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 4775,
+     "vrijednost": 4800,
      "max": 12000
     },
     {
@@ -1400,7 +1400,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 24
+     "n": 25
     },
     {
      "kat": "Gear",
@@ -1525,17 +1525,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15097
+     "n": 15098
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 12061
+     "n": 12062
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 14874
+     "n": 14875
     },
     {
      "kat": "Creatures",
@@ -1648,17 +1648,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 800
+     "n": 815
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 80
+     "n": 74.0909090909091
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 80
+     "n": 88
     },
     {
      "kat": "Skills",
@@ -1738,7 +1738,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 212
+     "n": 216
     },
     {
      "kat": "Travel",
@@ -1773,13 +1773,10 @@
      "Urok Doomhowl",
      "Houses of the Holy",
      "Mother's Milk",
-     "Demon Hunter's Hunter",
-     "Farsight Guided",
      "Elven Legends",
-     "Grain of Memory",
      "Zaeldarr the Outcast",
      "The Ranger Lord's Behest",
-     "Eitrigg's Wisdom",
+     "For The Horde!",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
      "Pusillin and the Elder Azj'Tordin",
@@ -1792,19 +1789,14 @@
      "Commander Gor'shak",
      "Kibler's Exotic Pets",
      "The Heart of the Mountain",
-     "The Experimental Method",
      "The Flesh Does Not Lie",
      "Defenders of Darrowshire",
-     "Ley of the Land",
      "Get to the Roots of It",
-     "Premiere Parts",
      "Crystalline Elements",
-     "Vek'zol",
-     "Amalgamated Marrow",
      "Blackmaw Magic",
      "An Earnest Proposition"
     ],
-    "zavrseno": 877
+    "zavrseno": 894
    },
    "mountovi": [
     "Brown Wolf"
@@ -1818,7 +1810,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-11T16:12:38Z"
+   "azurirano": "2026-12-12T02:12:07Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -2328,7 +2320,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T02:58:22Z",
+   "zadnjiLogin": "2026-12-12T00:33:33Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2630,7 +2622,7 @@
     "ap": 713,
     "spellPower": 0,
     "crit": 16.93,
-    "spellCrit": 15.0,
+    "spellCrit": 10.0,
     "rangedCrit": 10.0,
     "dodge": 14.79,
     "parry": 4.92,
@@ -2748,11 +2740,6 @@
      "kat": "Gear",
      "ime": "Mounts owned",
      "n": 3
-    },
-    {
-     "kat": "Gear",
-     "ime": "Vanity pets owned",
-     "n": 1
     },
     {
      "kat": "Player vs. Player",
@@ -2877,17 +2864,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18286
+     "n": 18337
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14258
+     "n": 14299
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18035
+     "n": 18080
     },
     {
      "kat": "Creatures",
@@ -2897,13 +2884,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9711,
+     "n": 9752,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 240
+     "n": 246
     },
     {
      "kat": "Honorable Kills",
@@ -2924,12 +2911,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9140
+     "n": 9147
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6125
+     "n": 6132
     },
     {
      "kat": "Killing Blows",
@@ -2995,7 +2982,7 @@
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 33.10344827586207
+     "n": 32
     },
     {
      "kat": "Quests",
@@ -3161,17 +3148,17 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-11T04:12:48Z"
+   "azurirano": "2026-12-12T02:12:07Z"
   },
   "Arsen Deadic": {
-   "level": 58,
-   "xp": 161036,
+   "level": 59,
+   "xp": 85608,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T15:08:27Z",
+   "zadnjiLogin": "2026-12-12T01:51:01Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
-    6,
+    7,
     31
    ],
    "specka": "Retribution",
@@ -3202,9 +3189,9 @@
     },
     {
      "ime": "Precision",
-     "rang": 1,
+     "rang": 2,
      "stablo": "Protection",
-     "opis": "Improves your chance to hit by 1%."
+     "opis": "Improves your chance to hit by 2%."
     },
     {
      "ime": "Deflection",
@@ -3240,7 +3227,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 117 to 122 Holy damage, 232 to 245 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 117 to 123 Holy damage, 231 to 245 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3425,24 +3412,24 @@
     }
    ],
    "statovi": {
-    "hp": 4674,
-    "resurs": 2873,
+    "hp": 4747,
+    "resurs": 2915,
     "resursIme": "Mana",
-    "str": 232,
-    "agi": 83,
-    "sta": 244,
-    "int": 113,
-    "spi": 99,
-    "armor": 3868,
-    "ap": 632,
-    "spellPower": 126,
-    "crit": 10.65,
+    "str": 234,
+    "agi": 84,
+    "sta": 246,
+    "int": 114,
+    "spi": 101,
+    "armor": 3870,
+    "ap": 639,
+    "spellPower": 127,
+    "crit": 10.77,
     "spellCrit": 11.44,
-    "rangedCrit": 1.29,
-    "dodge": 6.41,
-    "parry": 11.36,
-    "block": 8.36,
-    "dps": 100.5
+    "rangedCrit": 1.09,
+    "dodge": 6.29,
+    "parry": 11.24,
+    "block": 8.24,
+    "dps": 101.1
    },
    "reputacije": [
     {
@@ -3514,7 +3501,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 51
+     "n": 52
     },
     {
      "kat": "Consumables",
@@ -3529,7 +3516,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 487
+     "n": 489
     },
     {
      "kat": "Consumables",
@@ -3554,7 +3541,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 24
+     "n": 25
     },
     {
      "kat": "Gear",
@@ -3669,17 +3656,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 16152
+     "n": 16330
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13679
+     "n": 13830
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15944
+     "n": 16105
     },
     {
      "kat": "Creatures",
@@ -3689,13 +3676,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8634,
+     "n": 8731,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 203
+     "n": 220
     },
     {
      "kat": "Honorable Kills",
@@ -3716,12 +3703,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5668
+     "n": 5752
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4430
+     "n": 4514
     },
     {
      "kat": "Killing Blows",
@@ -3792,7 +3779,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 708
+     "n": 729
     },
     {
      "kat": "Quests",
@@ -3802,7 +3789,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 166
+     "n": 167
     },
     {
      "kat": "Skills",
@@ -3852,7 +3839,7 @@
     {
      "kat": "Professions",
      "ime": "Highest Blacksmithing skill",
-     "n": 273
+     "n": 275
     },
     {
      "kat": "Professions",
@@ -3872,7 +3859,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 255
+     "n": 257
     },
     {
      "kat": "Travel",
@@ -3906,6 +3893,7 @@
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
      "Mother's Milk",
+     "Twisted Tools",
      "Aid from Moonglade",
      "Craftsman's Writ: Ornate Spyglass",
      "Plagued Hatchlings",
@@ -3918,21 +3906,20 @@
      "The Love Potion",
      "Commander Gor'shak",
      "Kibler's Exotic Pets",
-     "Past Wing and Claw",
      "The Heart of the Mountain",
-     "Notation, Notation, Notation",
      "Winterfall Ritual Totem",
-     "Taste of Ash",
+     "Cult Closure",
      "The Active Agent",
-     "Feathers in Flight",
+     "Wake Memories",
+     "A Thorn in the Paw",
+     "Head Scratcher",
      "Flags of Our Forebears",
      "Siphoned Ephemeral Essence",
      "Stemming the Demon Tide",
-     "Blight No More",
      "Halt the Hail",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 783
+    "zavrseno": 808
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3952,7 +3939,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-11T16:12:38Z"
+   "azurirano": "2026-12-12T02:12:07Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4775,7 +4762,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T00:12:35Z",
+ "provjereno": "2026-12-12T02:12:07Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4801,29 +4788,29 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T02:58:22Z",
+    "zadnjiLogin": "2026-12-12T00:33:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
     "ime": "Melee Kitic",
-    "level": 59,
+    "level": 60,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T15:38:18Z",
+    "zadnjiLogin": "2026-12-12T01:00:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
     "ime": "Arsen Deadic",
-    "level": 58,
+    "level": 59,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T15:08:27Z",
+    "zadnjiLogin": "2026-12-12T01:51:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -5726,6 +5713,11 @@
     "2026-12-11T16:12:38Z",
     59,
     174634
+   ],
+   [
+    "2026-12-12T02:12:07Z",
+    60,
+    0
    ]
   ],
   "Janica Frostelich": [
@@ -6522,6 +6514,11 @@
     "2026-12-11T16:12:38Z",
     58,
     161036
+   ],
+   [
+    "2026-12-12T02:12:07Z",
+    59,
+    85608
    ]
   ],
   "Venos Xx": [
