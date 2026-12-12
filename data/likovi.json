@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T10:11:07Z",
+ "azurirano": "2026-12-12T12:10:40Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2320,7 +2320,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T00:33:33Z",
+   "zadnjiLogin": "2026-12-12T11:59:30Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2564,10 +2564,10 @@
     },
     {
      "slot": "Off Hand",
-     "ime": "Dustwallow Dirk",
+     "ime": "Venomspitter",
      "kvaliteta": "rare",
-     "wowhead": 279474,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg"
+     "wowhead": 13183,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135472.jpg"
     },
     {
      "slot": "Ranged",
@@ -2610,48 +2610,48 @@
     }
    ],
    "statovi": {
-    "hp": 3778,
+    "hp": 3628,
     "resurs": 110,
     "resursIme": "Energy",
     "str": 84,
-    "agi": 201,
-    "sta": 169,
+    "agi": 195,
+    "sta": 159,
     "int": 33,
     "spi": 55,
-    "armor": 1360,
-    "ap": 713,
+    "armor": 1348,
+    "ap": 679,
     "spellPower": 0,
-    "crit": 16.93,
+    "crit": 16.73,
     "spellCrit": 10.0,
     "rangedCrit": 10.0,
-    "dodge": 14.79,
-    "parry": 4.92,
+    "dodge": 14.41,
+    "parry": 4.96,
     "block": 0.0,
-    "dps": 86.1
+    "dps": 83.7
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 3155,
+     "vrijednost": 3180,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 7816,
+     "vrijednost": 7916,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 4380,
+     "vrijednost": 4405,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 3876,
+     "vrijednost": 3901,
      "max": 12000
     },
     {
@@ -2688,18 +2688,18 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 127
+     "n": 136
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 83,
+     "n": 90,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 96
+     "n": 99
     },
     {
      "kat": "Consumables",
@@ -2734,7 +2734,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 22
+     "n": 23
     },
     {
      "kat": "Gear",
@@ -2864,17 +2864,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18337
+     "n": 18438
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14299
+     "n": 14400
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18080
+     "n": 18181
     },
     {
      "kat": "Creatures",
@@ -2884,7 +2884,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9752,
+     "n": 9774,
      "opis": "Humanoid"
     },
     {
@@ -2911,12 +2911,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9147
+     "n": 9225
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6132
+     "n": 6210
     },
     {
      "kat": "Killing Blows",
@@ -2977,17 +2977,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 960
+     "n": 967
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 32
+     "n": 31.193548387096776
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 78
+     "n": 80
     },
     {
      "kat": "Skills",
@@ -3062,7 +3062,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 303
+     "n": 308
     },
     {
      "kat": "Travel",
@@ -3103,8 +3103,8 @@
      "Mother's Milk",
      "Shards of the Felvine",
      "Plagued Hatchlings",
+     "For The Horde!",
      "Dark Iron Legacy",
-     "Eitrigg's Wisdom",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
      "Ribbly Screwspigot",
@@ -3114,7 +3114,6 @@
      "Commander Gor'shak",
      "Kibler's Exotic Pets",
      "The Heart of the Mountain",
-     "Soldier's Solace",
      "Winterfall Ritual Totem",
      "The Active Agent",
      "An Earnest Proposition",
@@ -3123,12 +3122,11 @@
      "Essence of Seeping Slimes",
      "The Dark Crystal",
      "In Demand - Blackrock Legal Records",
-     "Paying Back the Pact",
      "Blackmaw Magic",
      "Show Me the Money!",
      "Swift as the Wind"
     ],
-    "zavrseno": 1057
+    "zavrseno": 1065
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3148,7 +3146,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-12T02:12:07Z"
+   "azurirano": "2026-12-12T12:10:40Z"
   },
   "Arsen Deadic": {
    "level": 59,
@@ -4762,7 +4760,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T10:11:07Z",
+ "provjereno": "2026-12-12T12:10:40Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4788,7 +4786,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T00:33:33Z",
+    "zadnjiLogin": "2026-12-12T11:59:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4843,7 +4841,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T23:37:09Z",
+    "zadnjiLogin": "2026-12-12T11:46:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
