@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T12:19:19Z",
+ "azurirano": "2026-12-12T14:19:50Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3152,7 +3152,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T12:18:52Z",
+   "zadnjiLogin": "2026-12-12T12:55:33Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -3225,7 +3225,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 118 to 124 Holy damage, 241 to 252 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 119 to 124 Holy damage, 238 to 252 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3374,8 +3374,7 @@
      "ime": "Lavastone Hammer",
      "kvaliteta": "rare",
      "wowhead": 22208,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg",
-     "enchant": "Weighted +8"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg"
     }
    ],
    "profesije": [
@@ -3428,7 +3427,7 @@
     "dodge": 5.48,
     "parry": 10.48,
     "block": 5.48,
-    "dps": 107.6
+    "dps": 105.1
    },
    "reputacije": [
     {
@@ -3540,7 +3539,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 25
+     "n": 24
     },
     {
      "kat": "Gear",
@@ -3938,7 +3937,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-12T12:19:19Z"
+   "azurirano": "2026-12-12T14:19:50Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4761,7 +4760,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T12:19:19Z",
+ "provjereno": "2026-12-12T14:19:50Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4798,7 +4797,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T12:18:52Z",
+    "zadnjiLogin": "2026-12-12T12:55:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -4853,7 +4852,7 @@
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T22:23:00Z",
+    "zadnjiLogin": "2026-12-12T13:12:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
