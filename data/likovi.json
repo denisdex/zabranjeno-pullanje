@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T20:19:59Z",
+ "azurirano": "2026-12-12T22:20:13Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2320,7 +2320,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T14:30:14Z",
+   "zadnjiLogin": "2026-12-12T21:19:15Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2619,7 +2619,7 @@
     "int": 33,
     "spi": 59,
     "armor": 1378,
-    "ap": 707,
+    "ap": 679,
     "spellPower": 0,
     "crit": 16.9,
     "spellCrit": 10.0,
@@ -2627,7 +2627,7 @@
     "dodge": 14.76,
     "parry": 4.96,
     "block": 0.0,
-    "dps": 86.1
+    "dps": 84.1
    },
    "reputacije": [
     {
@@ -2688,18 +2688,18 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 139
+     "n": 142
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 93,
+     "n": 95,
      "opis": "Heavy Silk Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 101
+     "n": 103
     },
     {
      "kat": "Consumables",
@@ -2709,7 +2709,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 14
+     "n": 15
     },
     {
      "kat": "Consumables",
@@ -2864,17 +2864,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18477
+     "n": 18495
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14437
+     "n": 14455
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18220
+     "n": 18238
     },
     {
      "kat": "Creatures",
@@ -2911,23 +2911,23 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9258
+     "n": 9276
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6243
+     "n": 6261
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3735,
+     "n": 3753,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 81
+     "n": 83
     },
     {
      "kat": "Dungeons and Raids",
@@ -2977,12 +2977,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 972
+     "n": 975
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 31.35483870967742
+     "n": 31.451612903225808
     },
     {
      "kat": "Quests",
@@ -3062,7 +3062,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 318
+     "n": 321
     },
     {
      "kat": "Travel",
@@ -3107,7 +3107,7 @@
      "Dark Iron Legacy",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
-     "Hunting for Ectoplasm",
+     "A Shifty Merchant",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
      "Lethtendris's Web",
@@ -3125,7 +3125,7 @@
      "Blackmaw Magic",
      "Swift as the Wind"
     ],
-    "zavrseno": 1086
+    "zavrseno": 1088
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3145,7 +3145,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-12T16:20:01Z"
+   "azurirano": "2026-12-12T22:20:13Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -4749,7 +4749,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T20:19:59Z",
+ "provjereno": "2026-12-12T22:20:13Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4775,7 +4775,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T14:30:14Z",
+    "zadnjiLogin": "2026-12-12T21:19:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -4808,7 +4808,7 @@
     "rang": 4,
     "slug": "divlji-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T17:09:03Z",
+    "zadnjiLogin": "2026-12-12T20:41:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
    },
    {
@@ -4830,7 +4830,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T11:46:18Z",
+    "zadnjiLogin": "2026-12-12T21:49:26Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
