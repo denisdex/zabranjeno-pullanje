@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T18:19:39Z",
+ "azurirano": "2026-12-12T20:19:59Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3151,7 +3151,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T15:09:14Z",
+   "zadnjiLogin": "2026-12-12T18:30:30Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -3224,7 +3224,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 125 to 133 Holy damage, 257 to 261 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 118 to 126 Holy damage, 240 to 250 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3307,16 +3307,16 @@
     },
     {
      "slot": "Legs",
-     "ime": "Legplates of the Eternal Guardian",
+     "ime": "Silvershell Leggings",
      "kvaliteta": "rare",
-     "wowhead": 11927,
+     "wowhead": 10633,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg"
     },
     {
      "slot": "Feet",
-     "ime": "Cragplate Greaves",
+     "ime": "Plaguecrusher Greaves",
      "kvaliteta": "uncommon",
-     "wowhead": 11919,
+     "wowhead": 276341,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132589.jpg"
     },
     {
@@ -3328,10 +3328,10 @@
     },
     {
      "slot": "Hands",
-     "ime": "Gauntlets of Valor",
+     "ime": "Death Grips",
      "kvaliteta": "rare",
-     "wowhead": 16737,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg"
+     "wowhead": 18722,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg"
     },
     {
      "slot": "Finger 1",
@@ -3342,10 +3342,10 @@
     },
     {
      "slot": "Finger 2",
-     "ime": "Blood Ritual Ring",
-     "kvaliteta": "rare",
-     "wowhead": 274642,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg"
+     "ime": "Band of the Penitent",
+     "kvaliteta": "uncommon",
+     "wowhead": 13217,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133372.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -3370,23 +3370,16 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Hammer of the Fallen Thane",
+     "ime": "Lavastone Hammer",
      "kvaliteta": "rare",
-     "wowhead": 227935,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133720.jpg"
-    },
-    {
-     "slot": "Off Hand",
-     "ime": "Rhombeard Protector",
-     "kvaliteta": "rare",
-     "wowhead": 13205,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg"
+     "wowhead": 22208,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg"
     }
    ],
    "profesije": [
     {
      "name": "Mining",
-     "skill": 226,
+     "skill": 231,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -3416,24 +3409,24 @@
     }
    ],
    "statovi": {
-    "hp": 4686,
-    "resurs": 3152,
+    "hp": 4521,
+    "resurs": 2957,
     "resursIme": "Mana",
-    "str": 222,
-    "agi": 85,
-    "sta": 239,
-    "int": 128,
-    "spi": 109,
-    "armor": 5961,
-    "ap": 618,
-    "spellPower": 195,
-    "crit": 10.36,
-    "spellCrit": 11.64,
-    "rangedCrit": 0.84,
-    "dodge": 6.08,
-    "parry": 6.08,
-    "block": 8.08,
-    "dps": 69.8
+    "str": 248,
+    "agi": 82,
+    "sta": 228,
+    "int": 115,
+    "spi": 104,
+    "armor": 3690,
+    "ap": 670,
+    "spellPower": 137,
+    "crit": 11.57,
+    "spellCrit": 12.42,
+    "rangedCrit": 1.69,
+    "dodge": 5.09,
+    "parry": 5.24,
+    "block": 5.24,
+    "dps": 103.4
    },
    "reputacije": [
     {
@@ -3660,17 +3653,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 16459
+     "n": 16473
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 13948
+     "n": 13962
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 16234
+     "n": 16248
     },
     {
      "kat": "Creatures",
@@ -3680,7 +3673,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8791,
+     "n": 8805,
      "opis": "Humanoid"
     },
     {
@@ -3707,17 +3700,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5828
+     "n": 5842
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4590
+     "n": 4604
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2652,
+     "n": 2666,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -3793,7 +3786,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 176
+     "n": 177
     },
     {
      "kat": "Skills",
@@ -3896,7 +3889,6 @@
     "uLogu": [
      "Mother's Milk",
      "Aid from Moonglade",
-     "Craftsman's Writ: Ornate Spyglass",
      "Plagued Hatchlings",
      "The Great Ezra Grimm",
      "In Dreams",
@@ -3934,7 +3926,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-12T16:20:01Z"
+   "azurirano": "2026-12-12T20:19:59Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4757,7 +4749,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T18:19:39Z",
+ "provjereno": "2026-12-12T20:19:59Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4794,7 +4786,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T15:09:14Z",
+    "zadnjiLogin": "2026-12-12T18:30:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
