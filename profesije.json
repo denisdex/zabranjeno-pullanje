@@ -169,7 +169,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 231,
+          "skill": 238,
           "phase": "stalno"
         },
         {
@@ -2054,6 +2054,12 @@
       "character": "paladin",
       "profession": "Mining",
       "skill": 231
+    },
+    {
+      "date": "2026-12-13",
+      "character": "paladin",
+      "profession": "Mining",
+      "skill": 238
     }
   ],
   "flows": [
