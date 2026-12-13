@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-13T14:20:49Z",
+ "azurirano": "2026-12-13T16:21:25Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4795,10 +4795,10 @@
    "azurirano": "2026-12-13T14:20:49Z"
   }
  },
- "provjereno": "2026-12-13T14:20:49Z",
+ "provjereno": "2026-12-13T16:21:25Z",
  "guild": {
   "ime": "Kafana na Balkanu",
-  "clanova": 9,
+  "clanova": 4,
   "osnovan": "2026-11-05T20:24:04Z",
   "ruleset": "Normal",
   "roster": [
@@ -4814,50 +4814,6 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
-    "ime": "Nikola Roguevic",
-    "level": 60,
-    "klasa": "Rogue",
-    "rasa": "Undead",
-    "rang": 1,
-    "slug": "nikola-roguevic",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-13T05:09:46Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
-   },
-   {
-    "ime": "Arsen Deadic",
-    "level": 60,
-    "klasa": "Paladin",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "arsen-deadic",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-13T01:40:57Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
-   },
-   {
-    "ime": "Melee Kitic",
-    "level": 60,
-    "klasa": "Warrior",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "melee-kitic",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-13T12:03:41Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
-   },
-   {
-    "ime": "Divlji Druid",
-    "level": 60,
-    "klasa": "Druid",
-    "rasa": "Tauren",
-    "rang": 4,
-    "slug": "divlji-druid",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-13T11:55:41Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/176/12362928-avatar.jpg"
-   },
-   {
     "ime": "Venos Xx",
     "level": 60,
     "klasa": "Druid",
@@ -4869,25 +4825,14 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
-    "ime": "Jebothe Dan",
-    "level": 57,
-    "klasa": "Hunter",
-    "rasa": "Troll",
-    "rang": 4,
-    "slug": "jebothe-dan",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-13T14:11:46Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
-   },
-   {
     "ime": "Mate Bullic",
-    "level": 41,
+    "level": 42,
     "klasa": "Shaman",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T11:03:34Z",
+    "zadnjiLogin": "2026-12-13T15:56:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
