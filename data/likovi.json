@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-12T22:20:13Z",
+ "azurirano": "2026-12-13T00:19:56Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T02:16:27Z",
+   "zadnjiLogin": "2026-12-12T23:14:15Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -212,10 +212,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Rune of the Guard Captain",
+     "ime": "Carrot on a Stick",
      "kvaliteta": "uncommon",
-     "wowhead": 19120,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
+     "wowhead": 11122,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -289,7 +289,7 @@
     "int": 157,
     "spi": 137,
     "armor": 2217,
-    "ap": 767,
+    "ap": 753,
     "spellPower": 76,
     "crit": 16.51,
     "spellCrit": 15.95,
@@ -297,7 +297,7 @@
     "dodge": 5.51,
     "parry": 5.0,
     "block": 5.0,
-    "dps": 111.3
+    "dps": 110.3
    },
    "reputacije": [
     {
@@ -353,12 +353,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 227
+     "n": 228
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 90
+     "n": 92
     },
     {
      "kat": "Consumables",
@@ -369,12 +369,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 10
+     "n": 12
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 25
+     "n": 27
     },
     {
      "kat": "Consumables",
@@ -384,7 +384,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1097
+     "n": 1125
     },
     {
      "kat": "Consumables",
@@ -504,7 +504,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 74
+     "n": 75
     },
     {
      "kat": "Dungeons & Raids",
@@ -619,17 +619,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 24937
+     "n": 25174
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 18714
+     "n": 18715
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 23798
+     "n": 24034
     },
     {
      "kat": "Creatures",
@@ -639,7 +639,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12730,
+     "n": 12913,
      "opis": "Humanoid"
     },
     {
@@ -650,17 +650,17 @@
     {
      "kat": "Honorable Kills",
      "ime": "Total Honorable Kills",
-     "n": 866
+     "n": 867
     },
     {
      "kat": "Honorable Kills",
      "ime": "World Honorable Kills",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Honorable Kills",
      "ime": "Continent with the most Honorable Kills",
-     "n": 6,
+     "n": 7,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -697,12 +697,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9925
+     "n": 10144
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6934
+     "n": 6950
     },
     {
      "kat": "Killing Blows",
@@ -739,7 +739,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 352
+     "n": 358
     },
     {
      "kat": "Battlegrounds",
@@ -769,12 +769,12 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 50
+     "n": 56
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 37
+     "n": 43
     },
     {
      "kat": "Dungeons and Raids",
@@ -814,7 +814,7 @@
     {
      "kat": "Resurrection",
      "ime": "Spirit returned to body by shamans",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Resurrection",
@@ -829,7 +829,7 @@
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 43.34782608695652
+     "n": 41.541666666666664
     },
     {
      "kat": "Quests",
@@ -914,7 +914,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 495
+     "n": 497
     },
     {
      "kat": "Travel",
@@ -983,12 +983,12 @@
     "Sprite Darter Hatchling"
    ],
    "pvp": {
-    "hk": 866,
+    "hk": 867,
     "rang": 0
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-12T04:12:31Z"
+   "azurirano": "2026-12-13T00:19:56Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -4749,7 +4749,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-12T22:20:13Z",
+ "provjereno": "2026-12-13T00:19:56Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4764,7 +4764,7 @@
     "rang": 0,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T02:16:27Z",
+    "zadnjiLogin": "2026-12-12T23:14:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -4841,7 +4841,7 @@
     "rang": 4,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T13:12:57Z",
+    "zadnjiLogin": "2026-12-12T23:49:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
