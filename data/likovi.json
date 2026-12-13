@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-13T02:19:40Z",
+ "azurirano": "2026-12-13T06:22:21Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2319,8 +2319,8 @@
   "Nikola Roguevic": {
    "level": 60,
    "xp": 0,
-   "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T21:19:15Z",
+   "guild": "TITAN FOREVER",
+   "zadnjiLogin": "2026-12-13T05:09:46Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2487,10 +2487,10 @@
     },
     {
      "slot": "Waist",
-     "ime": "Mighty Girdle of Power",
-     "kvaliteta": "uncommon",
-     "wowhead": 10145,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg"
+     "ime": "Darkmantle Belt",
+     "kvaliteta": "rare",
+     "wowhead": 226832,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg"
     },
     {
      "slot": "Legs",
@@ -2543,10 +2543,10 @@
     },
     {
      "slot": "Trinket 2",
-     "ime": "Thaelemaches' Talisman",
-     "kvaliteta": "uncommon",
-     "wowhead": 276337,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg"
+     "ime": "Smolderweb's Eye",
+     "kvaliteta": "rare",
+     "wowhead": 13213,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134120.jpg"
     },
     {
      "slot": "Back",
@@ -2571,22 +2571,22 @@
     },
     {
      "slot": "Ranged",
-     "ime": "Houndmaster's Rifle",
+     "ime": "Riphook",
      "kvaliteta": "rare",
-     "wowhead": 11629,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135616.jpg"
+     "wowhead": 12653,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg"
     }
    ],
    "profesije": [
     {
-     "name": "Leatherworking",
-     "skill": 132,
-     "max": 150,
+     "name": "Skinning",
+     "skill": 300,
+     "max": 300,
      "vrsta": "primarna"
     },
     {
-     "name": "Skinning",
-     "skill": 300,
+     "name": "Engineering",
+     "skill": 230,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -2610,24 +2610,24 @@
     }
    ],
    "statovi": {
-    "hp": 3778,
+    "hp": 3973,
     "resurs": 110,
     "resursIme": "Energy",
-    "str": 79,
-    "agi": 200,
-    "sta": 169,
+    "str": 89,
+    "agi": 214,
+    "sta": 182,
     "int": 33,
-    "spi": 59,
-    "armor": 1378,
-    "ap": 679,
+    "spi": 66,
+    "armor": 1422,
+    "ap": 657,
     "spellPower": 0,
-    "crit": 16.9,
+    "crit": 17.38,
     "spellCrit": 10.0,
     "rangedCrit": 10.0,
-    "dodge": 14.76,
+    "dodge": 15.73,
     "parry": 4.96,
     "block": 0.0,
-    "dps": 84.1
+    "dps": 82.5
    },
    "reputacije": [
     {
@@ -2699,7 +2699,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 103
+     "n": 105
     },
     {
      "kat": "Consumables",
@@ -2714,7 +2714,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 191
+     "n": 193
     },
     {
      "kat": "Reputation",
@@ -2734,7 +2734,17 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 23
+     "n": 24
+    },
+    {
+     "kat": "Gear",
+     "ime": "Equipped epic items in item slots",
+     "n": 1
+    },
+    {
+     "kat": "Gear",
+     "ime": "Epic items acquired",
+     "n": 1
     },
     {
      "kat": "Gear",
@@ -2744,12 +2754,12 @@
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
-     "n": 3
+     "n": 5
     },
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from opposite faction",
-     "n": 1
+     "n": 3
     },
     {
      "kat": "World",
@@ -2759,12 +2769,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 54
+     "n": 55
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Boss Kills",
@@ -2854,7 +2864,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -2864,17 +2874,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18495
+     "n": 18723
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14455
+     "n": 14662
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18238
+     "n": 18455
     },
     {
      "kat": "Creatures",
@@ -2884,13 +2894,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9774,
+     "n": 9896,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 246
+     "n": 257
     },
     {
      "kat": "Honorable Kills",
@@ -2911,7 +2921,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9276
+     "n": 9346
     },
     {
      "kat": "Killing Blows",
@@ -2927,12 +2937,12 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 83
+     "n": 86
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 29
+     "n": 30
     },
     {
      "kat": "Dungeons and Raids",
@@ -2942,7 +2952,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "World",
@@ -2977,12 +2987,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 975
+     "n": 979
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 31.451612903225808
+     "n": 31.580645161290324
     },
     {
      "kat": "Quests",
@@ -2992,12 +3002,12 @@
     {
      "kat": "Skills",
      "ime": "Professions learned",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Skills",
      "ime": "Professions at maximum skill",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Skills",
@@ -3017,7 +3027,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "Cooking Recipes known",
-     "n": 70
+     "n": 72
     },
     {
      "kat": "Secondary Skills",
@@ -3046,6 +3056,16 @@
     },
     {
      "kat": "Professions",
+     "ime": "Highest Engineering skill",
+     "n": 230
+    },
+    {
+     "kat": "Professions",
+     "ime": "Engineering Schematics learned",
+     "n": 117
+    },
+    {
+     "kat": "Professions",
      "ime": "Highest Leatherworking skill",
      "n": 132
     },
@@ -3062,12 +3082,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 321
+     "n": 328
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Travel",
@@ -3083,7 +3103,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 64
+     "n": 67
     },
     {
      "kat": "Social",
@@ -3101,13 +3121,13 @@
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
      "Mother's Milk",
+     "Dead Man's Plea",
      "Shards of the Felvine",
      "Plagued Hatchlings",
      "For The Horde!",
      "Dark Iron Legacy",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
-     "A Shifty Merchant",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
      "Lethtendris's Web",
@@ -3125,7 +3145,7 @@
      "Blackmaw Magic",
      "Swift as the Wind"
     ],
-    "zavrseno": 1088
+    "zavrseno": 1109
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3145,7 +3165,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-12T22:20:13Z"
+   "azurirano": "2026-12-13T06:22:21Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -4772,7 +4792,7 @@
    "azurirano": "2026-12-11T16:12:38Z"
   }
  },
- "provjereno": "2026-12-13T04:21:45Z",
+ "provjereno": "2026-12-13T06:22:21Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4798,7 +4818,7 @@
     "rang": 1,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T21:19:15Z",
+    "zadnjiLogin": "2026-12-13T05:09:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {

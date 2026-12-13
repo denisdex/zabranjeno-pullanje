@@ -134,13 +134,13 @@
       "role": "grupa",
       "professions": [
         {
-          "name": "Leatherworking",
-          "skill": 132,
+          "name": "Skinning",
+          "skill": 300,
           "phase": "stalno"
         },
         {
-          "name": "Skinning",
-          "skill": 300,
+          "name": "Engineering",
+          "skill": 230,
           "phase": "stalno"
         }
       ],
@@ -2060,6 +2060,12 @@
       "character": "paladin",
       "profession": "Mining",
       "skill": 238
+    },
+    {
+      "date": "2026-12-13",
+      "character": "rogue",
+      "profession": "Engineering",
+      "skill": 230
     }
   ],
   "flows": [
