@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-13T12:21:13Z",
+ "azurirano": "2026-12-13T14:20:49Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3978,7 +3978,7 @@
    "level": 60,
    "xp": 0,
    "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-11T16:08:49Z",
+   "zadnjiLogin": "2026-12-13T14:07:48Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4716,7 +4716,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 99
+     "n": 100
     },
     {
      "kat": "Social",
@@ -4792,10 +4792,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-11T16:12:38Z"
+   "azurirano": "2026-12-13T14:20:49Z"
   }
  },
- "provjereno": "2026-12-13T12:21:13Z",
+ "provjereno": "2026-12-13T14:20:49Z",
  "guild": {
   "ime": "Kafana na Balkanu",
   "clanova": 9,
@@ -4865,7 +4865,7 @@
     "rang": 4,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-11T16:08:49Z",
+    "zadnjiLogin": "2026-12-13T14:07:48Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -4876,7 +4876,7 @@
     "rang": 4,
     "slug": "jebothe-dan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T00:37:52Z",
+    "zadnjiLogin": "2026-12-13T14:11:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/102/15576678-avatar.jpg"
    },
    {
