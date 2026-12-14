@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-14T02:22:02Z",
+ "azurirano": "2026-12-14T04:23:46Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2331,7 +2331,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-13T05:09:46Z",
+   "zadnjiLogin": "2026-12-14T03:02:15Z",
    "izvor": "Blizzard API",
    "talenti": [
     16,
@@ -2597,7 +2597,7 @@
     },
     {
      "name": "Engineering",
-     "skill": 230,
+     "skill": 237,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -2694,7 +2694,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 108
+     "n": 110
     },
     {
      "kat": "Consumables",
@@ -2710,7 +2710,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 105
+     "n": 106
     },
     {
      "kat": "Consumables",
@@ -2725,7 +2725,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 193
+     "n": 195
     },
     {
      "kat": "Reputation",
@@ -2745,7 +2745,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 24
+     "n": 25
     },
     {
      "kat": "Gear",
@@ -2780,12 +2780,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 55
+     "n": 56
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 6
+     "n": 8
     },
     {
      "kat": "Boss Kills",
@@ -2870,12 +2870,12 @@
     {
      "kat": "Boss Kills",
      "ime": "Emperor Dagran Thaurissan kills (Blackrock Depths)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
      "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Boss Kills",
@@ -2885,17 +2885,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18723
+     "n": 19540
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14662
+     "n": 15329
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18455
+     "n": 19261
     },
     {
      "kat": "Creatures",
@@ -2905,13 +2905,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9896,
+     "n": 10519,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 257
+     "n": 268
     },
     {
      "kat": "Honorable Kills",
@@ -2932,17 +2932,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 9346
+     "n": 9576
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6261
+     "n": 6263
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3753,
+     "n": 3755,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -2998,27 +2998,27 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 979
+     "n": 981
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 31.580645161290324
+     "n": 30.65625
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 80
+     "n": 85
     },
     {
      "kat": "Skills",
      "ime": "Professions learned",
-     "n": 3
+     "n": 2
     },
     {
      "kat": "Skills",
      "ime": "Professions at maximum skill",
-     "n": 3
+     "n": 2
     },
     {
      "kat": "Skills",
@@ -3073,17 +3073,7 @@
     {
      "kat": "Professions",
      "ime": "Engineering Schematics learned",
-     "n": 117
-    },
-    {
-     "kat": "Professions",
-     "ime": "Highest Leatherworking skill",
-     "n": 132
-    },
-    {
-     "kat": "Professions",
-     "ime": "Leatherworking Patterns learned",
-     "n": 106
+     "n": 113
     },
     {
      "kat": "Professions",
@@ -3093,7 +3083,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 328
+     "n": 331
     },
     {
      "kat": "Travel",
@@ -3114,7 +3104,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 67
+     "n": 69
     },
     {
      "kat": "Social",
@@ -3130,33 +3120,28 @@
    "questovi": {
     "uLogu": [
      "Lost Thunderbrew Recipe",
-     "Urok Doomhowl",
      "Mother's Milk",
      "Dead Man's Plea",
      "Shards of the Felvine",
      "Plagued Hatchlings",
      "For The Horde!",
-     "Dark Iron Legacy",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
      "Lethtendris's Web",
-     "Toxic Horrors",
      "Commander Gor'shak",
      "Kibler's Exotic Pets",
      "The Heart of the Mountain",
-     "Winterfall Ritual Totem",
      "The Active Agent",
      "Barkskin Beginnings",
      "Crystalline Elements",
      "Essence of Seeping Slimes",
      "The Dark Crystal",
      "In Demand - Blackrock Legal Records",
-     "Blackmaw Magic",
-     "Swift as the Wind"
+     "Blackmaw Magic"
     ],
-    "zavrseno": 1109
+    "zavrseno": 1111
    },
    "mountovi": [
     "Black Skeletal Horse",
@@ -3176,13 +3161,13 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-13T06:22:21Z"
+   "azurirano": "2026-12-14T04:23:46Z"
   },
   "Arsen Deadic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-13T01:40:57Z",
+   "zadnjiLogin": "2026-12-14T02:24:48Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -3462,39 +3447,39 @@
     "int": 117,
     "spi": 109,
     "armor": 6308,
-    "ap": 606,
+    "ap": 578,
     "spellPower": 119,
-    "crit": 10.76,
+    "crit": 10.88,
     "spellCrit": 11.45,
     "rangedCrit": 0.84,
-    "dodge": 7.12,
-    "parry": 12.12,
-    "block": 9.12,
-    "dps": 69.0
+    "dodge": 7.16,
+    "parry": 12.16,
+    "block": 9.16,
+    "dps": 67.0
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 1513,
+     "vrijednost": 1576,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5613,
+     "vrijednost": 5863,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 2210,
+     "vrijednost": 2272,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 1967,
+     "vrijednost": 2030,
      "max": 12000
     },
     {
@@ -3542,12 +3527,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 56
+     "n": 57
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 51
+     "n": 53
     },
     {
      "kat": "Consumables",
@@ -3557,7 +3542,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 498
+     "n": 506
     },
     {
      "kat": "Consumables",
@@ -3607,7 +3592,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 5
+     "n": 7
     },
     {
      "kat": "Boss Kills",
@@ -3687,7 +3672,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Overlord Wyrmthalak kills (Lower Blackrock Spire)",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Boss Kills",
@@ -3697,17 +3682,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 16720
+     "n": 17024
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14172
+     "n": 14464
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 16484
+     "n": 16777
     },
     {
      "kat": "Creatures",
@@ -3717,13 +3702,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8945,
+     "n": 9138,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 231
+     "n": 242
     },
     {
      "kat": "Honorable Kills",
@@ -3744,7 +3729,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 5894
+     "n": 5951
     },
     {
      "kat": "Killing Blows",
@@ -3760,12 +3745,12 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 131
+     "n": 132
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 53
+     "n": 54
     },
     {
      "kat": "Dungeons and Raids",
@@ -3775,7 +3760,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 10
+     "n": 11
     },
     {
      "kat": "World",
@@ -3810,7 +3795,7 @@
     {
      "kat": "Resurrection",
      "ime": "Spirit returned to body by shamans",
-     "n": 15
+     "n": 17
     },
     {
      "kat": "Resurrection",
@@ -3820,7 +3805,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 754
+     "n": 757
     },
     {
      "kat": "Quests",
@@ -3900,7 +3885,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 266
+     "n": 272
     },
     {
      "kat": "Travel",
@@ -3921,7 +3906,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 43
+     "n": 44
     },
     {
      "kat": "Social",
@@ -3936,14 +3921,13 @@
    ],
    "questovi": {
     "uLogu": [
-     "Urok Doomhowl",
      "Mother's Milk",
      "Aid from Moonglade",
      "Plagued Hatchlings",
+     "For The Horde!",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
      "In Dreams",
-     "Warlord's Command",
      "Kibler's Exotic Pets",
      "Terror of the Desert Skies",
      "Winterfall Ritual Totem",
@@ -3956,11 +3940,12 @@
      "Mending Communications",
      "Collection of Goods",
      "Exorcising Terrordale",
+     "In Demand - Blackrock Legal Records",
      "Windswept Wards",
      "Halt the Hail",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 838
+    "zavrseno": 841
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3980,7 +3965,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-13T02:19:40Z"
+   "azurirano": "2026-12-14T04:23:46Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4802,7 +4787,7 @@
    "azurirano": "2026-12-14T02:22:02Z"
   }
  },
- "provjereno": "2026-12-14T02:22:02Z",
+ "provjereno": "2026-12-14T04:23:46Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 130,
@@ -5026,7 +5011,7 @@
     "rang": 2,
     "slug": "dzonin-thevein",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T02:15:09Z",
+    "zadnjiLogin": "2026-12-14T03:20:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/187/18504123-avatar.jpg"
    },
    {
@@ -5081,7 +5066,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T05:09:46Z",
+    "zadnjiLogin": "2026-12-14T03:02:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
