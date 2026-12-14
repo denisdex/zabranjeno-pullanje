@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-13T20:21:14Z",
+ "azurirano": "2026-12-14T00:20:55Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
-   "guild": "Kafana na Balkanu",
-   "zadnjiLogin": "2026-12-12T23:14:15Z",
+   "guild": "TITAN FOREVER",
+   "zadnjiLogin": "2026-12-13T23:05:05Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -237,7 +237,7 @@
      "kvaliteta": "epic",
      "wowhead": 19323,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
-     "enchant": "Enchanted: Crusader"
+     "enchant": "Enchanted: Crusader; Windfury 4"
     },
     {
      "slot": "Ranged",
@@ -353,7 +353,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 228
+     "n": 232
     },
     {
      "kat": "Consumables",
@@ -374,7 +374,7 @@
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 27
+     "n": 28
     },
     {
      "kat": "Consumables",
@@ -384,7 +384,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1125
+     "n": 1131
     },
     {
      "kat": "Consumables",
@@ -504,7 +504,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 75
+     "n": 76
     },
     {
      "kat": "Dungeons & Raids",
@@ -599,7 +599,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Emperor Dagran Thaurissan kills (Blackrock Depths)",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Boss Kills",
@@ -619,17 +619,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 25174
+     "n": 25684
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 18715
+     "n": 19087
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 24034
+     "n": 24544
     },
     {
      "kat": "Creatures",
@@ -639,7 +639,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12913,
+     "n": 13340,
      "opis": "Humanoid"
     },
     {
@@ -697,7 +697,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 10144
+     "n": 10274
     },
     {
      "kat": "Killing Blows",
@@ -829,7 +829,7 @@
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 41.541666666666664
+     "n": 39.88
     },
     {
      "kat": "Quests",
@@ -914,7 +914,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 497
+     "n": 498
     },
     {
      "kat": "Travel",
@@ -988,26 +988,26 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-13T00:19:56Z"
+   "azurirano": "2026-12-14T00:20:55Z"
   },
   "Melee Kitic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-13T19:12:01Z",
+   "zadnjiLogin": "2026-12-13T23:32:54Z",
    "izvor": "Blizzard API",
    "talenti": [
-    20,
-    31,
+    13,
+    38,
     0
    ],
    "specka": "Fury",
    "talentiPopis": [
     {
-     "ime": "Improved Heroic Strike",
-     "rang": 3,
+     "ime": "Deflection",
+     "rang": 2,
      "stablo": "Arms",
-     "opis": "Reduces the cost of your Heroic Strike ability by 3 Rage."
+     "opis": "Increases your Parry chance by 2%."
     },
     {
      "ime": "Improved Rend",
@@ -1035,21 +1035,9 @@
     },
     {
      "ime": "Deep Wounds",
-     "rang": 3,
-     "stablo": "Arms",
-     "opis": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec."
-    },
-    {
-     "ime": "Two-Handed Weapon Specialization",
-     "rang": 3,
-     "stablo": "Arms",
-     "opis": "Increases the damage you deal with two-handed melee weapons by 6%."
-    },
-    {
-     "ime": "Impale",
      "rang": 2,
      "stablo": "Arms",
-     "opis": "Increases the critical strike damage bonus of your abilities by 20%."
+     "opis": "Your critical strikes cause your opponent to Bleed, dealing 40% of your melee weapon's average damage over 12 sec."
     },
     {
      "ime": "Cruelty",
@@ -1064,6 +1052,12 @@
      "opis": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon."
     },
     {
+     "ime": "Furious Precision",
+     "rang": 3,
+     "stablo": "Fury",
+     "opis": "Increases your chance to hit with off-hand attacks by 10%."
+    },
+    {
      "ime": "Blood Craze",
      "rang": 3,
      "stablo": "Fury",
@@ -1076,22 +1070,22 @@
      "opis": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack."
     },
     {
+     "ime": "Dual Wield Specialization",
+     "rang": 5,
+     "stablo": "Fury",
+     "opis": "Increases the damage done by your off-hand weapon by 25% and the Rage generated by your off-hand attacks by 50%."
+    },
+    {
      "ime": "Reckless Swings",
      "rang": 1,
      "stablo": "Fury",
      "opis": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec."
     },
     {
-     "ime": "Improved Execute",
+     "ime": "Improved Berserker Rage",
      "rang": 2,
      "stablo": "Fury",
-     "opis": "Reduces the Rage cost of your Execute ability by 5."
-    },
-    {
-     "ime": "Improved Berserker Rage",
-     "rang": 1,
-     "stablo": "Fury",
-     "opis": "Your Berserker Rage ability will instantly generate 5 Rage and has a 50% chance to remove all movement impairing effects when activated."
+     "opis": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated."
     },
     {
      "ime": "Death Wish",
@@ -1121,7 +1115,7 @@
      "ime": "Bloodthirst",
      "rang": 1,
      "stablo": "Fury",
-     "opis": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 31 and increasing your movement speed by 10% for 10 sec."
+     "opis": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec."
     }
    ],
    "oprema": [
@@ -1208,10 +1202,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Diamond Flask",
-     "kvaliteta": "rare",
-     "wowhead": 20130,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132788.jpg"
+     "ime": "Rune of the Guard Captain",
+     "kvaliteta": "uncommon",
+     "wowhead": 19120,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -1229,10 +1223,17 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Relentless Scythe",
+     "ime": "Tooth of Eranikus",
      "kvaliteta": "rare",
-     "wowhead": 13163,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135316.jpg"
+     "wowhead": 10837,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg"
+    },
+    {
+     "slot": "Off Hand",
+     "ime": "Thrash Blade",
+     "kvaliteta": "rare",
+     "wowhead": 17705,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Ranged",
@@ -1251,8 +1252,8 @@
     },
     {
      "name": "Blacksmithing",
-     "skill": 207,
-     "max": 225,
+     "skill": 220,
+     "max": 300,
      "vrsta": "primarna"
     },
     {
@@ -1275,24 +1276,24 @@
     }
    ],
    "statovi": {
-    "hp": 4844,
+    "hp": 4679,
     "resurs": 100,
     "resursIme": "Rage",
-    "str": 249,
-    "agi": 123,
-    "sta": 229,
+    "str": 235,
+    "agi": 114,
+    "sta": 218,
     "int": 27,
     "spi": 65,
-    "armor": 3405,
-    "ap": 744,
+    "armor": 3387,
+    "ap": 730,
     "spellPower": 0,
-    "crit": 12.71,
+    "crit": 14.66,
     "spellCrit": 4.0,
     "rangedCrit": 4.0,
-    "dodge": 6.03,
-    "parry": 5.81,
-    "block": 4.88,
-    "dps": 112.5
+    "dodge": 5.62,
+    "parry": 6.92,
+    "block": 4.92,
+    "dps": 89.2
    },
    "reputacije": [
     {
@@ -1322,25 +1323,25 @@
     {
      "ime": "Ratchet",
      "status": "Honored",
-     "vrijednost": 637,
+     "vrijednost": 679,
      "max": 12000
     },
     {
      "ime": "Gadgetzan",
      "status": "Friendly",
-     "vrijednost": 5873,
-     "max": 6000
-    },
-    {
-     "ime": "Powderfuse",
-     "status": "Friendly",
-     "vrijednost": 5413,
+     "vrijednost": 5916,
      "max": 6000
     },
     {
      "ime": "Booty Bay",
      "status": "Friendly",
-     "vrijednost": 5393,
+     "vrijednost": 5478,
+     "max": 6000
+    },
+    {
+     "ime": "Powderfuse",
+     "status": "Friendly",
+     "vrijednost": 5456,
      "max": 6000
     }
    ],
@@ -1348,7 +1349,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 81
+     "n": 82
     },
     {
      "kat": "Consumables",
@@ -1373,8 +1374,13 @@
     },
     {
      "kat": "Consumables",
+     "ime": "Beverages consumed",
+     "n": 2
+    },
+    {
+     "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 255
+     "n": 256
     },
     {
      "kat": "Consumables",
@@ -1439,7 +1445,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 45
+     "n": 46
     },
     {
      "kat": "Dungeons & Raids",
@@ -1514,7 +1520,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Emperor Dagran Thaurissan kills (Blackrock Depths)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -1524,17 +1530,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 15370
+     "n": 15933
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 12312
+     "n": 12692
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 15137
+     "n": 15700
     },
     {
      "kat": "Creatures",
@@ -1544,7 +1550,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 8615,
+     "n": 9090,
      "opis": "Humanoid"
     },
     {
@@ -1571,17 +1577,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7656
+     "n": 7826
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5200
+     "n": 5242
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 2923,
+     "n": 2924,
      "opis": "Kalimdor"
     },
     {
@@ -1717,12 +1723,12 @@
     {
      "kat": "Professions",
      "ime": "Highest Blacksmithing skill",
-     "n": 207
+     "n": 220
     },
     {
      "kat": "Professions",
      "ime": "Blacksmithing Plans learned",
-     "n": 92
+     "n": 96
     },
     {
      "kat": "Professions",
@@ -1737,7 +1743,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 222
+     "n": 224
     },
     {
      "kat": "Travel",
@@ -1758,7 +1764,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 99
+     "n": 101
     },
     {
      "kat": "Social",
@@ -1792,11 +1798,13 @@
      "Lethtendris's Web",
      "The Love Potion",
      "Commander Gor'shak",
+     "Egg Freezing",
      "The Heart of the Mountain",
      "The Flesh Does Not Lie",
      "Defenders of Darrowshire",
      "Get to the Roots of It",
      "Crystalline Elements",
+     "In Demand - Blackrock Legal Records",
      "Blackmaw Magic"
     ],
     "zavrseno": 911
@@ -1813,7 +1821,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-13T20:21:14Z"
+   "azurirano": "2026-12-14T00:20:55Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4795,56 +4803,1359 @@
    "azurirano": "2026-12-13T14:20:49Z"
   }
  },
- "provjereno": "2026-12-13T22:20:43Z",
+ "provjereno": "2026-12-14T00:20:55Z",
  "guild": {
-  "ime": "Kafana na Balkanu",
-  "clanova": 4,
-  "osnovan": "2026-11-05T20:24:04Z",
+  "ime": "TITAN FOREVER",
+  "clanova": 123,
+  "osnovan": "2026-11-06T06:55:31Z",
   "ruleset": "Normal",
   "roster": [
    {
-    "ime": "Saman Saulic",
+    "ime": "Shadowko Titan",
     "level": 60,
-    "klasa": "Shaman",
-    "rasa": "Orc",
+    "klasa": "Priest",
+    "rasa": "Undead",
     "rang": 0,
-    "slug": "saman-saulic",
+    "slug": "shadowko-titan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-12T23:14:15Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
+    "zadnjiLogin": "2026-12-13T22:16:49Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/252/11552764-avatar.jpg"
    },
    {
-    "ime": "Venos Xx",
+    "ime": "Edo Majka",
+    "level": 60,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 1,
+    "slug": "edo-majka",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-14T00:14:56Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/195/7108291-avatar.jpg"
+   },
+   {
+    "ime": "Zaz Baz",
+    "level": 60,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 1,
+    "slug": "zaz-baz",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:26:13Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19090189-avatar.jpg"
+   },
+   {
+    "ime": "Trajanoff Warr",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 1,
+    "slug": "trajanoff-warr",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:54:22Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
+   },
+   {
+    "ime": "Star Smite",
+    "level": 45,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 1,
+    "slug": "star-smite",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:17:39Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/77011687-avatar.jpg"
+   },
+   {
+    "ime": "Oko Sakato",
+    "level": 35,
+    "klasa": "Mage",
+    "rasa": "Troll",
+    "rang": 1,
+    "slug": "oko-sakato",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:16:38Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
+   },
+   {
+    "ime": "Trajanoff Hunter",
+    "level": 35,
+    "klasa": "Hunter",
+    "rasa": "Tauren",
+    "rang": 1,
+    "slug": "trajanoff-hunter",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:54:57Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
+   },
+   {
+    "ime": "Trajanoff Lock",
+    "level": 18,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 1,
+    "slug": "trajanoff-lock",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T16:49:25Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/97/40925793-avatar.jpg"
+   },
+   {
+    "ime": "Lock Mile",
+    "level": 60,
+    "klasa": "Warlock",
+    "rasa": "Orc",
+    "rang": 2,
+    "slug": "lock-mile",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:17:05Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/2526225-avatar.jpg"
+   },
+   {
+    "ime": "Spart Ironwall",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 2,
+    "slug": "spart-ironwall",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T19:09:15Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/2674716-avatar.jpg"
+   },
+   {
+    "ime": "Wedz Sparrow",
+    "level": 60,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 2,
+    "slug": "wedz-sparrow",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:48:15Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/30/6621470-avatar.jpg"
+   },
+   {
+    "ime": "Atakama Thunderstorm",
+    "level": 60,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 2,
+    "slug": "atakama-thunderstorm",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T17:41:05Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/250/7393018-avatar.jpg"
+   },
+   {
+    "ime": "Rammyrez Darklight",
+    "level": 60,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 2,
+    "slug": "rammyrez-darklight",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:04:46Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
+   },
+   {
+    "ime": "Tanagor Karanir",
     "level": 60,
     "klasa": "Druid",
     "rasa": "Tauren",
-    "rang": 4,
-    "slug": "venos-xx",
+    "rang": 2,
+    "slug": "tanagor-karanir",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T14:07:48Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
+    "zadnjiLogin": "2026-12-13T16:32:19Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/118/9325174-avatar.jpg"
    },
    {
-    "ime": "Mate Bullic",
-    "level": 42,
+    "ime": "Xu Nay",
+    "level": 60,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 2,
+    "slug": "xu-nay",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:54:36Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/88/24164440-avatar.jpg"
+   },
+   {
+    "ime": "Gangrena Stihija",
+    "level": 52,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 2,
+    "slug": "gangrena-stihija",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:03:25Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/97/82663521-avatar.jpg"
+   },
+   {
+    "ime": "Meglenia Uma",
+    "level": 50,
+    "klasa": "Warlock",
+    "rasa": "Orc",
+    "rang": 2,
+    "slug": "meglenia-uma",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:55:56Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/126/11492734-avatar.jpg"
+   },
+   {
+    "ime": "Dzonin Thevein",
+    "level": 49,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 2,
+    "slug": "dzonin-thevein",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-10T00:31:25Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/187/18504123-avatar.jpg"
+   },
+   {
+    "ime": "Ministar Silvezhina",
+    "level": 46,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 2,
+    "slug": "ministar-silvezhina",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:59:16Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/109/14159469-avatar.jpg"
+   },
+   {
+    "ime": "Trajanoff Druid",
+    "level": 13,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 2,
+    "slug": "trajanoff-druid",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T00:39:38Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
+   },
+   {
+    "ime": "Gangrene Disease",
+    "level": 12,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 2,
+    "slug": "gangrene-disease",
+    "ilvl": 4,
+    "zadnjiLogin": "2026-11-19T20:05:15Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/40/10255912-avatar.jpg"
+   },
+   {
+    "ime": "Nemke Hordash",
+    "level": 60,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "nemke-hordash",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:00:36Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/114/1588594-avatar.jpg"
+   },
+   {
+    "ime": "Nikola Roguevic",
+    "level": 60,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "nikola-roguevic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T05:09:46Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
+   },
+   {
+    "ime": "Sar Therus",
+    "level": 60,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "sar-therus",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-11T22:45:07Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/6729990-avatar.jpg"
+   },
+   {
+    "ime": "Klicc Klacc",
+    "level": 60,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "klicc-klacc",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:49:36Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/2/7078402-avatar.jpg"
+   },
+   {
+    "ime": "Zumrax Thebrave",
+    "level": 60,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "zumrax-thebrave",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T15:04:03Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/173/7155117-avatar.jpg"
+   },
+   {
+    "ime": "Melee Kitic",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "melee-kitic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:32:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
+   },
+   {
+    "ime": "Broxxigar Strashni",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "broxxigar-strashni",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:58:41Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/147/9762963-avatar.jpg"
+   },
+   {
+    "ime": "Evilution Coldaxe",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "evilution-coldaxe",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T11:18:17Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/219/11189467-avatar.jpg"
+   },
+   {
+    "ime": "Krisp Baycon",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "krisp-baycon",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:06:24Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/166/11313574-avatar.jpg"
+   },
+   {
+    "ime": "Luda Baba",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "luda-baba",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T09:49:27Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/103/11434599-avatar.jpg"
+   },
+   {
+    "ime": "Healarion Earthborn",
+    "level": 60,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "healarion-earthborn",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-09T18:38:47Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/198/12436934-avatar.jpg"
+   },
+   {
+    "ime": "Hot Cheese",
+    "level": 60,
+    "klasa": "Mage",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "hot-cheese",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T19:40:13Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/189/13302205-avatar.jpg"
+   },
+   {
+    "ime": "Lulamira Lula",
+    "level": 60,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "lulamira-lula",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T15:03:58Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/116/13575796-avatar.jpg"
+   },
+   {
+    "ime": "Battlelord Woltrex",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "battlelord-woltrex",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:48:49Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
+   },
+   {
+    "ime": "Japislav Lesvinski",
+    "level": 60,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "japislav-lesvinski",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:39:04Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
+   },
+   {
+    "ime": "Elenaria Darkwhisper",
+    "level": 60,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "elenaria-darkwhisper",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:12:59Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/213/39878357-avatar.jpg"
+   },
+   {
+    "ime": "Barulancik Dusancik",
+    "level": 60,
+    "klasa": "Mage",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "barulancik-dusancik",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:17:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/52566044-avatar.jpg"
+   },
+   {
+    "ime": "Zla Magija",
+    "level": 60,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "zla-magija",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T05:45:11Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
+   },
+   {
+    "ime": "Newto Healing",
+    "level": 60,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "newto-healing",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:47:28Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
+   },
+   {
+    "ime": "Uranus Thebrave",
+    "level": 60,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "uranus-thebrave",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:35:17Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/91/127289947-avatar.jpg"
+   },
+   {
+    "ime": "Lastunicorn Bro",
+    "level": 60,
     "klasa": "Shaman",
     "rasa": "Tauren",
-    "rang": 4,
-    "slug": "mate-bullic",
+    "rang": 3,
+    "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T15:56:23Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
+    "zadnjiLogin": "2026-12-13T17:05:12Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
-    "ime": "Janica Frostelich",
+    "ime": "Arsen Deadic",
+    "level": 60,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "arsen-deadic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T01:40:57Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
+   },
+   {
+    "ime": "Forever Hellangelica",
+    "level": 59,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "forever-hellangelica",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-10T15:45:01Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/181/14543797-avatar.jpg"
+   },
+   {
+    "ime": "Gizzmo Light",
+    "level": 59,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "gizzmo-light",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:36:24Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/167/18620071-avatar.jpg"
+   },
+   {
+    "ime": "Ibra Stabbington",
+    "level": 59,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "ibra-stabbington",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T17:16:13Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/36/19610404-avatar.jpg"
+   },
+   {
+    "ime": "Kain Promaja",
+    "level": 57,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "kain-promaja",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T09:47:55Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/208/404432-avatar.jpg"
+   },
+   {
+    "ime": "Medzikl Dotic",
+    "level": 55,
+    "klasa": "Warlock",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "medzikl-dotic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:53:34Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/61/4252477-avatar.jpg"
+   },
+   {
+    "ime": "Sathrian Lævateinn",
+    "level": 55,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "sathrian-lævateinn"
+   },
+   {
+    "ime": "Asdi Ara",
+    "level": 54,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "asdi-ara",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:46:08Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/67/542531-avatar.jpg"
+   },
+   {
+    "ime": "Vilgefortz Rathbone",
+    "level": 54,
+    "klasa": "Mage",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "vilgefortz-rathbone",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:26:32Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/248/13233144-avatar.jpg"
+   },
+   {
+    "ime": "Svetomir Morozhiv",
+    "level": 52,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "svetomir-morozhiv",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:59:56Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
+   },
+   {
+    "ime": "Smooth Shifter",
+    "level": 52,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "smooth-shifter",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:19:21Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/126/7250046-avatar.jpg"
+   },
+   {
+    "ime": "Djoka Sapotoka",
+    "level": 52,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "djoka-sapotoka",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T16:14:04Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/32/145540384-avatar.jpg"
+   },
+   {
+    "ime": "Dkevil Dkevil",
+    "level": 49,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "dkevil-dkevil",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T14:27:57Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/211/12813011-avatar.jpg"
+   },
+   {
+    "ime": "Tomatoboss Tomato",
+    "level": 48,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "tomatoboss-tomato",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:52:11Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/241/69348337-avatar.jpg"
+   },
+   {
+    "ime": "Cela Lock",
+    "level": 46,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "cela-lock",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T15:40:19Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/42/9384490-avatar.jpg"
+   },
+   {
+    "ime": "Zeliek Lightwraith",
+    "level": 45,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "zeliek-lightwraith",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-10T18:16:29Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/131/66768515-avatar.jpg"
+   },
+   {
+    "ime": "Metasploit Harness",
+    "level": 45,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "metasploit-harness",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T19:46:14Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
+   },
+   {
+    "ime": "Rammstein Kg",
+    "level": 44,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "rammstein-kg",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:26:12Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/40/12208168-avatar.jpg"
+   },
+   {
+    "ime": "Troloslav Sjekirko",
+    "level": 43,
+    "klasa": "Warrior",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "troloslav-sjekirko",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T00:48:15Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/106/170583402-avatar.jpg"
+   },
+   {
+    "ime": "Gangrenous Gittins",
+    "level": 42,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "gangrenous-gittins",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:13:38Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/226/6831586-avatar.jpg"
+   },
+   {
+    "ime": "Sole Sensei",
+    "level": 42,
+    "klasa": "Warrior",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "sole-sensei",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T20:35:01Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/255/7677951-avatar.jpg"
+   },
+   {
+    "ime": "Carobnjak Mirko",
+    "level": 42,
+    "klasa": "Mage",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "carobnjak-mirko",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:57:18Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/68/15915588-avatar.jpg"
+   },
+   {
+    "ime": "Vojko Vol",
+    "level": 42,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "vojko-vol",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T17:19:20Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/25/18394649-avatar.jpg"
+   },
+   {
+    "ime": "Kardinal Gjuro",
+    "level": 41,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "kardinal-gjuro",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T16:49:13Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/13031697-avatar.jpg"
+   },
+   {
+    "ime": "Shamke Totemic",
+    "level": 41,
+    "klasa": "Shaman",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "shamke-totemic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T16:42:35Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
+   },
+   {
+    "ime": "Saraon San",
+    "level": 40,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "saraon-san",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T18:31:12Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
+   },
+   {
+    "ime": "Petra Odgjorce",
+    "level": 40,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "petra-odgjorce",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:24:41Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
+   },
+   {
+    "ime": "Vorgath Moonash",
+    "level": 36,
+    "klasa": "Warlock",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "vorgath-moonash",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T19:48:47Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/71/9523271-avatar.jpg"
+   },
+   {
+    "ime": "Bota Krek",
+    "level": 36,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bota-krek",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T14:06:15Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
+   },
+   {
+    "ime": "Pisko Marko",
+    "level": 35,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "pisko-marko",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-11T01:50:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/209/11636433-avatar.jpg"
+   },
+   {
+    "ime": "Nosinger Totemovic",
+    "level": 35,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "nosinger-totemovic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T17:41:37Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
+   },
+   {
+    "ime": "Creditcard Securitycode",
+    "level": 35,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "creditcard-securitycode",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:22:56Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/176/19273136-avatar.jpg"
+   },
+   {
+    "ime": "Alerion Rottrage",
+    "level": 35,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "alerion-rottrage",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:31:06Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
+   },
+   {
+    "ime": "Daenerys Shadows",
+    "level": 35,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "daenerys-shadows",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T17:46:51Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
+   },
+   {
+    "ime": "Lagger Mk",
+    "level": 34,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "lagger-mk",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-06T13:14:28Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/6/55368966-avatar.jpg"
+   },
+   {
+    "ime": "Prijatelj Mitaar",
+    "level": 33,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "prijatelj-mitaar",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-02T16:32:21Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/240/127338480-avatar.jpg"
+   },
+   {
+    "ime": "Bahti Bazz",
+    "level": 32,
+    "klasa": "Warlock",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bahti-bazz",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:23:27Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/96/12378208-avatar.jpg"
+   },
+   {
+    "ime": "Sale Karakondzula",
+    "level": 32,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "sale-karakondzula",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-08T22:46:51Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/141/15056013-avatar.jpg"
+   },
+   {
+    "ime": "Grich Witch",
+    "level": 32,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "grich-witch",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:36:28Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/145/18666897-avatar.jpg"
+   },
+   {
+    "ime": "Skeletor Paymon",
+    "level": 32,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "skeletor-paymon",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:36:30Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/1/18817025-avatar.jpg"
+   },
+   {
+    "ime": "Satanailo Hellhammer",
+    "level": 32,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "satanailo-hellhammer",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-05T23:18:24Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/211/76109011-avatar.jpg"
+   },
+   {
+    "ime": "Katusy Bambusi",
+    "level": 31,
+    "klasa": "Mage",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "katusy-bambusi",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T17:57:47Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/233/15922153-avatar.jpg"
+   },
+   {
+    "ime": "Hakkan Cloudland",
+    "level": 31,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "hakkan-cloudland",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T18:27:00Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/72/97243976-avatar.jpg"
+   },
+   {
+    "ime": "Ambrose Mourne",
+    "level": 30,
+    "klasa": "Warrior",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "ambrose-mourne",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:33:08Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/34/4147490-avatar.jpg"
+   },
+   {
+    "ime": "Kroth Greenskinned",
+    "level": 30,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "kroth-greenskinned",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T19:34:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/216/87185624-avatar.jpg"
+   },
+   {
+    "ime": "Soo Monzz",
+    "level": 30,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "soo-monzz",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T18:51:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/73/112453193-avatar.jpg"
+   },
+   {
+    "ime": "Izilzha Nephilim",
+    "level": 30,
+    "klasa": "Hunter",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "izilzha-nephilim",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-30T17:55:13Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/153/113246105-avatar.jpg"
+   },
+   {
+    "ime": "Druzila Druza",
+    "level": 29,
+    "klasa": "Shaman",
+    "rasa": null,
+    "rang": 3,
+    "slug": "druzila-druza",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-28T01:14:53Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/215/101203159-avatar.jpg"
+   },
+   {
+    "ime": "Bilder Bilder",
+    "level": 28,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bilder-bilder",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T20:52:03Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/88/19604824-avatar.jpg"
+   },
+   {
+    "ime": "Mango Killa",
+    "level": 28,
+    "klasa": "Warrior",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "mango-killa",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-09T08:09:43Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/21/19929109-avatar.jpg"
+   },
+   {
+    "ime": "Dcm Zr",
+    "level": 28,
+    "klasa": "Mage",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "dcm-zr",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T18:42:34Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/226/178562786-avatar.jpg"
+   },
+   {
+    "ime": "Stanoje Glavash",
+    "level": 27,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "stanoje-glavash",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-28T00:42:29Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/236/26977260-avatar.jpg"
+   },
+   {
+    "ime": "Parpan Jopara",
+    "level": 27,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "parpan-jopara",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T12:40:37Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/36/54288676-avatar.jpg"
+   },
+   {
+    "ime": "Cesare Pacioffi",
+    "level": 26,
+    "klasa": "Mage",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "cesare-pacioffi",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-04T20:38:40Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/15/110986255-avatar.jpg"
+   },
+   {
+    "ime": "Qurton Mali",
+    "level": 25,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "qurton-mali",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:17:10Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/51/124744499-avatar.jpg"
+   },
+   {
+    "ime": "Svetloljub Mrtvanjski",
+    "level": 23,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "svetloljub-mrtvanjski",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T03:49:56Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/87/116038231-avatar.jpg"
+   },
+   {
+    "ime": "Infuzija Bustyaaxx",
+    "level": 22,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "infuzija-bustyaaxx",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-11T20:54:58Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/75/35829067-avatar.jpg"
+   },
+   {
+    "ime": "Contessa Kursar",
+    "level": 22,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "contessa-kursar",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-30T14:21:58Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/120/86697592-avatar.jpg"
+   },
+   {
+    "ime": "Minar Windfury",
+    "level": 21,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "minar-windfury",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-03T08:33:59Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/164/92351652-avatar.jpg"
+   },
+   {
+    "ime": "Koda Brokenhorn",
+    "level": 21,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "koda-brokenhorn",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T09:50:48Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/98/107002210-avatar.jpg"
+   },
+   {
+    "ime": "Woste Manijak",
+    "level": 20,
+    "klasa": "Warrior",
+    "rasa": null,
+    "rang": 3,
+    "slug": "woste-manijak",
+    "ilvl": 12,
+    "zadnjiLogin": "2026-11-22T20:06:32Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/206/19068366-avatar.jpg"
+   },
+   {
+    "ime": "Nisam Bugarin",
+    "level": 20,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "nisam-bugarin",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-30T23:01:30Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/139/135178891-avatar.jpg"
+   },
+   {
+    "ime": "Darthaniuss Ankhanub",
     "level": 18,
+    "klasa": "Hunter",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "darthaniuss-ankhanub",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-28T15:43:43Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/142/120488846-avatar.jpg"
+   },
+   {
+    "ime": "Shambulance Thethird",
+    "level": 17,
+    "klasa": "Shaman",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "shambulance-thethird",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:46:35Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/201/105384137-avatar.jpg"
+   },
+   {
+    "ime": "Kevin Calvin",
+    "level": 17,
+    "klasa": "Hunter",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "kevin-calvin",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-27T19:48:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/155/116638107-avatar.jpg"
+   },
+   {
+    "ime": "Polarni Prasac",
+    "level": 16,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "polarni-prasac",
+    "ilvl": null,
+    "zadnjiLogin": "2026-11-25T20:15:45Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/216/90886104-avatar.jpg"
+   },
+   {
+    "ime": "Boki Trinaest",
+    "level": 10,
+    "klasa": "Druid",
+    "rasa": null,
+    "rang": 3,
+    "slug": "boki-trinaest",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-01T21:44:03Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/73/148479049-avatar.jpg"
+   },
+   {
+    "ime": "Chibe Tamo",
+    "level": 26,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 4,
+    "slug": "chibe-tamo",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:58:49Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/142275513-avatar.jpg"
+   },
+   {
+    "ime": "Xunay Themage",
+    "level": 10,
     "klasa": "Mage",
     "rasa": "Troll",
     "rang": 4,
-    "slug": "janica-frostelich",
-    "ilvl": 12,
-    "zadnjiLogin": "2026-11-08T20:24:47Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/249/2574073-avatar.jpg"
+    "slug": "xunay-themage",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T23:38:50Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/75/119051083-avatar.jpg"
+   },
+   {
+    "ime": "Jinu Spiritwalker",
+    "level": 56,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 5,
+    "slug": "jinu-spiritwalker",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:58:09Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
+   },
+   {
+    "ime": "Zixka Wolfcaller",
+    "level": 52,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "zixka-wolfcaller",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T21:40:26Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/146/51755410-avatar.jpg"
+   },
+   {
+    "ime": "Samo Jako",
+    "level": 40,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 5,
+    "slug": "samo-jako",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:40:17Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/19/12819987-avatar.jpg"
+   },
+   {
+    "ime": "May Fair",
+    "level": 40,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 5,
+    "slug": "may-fair",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T12:37:36Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/94/13237342-avatar.jpg"
+   },
+   {
+    "ime": "Thrallok Earthbinder",
+    "level": 26,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "thrallok-earthbinder",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T19:59:26Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/144492294-avatar.jpg"
+   },
+   {
+    "ime": "Strujac Eddie",
+    "level": 25,
+    "klasa": "Mage",
+    "rasa": "Troll",
+    "rang": 5,
+    "slug": "strujac-eddie",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-11T14:42:32Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/82/162050642-avatar.jpg"
+   },
+   {
+    "ime": "Saman Shauliic",
+    "level": 23,
+    "klasa": "Shaman",
+    "rasa": "Tauren",
+    "rang": 5,
+    "slug": "saman-shauliic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T16:35:59Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/125/22484861-avatar.jpg"
+   },
+   {
+    "ime": "Elferiyon Nightfall",
+    "level": 20,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 5,
+    "slug": "elferiyon-nightfall",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T20:12:07Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/95/193217119-avatar.jpg"
+   },
+   {
+    "ime": "Veliki Shaban",
+    "level": 17,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "veliki-shaban",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T22:33:26Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/187/192996283-avatar.jpg"
+   },
+   {
+    "ime": "Mash Ina",
+    "level": 11,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "mash-ina",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-13T18:06:39Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/201/73522377-avatar.jpg"
+   },
+   {
+    "ime": "Occultist Lukadus",
+    "level": 11,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 5,
+    "slug": "occultist-lukadus",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-12T23:58:38Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/255/126481663-avatar.jpg"
+   },
+   {
+    "ime": "Calvin Brodalus",
+    "level": 6,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 5,
+    "slug": "calvin-brodalus"
    }
   ]
  },

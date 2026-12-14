@@ -38,7 +38,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 207,
+          "skill": 220,
           "phase": "stalno"
         }
       ],
@@ -2072,6 +2072,12 @@
       "character": "warrior",
       "profession": "Blacksmithing",
       "skill": 207
+    },
+    {
+      "date": "2026-12-14",
+      "character": "warrior",
+      "profession": "Blacksmithing",
+      "skill": 220
     }
   ],
   "flows": [
