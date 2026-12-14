@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-12T06:12:05Z",
+ "azurirano": "2026-12-14T22:43:43Z",
  "stavke": [
+  {
+   "datum": "2026-12-14T21:12:01Z",
+   "naslov": "WoW Forever Raid Items Update Incoming",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/389",
+   "izvor": "Blizzard",
+   "sazetak": "This change is now live, and all raid drops that we intended to update have now been updated.",
+   "oznake": [
+    "Raid"
+   ],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-12T05:56:24Z",
    "naslov": "WoW Forever Class Tuning Incoming - December 15",
@@ -19,17 +30,6 @@
    "sazetak": "We’re working on shoring up Warrior performance, especially in PvP situations where several spells are underperforming. With scheduled weekly maintenance next week, we’ll make the following changes. Classes Warrior Arms Spearing Strike now…",
    "oznake": [
     "Klase"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-12T01:35:54Z",
-   "naslov": "WoW Forever Raid Items Update Incoming",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
-   "izvor": "Blizzard",
-   "sazetak": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements…",
-   "oznake": [
-    "Raid"
    ],
    "vrsta": "vijest"
   },
