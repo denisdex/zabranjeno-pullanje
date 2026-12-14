@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-14T04:23:46Z",
+ "azurirano": "2026-12-14T06:25:26Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -994,7 +994,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-13T23:32:54Z",
+   "zadnjiLogin": "2026-12-14T06:22:39Z",
    "izvor": "Blizzard API",
    "talenti": [
     13,
@@ -1653,12 +1653,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 816
+     "n": 817
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 62.76923076923077
+     "n": 62.84615384615385
     },
     {
      "kat": "Quests",
@@ -1728,7 +1728,7 @@
     {
      "kat": "Professions",
      "ime": "Blacksmithing Plans learned",
-     "n": 96
+     "n": 94
     },
     {
      "kat": "Professions",
@@ -1743,7 +1743,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 224
+     "n": 225
     },
     {
      "kat": "Travel",
@@ -1781,6 +1781,7 @@
     "uLogu": [
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
+     "The Ectoplasmic Distiller",
      "Houses of the Holy",
      "Mother's Milk",
      "Elven Legends",
@@ -1792,7 +1793,6 @@
      "Pusillin and the Elder Azj'Tordin",
      "Bijou's Belongings",
      "The Lost Tablets of Mosh'aru",
-     "A Supernatural Device",
      "Ribbly Screwspigot",
      "The Darkstone Tablet",
      "Lethtendris's Web",
@@ -1807,7 +1807,7 @@
      "In Demand - Blackrock Legal Records",
      "Blackmaw Magic"
     ],
-    "zavrseno": 911
+    "zavrseno": 912
    },
    "mountovi": [
     "Brown Wolf"
@@ -1821,7 +1821,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-14T00:20:55Z"
+   "azurirano": "2026-12-14T06:25:26Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4787,7 +4787,7 @@
    "azurirano": "2026-12-14T02:22:02Z"
   }
  },
- "provjereno": "2026-12-14T04:23:46Z",
+ "provjereno": "2026-12-14T06:25:26Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 130,
@@ -4835,7 +4835,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T20:54:22Z",
+    "zadnjiLogin": "2026-12-14T04:47:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -4851,13 +4851,13 @@
    },
    {
     "ime": "Oko Sakato",
-    "level": 35,
+    "level": 36,
     "klasa": "Mage",
     "rasa": "Troll",
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T01:52:52Z",
+    "zadnjiLogin": "2026-12-14T05:12:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
@@ -4868,7 +4868,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T20:54:57Z",
+    "zadnjiLogin": "2026-12-14T04:45:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5011,7 +5011,7 @@
     "rang": 2,
     "slug": "dzonin-thevein",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T03:20:20Z",
+    "zadnjiLogin": "2026-12-14T06:18:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/187/18504123-avatar.jpg"
    },
    {
@@ -5033,7 +5033,7 @@
     "rang": 2,
     "slug": "trajanoff-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T00:39:38Z",
+    "zadnjiLogin": "2026-12-14T04:53:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
    },
    {
@@ -5110,7 +5110,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T23:32:54Z",
+    "zadnjiLogin": "2026-12-14T06:22:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5209,7 +5209,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T22:39:04Z",
+    "zadnjiLogin": "2026-12-14T06:19:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5242,7 +5242,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T02:18:13Z",
+    "zadnjiLogin": "2026-12-14T05:45:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5415,7 +5415,7 @@
     "rang": 3,
     "slug": "djoka-sapotoka",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T16:14:04Z",
+    "zadnjiLogin": "2026-12-14T04:58:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/32/145540384-avatar.jpg"
    },
    {
@@ -6058,13 +6058,13 @@
    },
    {
     "ime": "Jinu Spiritwalker",
-    "level": 56,
+    "level": 57,
     "klasa": "Shaman",
     "rasa": "Troll",
     "rang": 5,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T22:58:09Z",
+    "zadnjiLogin": "2026-12-14T04:35:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
