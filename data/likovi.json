@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-14T06:25:26Z",
+ "azurirano": "2026-12-14T08:27:13Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4787,7 +4787,7 @@
    "azurirano": "2026-12-14T02:22:02Z"
   }
  },
- "provjereno": "2026-12-14T06:25:26Z",
+ "provjereno": "2026-12-14T08:27:13Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 130,
@@ -4989,7 +4989,7 @@
     "rang": 2,
     "slug": "gangrena-stihija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T00:44:51Z",
+    "zadnjiLogin": "2026-12-14T07:45:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/97/82663521-avatar.jpg"
    },
    {
@@ -5209,7 +5209,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T06:19:52Z",
+    "zadnjiLogin": "2026-12-14T08:24:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5562,6 +5562,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/13031697-avatar.jpg"
    },
    {
+    "ime": "Petra Odgjorce",
+    "level": 41,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "petra-odgjorce",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-14T07:20:17Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
+   },
+   {
     "ime": "Shamke Totemic",
     "level": 41,
     "klasa": "Shaman",
@@ -5582,17 +5593,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-13T18:31:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
-   },
-   {
-    "ime": "Petra Odgjorce",
-    "level": 40,
-    "klasa": "Shaman",
-    "rasa": "Troll",
-    "rang": 3,
-    "slug": "petra-odgjorce",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-13T21:24:41Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
     "ime": "Vorgath Moonash",
