@@ -38,7 +38,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 242,
+          "skill": 251,
           "phase": "stalno"
         }
       ],
@@ -2102,6 +2102,12 @@
       "character": "rogue",
       "profession": "Engineering",
       "skill": 300
+    },
+    {
+      "date": "2026-12-15",
+      "character": "warrior",
+      "profession": "Blacksmithing",
+      "skill": 251
     }
   ],
   "flows": [
