@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-14T22:43:43Z",
+ "azurirano": "2026-12-15T02:48:09Z",
  "stavke": [
+  {
+   "datum": "2026-12-15T01:09:30Z",
+   "naslov": "WoW: Forever Hotfixes - December 14, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+   "izvor": "Blizzard",
+   "sazetak": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-14T21:12:01Z",
    "naslov": "WoW Forever Raid Items Update Incoming",
@@ -32,17 +43,6 @@
     "Klase"
    ],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-12T01:07:21Z",
-   "naslov": "WoW: Forever Hotfixes - December 11, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
-   "izvor": "Blizzard",
-   "sazetak": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-12-11T18:19:48Z",
