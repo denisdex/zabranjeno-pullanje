@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-15T12:57:40Z",
+ "azurirano": "2026-12-15T15:01:03Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -994,20 +994,20 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-15T11:02:42Z",
+   "zadnjiLogin": "2026-12-15T14:08:07Z",
    "izvor": "Blizzard API",
    "talenti": [
-    17,
-    34,
+    13,
+    38,
     0
    ],
    "specka": "Fury",
    "talentiPopis": [
     {
-     "ime": "Improved Heroic Strike",
-     "rang": 3,
+     "ime": "Deflection",
+     "rang": 2,
      "stablo": "Arms",
-     "opis": "Reduces the cost of your Heroic Strike ability by 3 Rage."
+     "opis": "Increases your Parry chance by 2%."
     },
     {
      "ime": "Improved Rend",
@@ -1035,15 +1035,9 @@
     },
     {
      "ime": "Deep Wounds",
-     "rang": 3,
-     "stablo": "Arms",
-     "opis": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec."
-    },
-    {
-     "ime": "Impale",
      "rang": 2,
      "stablo": "Arms",
-     "opis": "Increases the critical strike damage bonus of your abilities by 20%."
+     "opis": "Your critical strikes cause your opponent to Bleed, dealing 40% of your melee weapon's average damage over 12 sec."
     },
     {
      "ime": "Cruelty",
@@ -1064,6 +1058,12 @@
      "opis": "Increases your chance to hit with off-hand attacks by 10%."
     },
     {
+     "ime": "Blood Craze",
+     "rang": 3,
+     "stablo": "Fury",
+     "opis": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack."
+    },
+    {
      "ime": "Enrage",
      "rang": 5,
      "stablo": "Fury",
@@ -1082,22 +1082,22 @@
      "opis": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec."
     },
     {
-     "ime": "Improved Execute",
+     "ime": "Improved Berserker Rage",
      "rang": 2,
      "stablo": "Fury",
-     "opis": "Reduces the Rage cost of your Execute ability by 5."
-    },
-    {
-     "ime": "Improved Berserker Rage",
-     "rang": 1,
-     "stablo": "Fury",
-     "opis": "Your Berserker Rage ability will instantly generate 5 Rage and has a 50% chance to remove all movement impairing effects when activated."
+     "opis": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated."
     },
     {
      "ime": "Death Wish",
      "rang": 1,
      "stablo": "Fury",
      "opis": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec."
+    },
+    {
+     "ime": "Gore Drinker",
+     "rang": 2,
+     "stablo": "Fury",
+     "opis": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health."
     },
     {
      "ime": "Improved Whirlwind",
@@ -1285,15 +1285,15 @@
     "int": 27,
     "spi": 65,
     "armor": 3387,
-    "ap": 730,
+    "ap": 758,
     "spellPower": 0,
     "crit": 14.7,
     "spellCrit": 4.0,
     "rangedCrit": 4.0,
     "dodge": 5.74,
-    "parry": 5.04,
+    "parry": 7.04,
     "block": 5.04,
-    "dps": 89.2
+    "dps": 91.2
    },
    "reputacije": [
     {
@@ -1380,7 +1380,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 260
+     "n": 261
     },
     {
      "kat": "Consumables",
@@ -1420,6 +1420,11 @@
     {
      "kat": "Gear",
      "ime": "Mounts owned",
+     "n": 1
+    },
+    {
+     "kat": "Gear",
+     "ime": "Vanity pets owned",
      "n": 1
     },
     {
@@ -1530,7 +1535,7 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 16390
+     "n": 16417
     },
     {
      "kat": "Kills",
@@ -1540,7 +1545,7 @@
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 16144
+     "n": 16171
     },
     {
      "kat": "Creatures",
@@ -1550,7 +1555,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9335,
+     "n": 9358,
      "opis": "Humanoid"
     },
     {
@@ -1577,12 +1582,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7995
+     "n": 8021
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5248
+     "n": 5274
     },
     {
      "kat": "Killing Blows",
@@ -1593,7 +1598,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 138
+     "n": 139
     },
     {
      "kat": "Dungeons and Raids",
@@ -1653,12 +1658,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 820
+     "n": 821
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 58.57142857142857
+     "n": 58.642857142857146
     },
     {
      "kat": "Quests",
@@ -1743,7 +1748,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 235
+     "n": 237
     },
     {
      "kat": "Travel",
@@ -1764,7 +1769,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 105
+     "n": 106
     },
     {
      "kat": "Social",
@@ -1799,7 +1804,6 @@
      "The Love Potion",
      "Commander Gor'shak",
      "Egg Freezing",
-     "Kibler's Exotic Pets",
      "The Heart of the Mountain",
      "The Flesh Does Not Lie",
      "Defenders of Darrowshire",
@@ -1810,13 +1814,14 @@
      "Show Me the Money!",
      "Special Deliveries"
     ],
-    "zavrseno": 917
+    "zavrseno": 918
    },
    "mountovi": [
     "Brown Wolf"
    ],
    "petovi": [
-    "Mechanical Chicken"
+    "Mechanical Chicken",
+    "Worg Pup"
    ],
    "pvp": {
     "hk": 1,
@@ -1824,7 +1829,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-15T12:57:40Z"
+   "azurirano": "2026-12-15T15:01:03Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -3174,38 +3179,20 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-15T02:03:24Z",
+   "zadnjiLogin": "2026-12-15T13:25:13Z",
    "izvor": "Blizzard API",
    "talenti": [
-    12,
-    8,
-    31
+    0,
+    35,
+    16
    ],
-   "specka": "Retribution",
+   "specka": "Protection",
    "talentiPopis": [
     {
-     "ime": "Divine Strength",
-     "rang": 5,
-     "stablo": "Holy",
-     "opis": "Increases your Strength by 10%."
-    },
-    {
-     "ime": "Improved Seals",
-     "rang": 5,
-     "stablo": "Holy",
-     "opis": "Increases the damage done by your Seals and Judgements by 15%."
-    },
-    {
-     "ime": "Holy Conduit",
-     "rang": 2,
-     "stablo": "Holy",
-     "opis": "Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 40%."
-    },
-    {
-     "ime": "Divine Intellect",
+     "ime": "Redoubt",
      "rang": 5,
      "stablo": "Protection",
-     "opis": "Increases your total Intellect by 10%."
+     "opis": "Damaging melee attacks against you have a 10% chance to increase your chance to block by 30%.  Lasts 10 sec or 5 blocks."
     },
     {
      "ime": "Precision",
@@ -3214,10 +3201,76 @@
      "opis": "Improves your chance to hit by 3%."
     },
     {
-     "ime": "Benediction",
+     "ime": "Sacred Duty",
+     "rang": 2,
+     "stablo": "Protection",
+     "opis": "Reduces the cooldown of your Divine Shield, Divine Protection, and Templar's Bulwark spells by 60 sec, and reduces the duration of Forbearance by 10 sec."
+    },
+    {
+     "ime": "Templar's Bulwark",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 50 sec. Cannot be cast while Forbearance is active."
+    },
+    {
+     "ime": "Shield Specialization",
+     "rang": 2,
+     "stablo": "Protection",
+     "opis": "Increases the amount of damage absorbed by your shield by 30%, and gives your blocks a 100% chance to restore 4% of your maximum Mana.  May only occur once every 3 sec."
+    },
+    {
+     "ime": "Toughness",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Increases your armor value from items by 6%."
+    },
+    {
+     "ime": "Swift Judgement",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability."
+    },
+    {
+     "ime": "Improved Righteous Fury",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "While Righteous Fury is active, all damage taken is reduced by 12%."
+    },
+    {
+     "ime": "Anticipation",
+     "rang": 5,
+     "stablo": "Protection",
+     "opis": "Increases your Defense Skill by 20."
+    },
+    {
+     "ime": "Holy Shield",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Increases chance to block by 30% for 10 sec, and deals 69 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+    },
+    {
+     "ime": "Reckoning",
+     "rang": 5,
+     "stablo": "Protection",
+     "opis": "Gives you a 40% chance after Blocking and a 100% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec."
+    },
+    {
+     "ime": "Iron Creed",
+     "rang": 3,
+     "stablo": "Protection",
+     "opis": "Increases the threat generated by your Holy Strike ability by 30%. While Righteous Fury is active, Holy Strike also reduces your damage taken by 6% for 6 sec."
+    },
+    {
+     "ime": "Shieldsworn",
+     "rang": 1,
+     "stablo": "Protection",
+     "opis": "Reduces the cooldown of your Holy Strike ability by 4 sec. Additionally, Holy Strike now strikes with your shield, triggering your active Holy Shield and Shield Specialization talents without consuming their charges or triggering their cooldowns, and allowing you to Block spells for 6 sec."
+    },
+    {
+     "ime": "Deflection",
      "rang": 5,
      "stablo": "Retribution",
-     "opis": "Reduces the Mana cost of all instant cast spells and abilities by 10%."
+     "opis": "Increases your Parry chance by 5%."
     },
     {
      "ime": "Improved Judgement",
@@ -3238,18 +3291,6 @@
      "opis": "Gives your Judgement ability a 100% chance to return 60% of the Mana cost of the judged seal."
     },
     {
-     "ime": "Unyielding Faith",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Reduces the duration of Fear and Disorient effects on you by 15%."
-    },
-    {
-     "ime": "Seal of Command",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 129 to 132 Holy damage, 251 to 265 if the target is stunned or incapacitated."
-    },
-    {
      "ime": "Pursuit of Justice",
      "rang": 2,
      "stablo": "Retribution",
@@ -3260,36 +3301,6 @@
      "rang": 1,
      "stablo": "Retribution",
      "opis": "Increases the damage of your Holy Strike ability by 20% and causes it to refresh all Judgement effects on the target."
-    },
-    {
-     "ime": "Two-Handed Weapon Specialization",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Increases the Physical and Holy damage you deal by 6%, and reduces all threat you generate by 20% while a two-handed melee weapon is equipped."
-    },
-    {
-     "ime": "Repentance",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids."
-    },
-    {
-     "ime": "Vengeance",
-     "rang": 3,
-     "stablo": "Retribution",
-     "opis": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times."
-    },
-    {
-     "ime": "Champion of the Light",
-     "rang": 5,
-     "stablo": "Retribution",
-     "opis": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec."
-    },
-    {
-     "ime": "Unsealed Wrath",
-     "rang": 1,
-     "stablo": "Retribution",
-     "opis": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack."
     }
    ],
    "oprema": [
@@ -3440,47 +3451,47 @@
    ],
    "statovi": {
     "hp": 4686,
-    "resurs": 3152,
+    "resurs": 2987,
     "resursIme": "Mana",
-    "str": 222,
+    "str": 202,
     "agi": 85,
     "sta": 239,
-    "int": 128,
+    "int": 117,
     "spi": 109,
-    "armor": 5961,
-    "ap": 618,
-    "spellPower": 195,
+    "armor": 6308,
+    "ap": 606,
+    "spellPower": 119,
     "crit": 10.96,
-    "spellCrit": 11.64,
+    "spellCrit": 11.45,
     "rangedCrit": 0.84,
-    "dodge": 6.4,
-    "parry": 6.4,
-    "block": 8.4,
-    "dps": 69.8
+    "dodge": 7.2,
+    "parry": 12.2,
+    "block": 9.2,
+    "dps": 69.0
    },
    "reputacije": [
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 1676,
+     "vrijednost": 1726,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 5888,
+     "vrijednost": 6088,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 2297,
+     "vrijednost": 2347,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 2055,
+     "vrijednost": 2105,
      "max": 12000
     },
     {
@@ -3528,12 +3539,12 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 60
+     "n": 61
     },
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 55
+     "n": 56
     },
     {
      "kat": "Consumables",
@@ -3543,7 +3554,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 520
+     "n": 531
     },
     {
      "kat": "Consumables",
@@ -3568,7 +3579,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 24
+     "n": 25
     },
     {
      "kat": "Gear",
@@ -3683,17 +3694,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 17617
+     "n": 17697
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 14961
+     "n": 15039
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 17363
+     "n": 17443
     },
     {
      "kat": "Creatures",
@@ -3703,7 +3714,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9334,
+     "n": 9347,
      "opis": "Humanoid"
     },
     {
@@ -3730,12 +3741,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6049
+     "n": 6128
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 4639
+     "n": 4718
     },
     {
      "kat": "Killing Blows",
@@ -3746,7 +3757,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 135
+     "n": 136
     },
     {
      "kat": "Dungeons and Raids",
@@ -3806,7 +3817,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 760
+     "n": 768
     },
     {
      "kat": "Quests",
@@ -3816,7 +3827,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 178
+     "n": 179
     },
     {
      "kat": "Skills",
@@ -3886,7 +3897,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 280
+     "n": 287
     },
     {
      "kat": "Travel",
@@ -3907,7 +3918,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 46
+     "n": 47
     },
     {
      "kat": "Social",
@@ -3923,27 +3934,29 @@
    "questovi": {
     "uLogu": [
      "Mother's Milk",
-     "Aid from Moonglade",
      "Plagued Hatchlings",
      "For The Horde!",
      "The Great Ezra Grimm",
      "Operation: Death to Angerforge",
      "In Dreams",
+     "Craftsman's Writ: Heavy Scorpid Helm",
      "Winterfall Ritual Totem",
      "Summit Sentries",
      "Wake Memories",
      "Barkskin Beginnings",
-     "Cleansing Winds",
+     "Crystalline Elements",
      "Eyes of the Watchers",
-     "Mending Communications",
-     "Collection of Goods",
+     "An Earnest Proposition",
      "In Demand - Blackrock Legal Records",
+     "An Offering of Vengeance",
      "Windswept Wards",
      "Halt the Hail",
+     "Blackmaw Magic",
      "Swift as the Wind",
+     "Unstable Magic",
      "Shroud of the Winter Wilds"
     ],
-    "zavrseno": 845
+    "zavrseno": 855
    },
    "mountovi": [
     "Summon Warhorse",
@@ -3963,7 +3976,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-15T02:48:10Z"
+   "azurirano": "2026-12-15T15:01:03Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4791,7 +4804,7 @@
    "azurirano": "2026-12-15T12:57:40Z"
   }
  },
- "provjereno": "2026-12-15T12:57:40Z",
+ "provjereno": "2026-12-15T15:01:03Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 131,
@@ -4817,7 +4830,7 @@
     "rang": 1,
     "slug": "edo-majka",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T01:14:17Z",
+    "zadnjiLogin": "2026-12-15T14:31:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/195/7108291-avatar.jpg"
    },
    {
@@ -4872,7 +4885,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T12:10:43Z",
+    "zadnjiLogin": "2026-12-15T14:58:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -4971,7 +4984,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T00:35:33Z",
+    "zadnjiLogin": "2026-12-15T13:22:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5004,7 +5017,7 @@
     "rang": 2,
     "slug": "meglenia-uma",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T11:58:31Z",
+    "zadnjiLogin": "2026-12-15T13:00:50Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/126/11492734-avatar.jpg"
    },
    {
@@ -5092,7 +5105,7 @@
     "rang": 3,
     "slug": "klicc-klacc",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T12:58:41Z",
+    "zadnjiLogin": "2026-12-15T14:18:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/2/7078402-avatar.jpg"
    },
    {
@@ -5114,7 +5127,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T11:02:42Z",
+    "zadnjiLogin": "2026-12-15T14:08:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5147,7 +5160,7 @@
     "rang": 3,
     "slug": "krisp-baycon",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T21:46:53Z",
+    "zadnjiLogin": "2026-12-15T14:46:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/166/11313574-avatar.jpg"
    },
    {
@@ -5224,7 +5237,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T12:06:04Z",
+    "zadnjiLogin": "2026-12-15T13:35:34Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5301,7 +5314,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T02:03:24Z",
+    "zadnjiLogin": "2026-12-15T13:25:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -5334,7 +5347,7 @@
     "rang": 3,
     "slug": "fru-lica",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T12:39:37Z",
+    "zadnjiLogin": "2026-12-15T14:55:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/234/140485098-avatar.jpg"
    },
    {
@@ -5551,7 +5564,8 @@
     "rang": 3,
     "slug": "carobnjak-mirko",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T18:05:10Z"
+    "zadnjiLogin": "2026-12-14T18:05:10Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/68/15915588-avatar.jpg"
    },
    {
     "ime": "Vojko Vol",
@@ -5583,7 +5597,7 @@
     "rang": 3,
     "slug": "shamke-totemic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T20:53:15Z",
+    "zadnjiLogin": "2026-12-15T13:32:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
    },
    {
@@ -5693,7 +5707,7 @@
     "rang": 3,
     "slug": "daenerys-shadows",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T13:34:30Z",
+    "zadnjiLogin": "2026-12-15T13:56:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
@@ -5781,7 +5795,7 @@
     "rang": 3,
     "slug": "ambrose-mourne",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T12:53:51Z",
+    "zadnjiLogin": "2026-12-15T14:29:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/34/4147490-avatar.jpg"
    },
    {
@@ -5814,7 +5828,7 @@
     "rang": 3,
     "slug": "kroth-greenskinned",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T12:27:50Z",
+    "zadnjiLogin": "2026-12-15T13:56:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/216/87185624-avatar.jpg"
    },
    {
@@ -6012,7 +6026,7 @@
     "rang": 3,
     "slug": "elferiyon-nightfall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-14T23:22:17Z",
+    "zadnjiLogin": "2026-12-15T13:59:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/95/193217119-avatar.jpg"
    },
    {
@@ -6116,13 +6130,13 @@
    },
    {
     "ime": "Zixka Wolfcaller",
-    "level": 53,
+    "level": 54,
     "klasa": "Hunter",
     "rasa": "Orc",
     "rang": 5,
     "slug": "zixka-wolfcaller",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T07:12:32Z",
+    "zadnjiLogin": "2026-12-15T13:08:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/146/51755410-avatar.jpg"
    },
    {
