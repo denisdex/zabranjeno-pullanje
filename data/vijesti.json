@@ -9,8 +9,17 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-15T23:15:01Z",
+ "azurirano": "2026-12-16T01:16:50Z",
  "stavke": [
+  {
+   "datum": "2026-12-16T00:04:43Z",
+   "naslov": "The WoW Forever Patch 1.60.2 Public Test Realm",
+   "link": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142/1",
+   "izvor": "Blizzard",
+   "sazetak": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and…",
+   "oznake": [],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-15T21:50:23Z",
    "naslov": "WoW: Forever Hotfixes - December 15, 2026",
