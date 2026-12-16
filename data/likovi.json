@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-16T03:18:04Z",
+ "azurirano": "2026-12-16T05:19:47Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4803,7 +4803,7 @@
    "azurirano": "2026-12-15T23:15:01Z"
   }
  },
- "provjereno": "2026-12-16T03:18:04Z",
+ "provjereno": "2026-12-16T05:19:47Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 131,
@@ -4851,7 +4851,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T21:01:08Z",
+    "zadnjiLogin": "2026-12-16T04:50:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -4884,7 +4884,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T21:16:46Z",
+    "zadnjiLogin": "2026-12-16T04:45:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -4928,7 +4928,7 @@
     "rang": 2,
     "slug": "spart-ironwall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T19:20:38Z",
+    "zadnjiLogin": "2026-12-16T04:07:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/2674716-avatar.jpg"
    },
    {
@@ -4950,7 +4950,7 @@
     "rang": 2,
     "slug": "atakama-thunderstorm",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-15T21:05:01Z",
+    "zadnjiLogin": "2026-12-16T03:55:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/250/7393018-avatar.jpg"
    },
    {
@@ -5666,6 +5666,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
    },
    {
+    "ime": "Creditcard Securitycode",
+    "level": 37,
+    "klasa": "Rogue",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "creditcard-securitycode",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-16T05:14:14Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/176/19273136-avatar.jpg"
+   },
+   {
     "ime": "Pisko Marko",
     "level": 36,
     "klasa": "Druid",
@@ -5675,17 +5686,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-15T00:10:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/209/11636433-avatar.jpg"
-   },
-   {
-    "ime": "Creditcard Securitycode",
-    "level": 36,
-    "klasa": "Rogue",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "creditcard-securitycode",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-15T20:39:16Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/176/19273136-avatar.jpg"
    },
    {
     "ime": "Bota Krek",
@@ -5783,7 +5783,7 @@
     "rang": 3,
     "slug": "bahti-bazz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-13T20:23:27Z",
+    "zadnjiLogin": "2026-12-16T04:39:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/96/12378208-avatar.jpg"
    },
    {
