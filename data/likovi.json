@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-17T05:51:00Z",
+ "azurirano": "2026-12-17T07:52:54Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -994,7 +994,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-16T22:40:24Z",
+   "zadnjiLogin": "2026-12-17T07:39:49Z",
    "izvor": "Blizzard API",
    "talenti": [
     17,
@@ -1150,10 +1150,10 @@
     },
     {
      "slot": "Waist",
-     "ime": "Omokk's Girth Restrainer",
+     "ime": "Brigam Girdle",
      "kvaliteta": "rare",
-     "wowhead": 13959,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132502.jpg"
+     "wowhead": 13142,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg"
     },
     {
      "slot": "Legs",
@@ -1216,26 +1216,24 @@
     },
     {
      "slot": "Back",
-     "ime": "Deep River Cloak",
-     "kvaliteta": "uncommon",
-     "wowhead": 15789,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg"
+     "ime": "Howler's Furs",
+     "kvaliteta": "rare",
+     "wowhead": 272414,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg"
     },
     {
      "slot": "Main Hand",
      "ime": "Tooth of Eranikus",
      "kvaliteta": "rare",
      "wowhead": 10837,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
-     "enchant": "Sharpened +8"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Thrash Blade",
      "kvaliteta": "rare",
      "wowhead": 17705,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "enchant": "Sharpened +8"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Ranged",
@@ -1278,24 +1276,24 @@
     }
    ],
    "statovi": {
-    "hp": 4469,
+    "hp": 4619,
     "resurs": 100,
     "resursIme": "Rage",
     "str": 224,
-    "agi": 109,
-    "sta": 204,
+    "agi": 98,
+    "sta": 214,
     "int": 27,
     "spi": 72,
-    "armor": 3368,
-    "ap": 696,
+    "armor": 3372,
+    "ap": 752,
     "spellPower": 0,
-    "crit": 16.45,
-    "spellCrit": 5.0,
-    "rangedCrit": 6.0,
-    "dodge": 5.49,
+    "crit": 14.9,
+    "spellCrit": 4.0,
+    "rangedCrit": 5.0,
+    "dodge": 4.94,
     "parry": 5.04,
     "block": 5.04,
-    "dps": 90.1
+    "dps": 90.8
    },
    "reputacije": [
     {
@@ -1771,7 +1769,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 107
+     "n": 108
     },
     {
      "kat": "Social",
@@ -1810,6 +1808,7 @@
      "The Ranger Lord's Behest",
      "Operation: Death to Angerforge",
      "The Great Ezra Grimm",
+     "In Demand - Titan Relics",
      "Zaeldarr the Outcast",
      "Houses of the Holy",
      "Elven Legends"
@@ -1829,7 +1828,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-16T23:43:30Z"
+   "azurirano": "2026-12-17T07:52:54Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4799,10 +4798,10 @@
    "azurirano": "2026-12-15T23:15:01Z"
   }
  },
- "provjereno": "2026-12-17T05:51:00Z",
+ "provjereno": "2026-12-17T07:52:54Z",
  "guild": {
   "ime": "TITAN FOREVER",
-  "clanova": 134,
+  "clanova": 135,
   "osnovan": "2026-11-06T06:55:31Z",
   "ruleset": "Normal",
   "roster": [
@@ -4814,7 +4813,7 @@
     "rang": 0,
     "slug": "shadowko-titan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T20:39:14Z",
+    "zadnjiLogin": "2026-12-17T07:00:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/252/11552764-avatar.jpg"
    },
    {
@@ -4836,7 +4835,7 @@
     "rang": 1,
     "slug": "zaz-baz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T23:51:25Z",
+    "zadnjiLogin": "2026-12-17T06:06:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19090189-avatar.jpg"
    },
    {
@@ -4863,13 +4862,13 @@
    },
    {
     "ime": "Oko Sakato",
-    "level": 39,
+    "level": 40,
     "klasa": "Mage",
     "rasa": "Troll",
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T02:48:15Z",
+    "zadnjiLogin": "2026-12-17T06:04:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
@@ -4880,7 +4879,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T01:05:23Z",
+    "zadnjiLogin": "2026-12-17T06:52:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5155,7 +5154,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T22:40:24Z",
+    "zadnjiLogin": "2026-12-17T07:39:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5287,7 +5286,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T22:37:30Z",
+    "zadnjiLogin": "2026-12-17T07:40:27Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5388,6 +5387,17 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-16T22:23:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/67/542531-avatar.jpg"
+   },
+   {
+    "ime": "Edifier Porsche",
+    "level": 56,
+    "klasa": "Hunter",
+    "rasa": null,
+    "rang": 3,
+    "slug": "edifier-porsche",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-17T05:57:39Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/152/19810968-avatar.jpg"
    },
    {
     "ime": "Medzikl Dotic",
@@ -5581,7 +5591,7 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T22:27:49Z",
+    "zadnjiLogin": "2026-12-17T07:34:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
@@ -5680,7 +5690,7 @@
     "rang": 3,
     "slug": "daenerys-shadows",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T22:28:05Z",
+    "zadnjiLogin": "2026-12-17T07:05:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
@@ -5702,7 +5712,7 @@
     "rang": 3,
     "slug": "bota-krek",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T12:17:12Z",
+    "zadnjiLogin": "2026-12-17T07:16:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
    },
    {
@@ -5812,7 +5822,7 @@
     "rang": 3,
     "slug": "hakkan-cloudland",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T21:23:11Z",
+    "zadnjiLogin": "2026-12-17T06:50:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/72/97243976-avatar.jpg"
    },
    {
