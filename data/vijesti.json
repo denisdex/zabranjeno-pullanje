@@ -9,8 +9,19 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-16T03:18:04Z",
+ "azurirano": "2026-12-17T03:47:54Z",
  "stavke": [
+  {
+   "datum": "2026-12-17T01:45:41Z",
+   "naslov": "WoW: Forever Hotfixes - December 16, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+   "izvor": "Blizzard",
+   "sazetak": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-16T02:13:28Z",
    "naslov": "WoW: Forever Additional Raid Adjustments - December 16",
@@ -29,17 +40,6 @@
    "izvor": "Blizzard",
    "sazetak": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and…",
    "oznake": [],
-   "vrsta": "patch"
-  },
-  {
-   "datum": "2026-12-15T21:50:23Z",
-   "naslov": "WoW: Forever Hotfixes - December 15, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/26",
-   "izvor": "Blizzard",
-   "sazetak": "December 15, 2026 Classes Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in…",
-   "oznake": [
-    "Hotfix"
-   ],
    "vrsta": "patch"
   },
   {
