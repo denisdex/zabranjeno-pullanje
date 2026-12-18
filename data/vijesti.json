@@ -9,8 +9,17 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-18T02:16:57Z",
+ "azurirano": "2026-12-18T18:32:28Z",
  "stavke": [
+  {
+   "datum": "2026-12-18T18:09:20Z",
+   "naslov": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
+   "link": "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
+   "izvor": "Wowhead",
+   "sazetak": "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
+   "oznake": [],
+   "vrsta": "vijest"
+  },
   {
    "datum": "2026-12-18T01:04:17Z",
    "naslov": "WoW: Forever Hotfixes - December 17, 2026",
@@ -300,15 +309,6 @@
    "link": "https://www.wowhead.com/news=383056/boat-and-zeppelin-paths-added-to-wowheads-wow-forever-world-map-tool",
    "izvor": "Wowhead",
    "sazetak": "Want some help getting around the world? Our WoW: Forever World Map Tool has been updated and now shows boats and Zeppelin paths in WoW: Forever! Continue reading »",
-   "oznake": [],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-20T20:49:40Z",
-   "naslov": "Wowhead's New WoW: Forever World Map Tool Now Live",
-   "link": "https://www.wowhead.com/news=382990/wowheads-new-wow-forever-world-map-tool-now-live",
-   "izvor": "Wowhead",
-   "sazetak": "Want to check out the world of WoW: Forever but haven't been able to get into the Beta yet? Check out Wowhead's new World Map tool! Continue reading »",
    "oznake": [],
    "vrsta": "vijest"
   }
