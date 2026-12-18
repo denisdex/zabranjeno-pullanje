@@ -208,7 +208,12 @@ window.HORDE = {
         { od: 42, do: 60, tekst: "Solo: Seal of the Crusader, Judgement jednom, pa Seal of Righteousness i Judgement na cooldown. Command ili Righteousness, ne oba." },
         { od: 42, do: 60, tekst: "Cleanse skida magic, poison i disease (Purify više ne treba). Curse ne možeš skinuti: to rade mage i druid." },
         { od: 45, do: 60, tekst: "Prije pulla pogledaj PallyPower: crven gumb znači da fali aura, seal, Righteous Fury ili nečiji blessing." },
-        { od: 45, do: 60, tekst: "Cell: desni klik na okvir baci Cleanse, Shift/Ctrl + desni heal. Ljubičast okvir je curse, javi mageu ili druidu." }
+        { od: 45, do: 60, tekst: "Cell: desni klik na okvir baci Cleanse, Shift/Ctrl + desni heal. Ljubičast okvir je curse, javi mageu ili druidu." },
+        { od: 60, do: 60, tekst: "Prot jedna meta: Seal of Fury upaljen, Judgement čim se otvori (to je i taunt, domet 10 m), Holy Shield, Holy Strike, Exorcism na undead i demone, Consecration ako ima mane." },
+        { od: 60, do: 60, tekst: "Prot pack: Consecration pod skupljene mobove (puna šteta na prva 4), Holy Shield, pa Judgement na onog kojeg DPS prvi tuče." },
+        { od: 60, do: 60, tekst: "Nemaš interrupt ni AoE taunt: opasan cast prekidaš samo Hammer of Justice." },
+        { od: 60, do: 60, tekst: "Templar's Bulwark i Divine Shield dijele Forbearance: iza Bulwarka ide Lay on Hands, ne bubble." },
+        { od: 60, do: 60, tekst: "Cilj je 440 Defensea: tada te raid boss više ne može critati. Tek onda hit, pa Stamina i block." }
       ],
       zadaci: [
         { naziv: "Mining for Dummies quest u startnoj zoni, pa Mining i Herbalism; Righteous Fury u svakom dungeonu", od: 1, do: 10, gotovo: false },
@@ -219,8 +224,8 @@ window.HORDE = {
         { naziv: "Wolfsbane class quest iz The Sepulchera prije Deadminesa, BFD-a i SFK-a", od: 20, do: 30, gotovo: false },
         { naziv: "Skupljaj tank opremu (štit, Stamina) za drugi spec", od: 30, do: 40, gotovo: false },
         { naziv: "Summon Warhorse i Unsealed Wrath odmah na 40", od: 40, do: 41, gotovo: false },
-        { naziv: "Dual spec: Protection tank i Retribution; od sad i Intellect", od: 40, do: 42, gotovo: false },
-        { naziv: "Tankaj devilsaure u Un'Goru, Niksa skina, koža ide Žugi", od: 40, do: 60, gotovo: false },
+        { naziv: "Dual spec: Protection tank i Retribution; od sad i Intellect", od: 40, do: 42, gotovo: true },
+        { naziv: "Tankaj devilsaure u Un'Goru, Niksa skina, koža ide Žugi", od: 40, do: 60, gotovo: true },
         { naziv: "Un'Goro iz Marshal's Refugea", od: 50, do: 53, gotovo: true },
         { naziv: "Felwood iz Bloodvenom Posta, usput Mithril; pa Winterspring ili Western Plaguelands oko 55", od: 52, do: 56, gotovo: false },
         { naziv: "BS 186–200: Heavy Mithril Gauntlet (6 Mithril Bar + 4 Mageweave), oko 85 Mithril Bar i 56 Mageweavea", od: 50, do: 56, gotovo: false },
@@ -228,16 +233,24 @@ window.HORDE = {
         { naziv: "BS 200: Artisan Blacksmithing kod Brikka Keencrafta u Booty Bayu, inače staješ na 225", od: 50, do: 58, gotovo: false },
         { naziv: "BS 200: Armorsmith quest kod Okothosa Ironragera (Orgrimmar 79.8, 23.8): 4 Ornate Mithril Helm, 2 Boots, 1 Breastplate", od: 50, do: 58, gotovo: false },
         { naziv: "BS 200–225: kod Brikka Keencrafta (Booty Bay) Artisan 5 g, Mithril Plate Pants (12 Mithril Bar) do 205, pa Mithril Coif ili Heavy Mithril Breastplate (16 Mithril Bar)", od: 50, do: 58, gotovo: false },
-        { naziv: "BS 225–240: opet kod Brikka: Heavy Mithril Boots (14 Mithril Bar + 4 Thick Leather) i Dense Sharpening Stone (1 Dense Stone) do 235; iznad 240 trebaju planovi iz dropa ili questa (Thorium Belt/Bracers s AH-a)", od: 52, do: 60, gotovo: false },
-        { naziv: "BS 245–260 s vlastitim Thoriumom: questaj Un'Goro, Burning Steppes i Felwood i usput kopaj; Mining 250, topi Thorium, Blue Power Crystal skupljaj s kristala u Un'Gorou; Thorium Bracers narančasti do 250, žuti do 260 (oko 17 komada, 204 Thorium Bara)", od: 54, do: 60, gotovo: false },
+        { naziv: "BS 225–240: opet kod Brikka: Heavy Mithril Boots (14 Mithril Bar + 4 Thick Leather) i Dense Sharpening Stone (1 Dense Stone) do 235; iznad 240 trebaju planovi iz dropa ili questa (Thorium Belt/Bracers s AH-a)", od: 52, do: 60, gotovo: true },
+        { naziv: "BS 245–260 s vlastitim Thoriumom: questaj Un'Goro, Burning Steppes i Felwood i usput kopaj; Mining 250, topi Thorium, Blue Power Crystal skupljaj s kristala u Un'Gorou; Thorium Bracers narančasti do 250, žuti do 260 (oko 17 komada, 204 Thorium Bara)", od: 54, do: 60, gotovo: true },
         { naziv: "A Taste of Flame: molt Cyrusu (Burning Steppes 94.8, 31.6), pa Bael'Gar u BRD-u", od: 52, do: 58, gotovo: false },
         { naziv: "The Knight of Mourning (Tirisfal 17.5, 67.5), pa The Reliquary of Tyr; solo oko 56", od: 55, do: 60, gotovo: false },
-        { naziv: "Paladin questovi na 60: Due Sacrifice, Exorcising Terrordale, Justice and Retribution (epski konj)", od: 60, do: 60, gotovo: false },
-        { naziv: "Pre-raid BiS lista s profila, Lionheart Helm kao cilj", od: 58, do: 60, gotovo: false }
+        { naziv: "Paladin questovi na 60: Due Sacrifice, Exorcising Terrordale, Justice and Retribution (epski konj)", od: 60, do: 60, gotovo: true },
+        { naziv: "Pre-raid BiS lista s profila, Lionheart Helm kao cilj", od: 58, do: 60, gotovo: true },
+        { naziv: "Mining do 300 u Winterspringu: Thorium krug od /way 55.7 44.3, od 275 Rich Thorium u špiljama Winterfall (68.6 37.4), Mazthoril (55.7 51.6) i Darkwhisper (59.5 77.6); Potion of Winterspring Shrouding prije špilje", od: 60, do: 60, gotovo: false },
+        { naziv: "BS 275–300: Thorium Leggings (26 Thorium Bar i 4 Red Power Crystal po komadu), od 250 Thorium topiš sam", od: 60, do: 60, gotovo: false },
+        { naziv: "Durotar Supply (Gor'mak i Dokimi, Crossroads): Friendly za Warder's Pauldrons, Honored za Waistguard, Wristguards i Sabatons", od: 60, do: 60, gotovo: false },
+        { naziv: "LBRS: Seal of Ascension (Unadorned Seal i tri gema), pa ključ kod Emberstrifea i UBRS za Draconian Deflector, Gyth's Skull i Mastersmith's Hammer", od: 60, do: 60, gotovo: false },
+        { naziv: "Tarnished Undermine Reali kod Pix Xizzixa (Booty Bay): Ring of Awareness 75, Libram of Law 50, Defender's Grip Stabilizer 125", od: 60, do: 60, gotovo: false },
+        { naziv: "Hyjal solo: lanac za Horn of Ve'han (Ketharas), usput rep s Guardians of Hyjal, Watchersima i Barkskin Burrowom", od: 60, do: 60, gotovo: false },
+        { naziv: "Scholomance (Deathbone, Band of the Steadfast Hero), Stratholme Live (Legplates of Vigilance), DM North tribute (Redoubt Cloak), BRD (Force of Will)", od: 60, do: 60, gotovo: false },
+        { naziv: "Charger gotov 18. 12.", od: 60, do: 60, gotovo: true }
       ],
       profil: {
-        specka: "Retribution (leveling)", talenti: [12, 8, 31], plan: true,
-        opisBuilda: "Ret za levelanje po Mobalytics guideu: 12 Holy, 8 Protection, 31 Retribution. Ključno Seal of Command na 22 i Unsealed Wrath na 40. Dungeone se može tankati i s Retom; na 40 dual spec, jedan spec za tank.",
+        specka: "Protection (tank)", talenti: [0, 35, 16], plan: true,
+        opisBuilda: "Na 60 dual spec: Protection 0/35/16 za grupu i raid (set Team), Retribution 12/8/31 za solo i farmu (set Solo). Prot bez Anticipation 5/5 nema 440 Defensea. Leveling vodič ispod ostaje za referencu.",
         vodic: { naziv: "Paladin Leveling Guide 1–60", url: "https://mobalytics.gg/wow-forever/classes/paladin-leveling-guide", izvor: "Mobalytics · yumytv · 2. 11. 2026.",
           uvod: "Ret za levelanje: jaki udarci oružjem, seali, Judgement i Holy Strike, puno izdržljivosti pa malo sjedenja. S Retom se može tankati i healati dungeone; na 60 prelaziš na pravi tank ili heal build.",
           snage: ["Može tank, heal ili DPS", "Jaki buffovi za grupu i hitne tipke (Lay on Hands, Divine Shield, Blessing of Protection)", "Besplatan mount na 40"],
@@ -323,14 +336,25 @@ window.HORDE = {
           ] },
         oprema: [],
         ciljevi: [
-          { ime: "Arcanite Reaper", slot: "Main Hand", kvaliteta: "rare", ikona: "inv_axe_09", wowhead: 12784, izvor: "Blacksmithing", gotovo: false },
-          { ime: "Lionheart Helm", slot: "Head", kvaliteta: "epic", ikona: "inv_helmet_36", wowhead: 12640, izvor: "Blacksmithing", gotovo: false },
-          { ime: "Savage Gladiator Chain", slot: "Chest", kvaliteta: "epic", ikona: "inv_chest_chain_15", wowhead: 11726, izvor: "Blackrock Depths", gotovo: false },
-          { ime: "Cape of the Black Baron", slot: "Back", kvaliteta: "rare", ikona: "inv_misc_cape_20", wowhead: 13340, izvor: "Stratholme", gotovo: false },
-          { ime: "Hand of Justice", slot: "Trinket", kvaliteta: "rare", ikona: "inv_jewelry_talisman_01", wowhead: 11815, izvor: "Blackrock Depths", gotovo: false },
-          { ime: "Blackhand's Breadth", slot: "Trinket", kvaliteta: "rare", ikona: "inv_misc_armorkit_09", wowhead: 13965, izvor: "Upper Blackrock Spire", gotovo: false }
+          { ime: "Draconian Deflector", slot: "Shield", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/134966.jpg", wowhead: 12602, izvor: "UBRS, Drakkisath", gotovo: false },
+          { ime: "Gyth's Skull", slot: "Head", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg", wowhead: 12952, izvor: "UBRS, Gyth", gotovo: false },
+          { ime: "Horn of Ve'han", slot: "Neck", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg", wowhead: 275736, izvor: "Hyjal, quest Work Well Done", gotovo: false },
+          { ime: "Warder's Pauldrons", slot: "Shoulder", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg", wowhead: 250578, izvor: "Blacksmithing, Durotar Supply", gotovo: false },
+          { ime: "Redoubt Cloak", slot: "Back", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133773.jpg", wowhead: 18495, izvor: "Dire Maul North, tribute", gotovo: false },
+          { ime: "Deathbone Chestplate", slot: "Chest", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/132637.jpg", wowhead: 14624, izvor: "Scholomance", gotovo: false },
+          { ime: "Warder's Wristguards", slot: "Wrist", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg", wowhead: 250583, izvor: "Blacksmithing, Durotar Supply", gotovo: false },
+          { ime: "Deathbone Gauntlets", slot: "Hands", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/132962.jpg", wowhead: 14622, izvor: "Scholomance", gotovo: false },
+          { ime: "Warder's Waistguard", slot: "Waist", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/132518.jpg", wowhead: 250573, izvor: "Blacksmithing, Durotar Supply", gotovo: false },
+          { ime: "Legplates of Vigilance", slot: "Legs", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg", wowhead: 22328, izvor: "Stratholme Live", gotovo: false },
+          { ime: "Warder's Sabatons", slot: "Feet", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/457760.jpg", wowhead: 250563, izvor: "Blacksmithing, Durotar Supply", gotovo: false },
+          { ime: "Ring of Awareness", slot: "Finger", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg", wowhead: 272409, izvor: "75 Tarnished Undermine Reala", gotovo: false },
+          { ime: "Band of the Steadfast Hero", slot: "Finger", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg", wowhead: 22331, izvor: "Scholomance, Kormok", gotovo: false },
+          { ime: "Defender's Grip Stabilizer", slot: "Trinket", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg", wowhead: 272440, izvor: "125 Tarnished Undermine Reala", gotovo: false },
+          { ime: "Force of Will", slot: "Trinket", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg", wowhead: 11810, izvor: "BRD, General Angerforge", gotovo: false },
+          { ime: "Mastersmith's Hammer", slot: "Main Hand", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133043.jpg", wowhead: 18048, izvor: "UBRS, Goraluk", gotovo: false },
+          { ime: "Libram of Law", slot: "Relic", kvaliteta: "rare", ikona: "https://render.worldofwarcraft.com/forever-eu/icons/56/133736.jpg", wowhead: 272435, izvor: "50 Tarnished Undermine Reala", gotovo: false }
         ],
-        biljeske: "Tank grupe: jedini smije pullati. Righteous Fury uključen u dungeonu."
+        biljeske: "Tank grupe: jedini smije pullati. Righteous Fury uključen u dungeonu. Ciljevi su Prot pre-raid oprema za Barrow Deeps i Hyjal Summit (foreverstacks i Conquest Capped, 12. do 18. 12.)."
       } }
   ],
 

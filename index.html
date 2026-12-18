@@ -3639,6 +3639,8 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
       Ranged: "M6 4c6 3 6 13 0 16 M6 4v16 M6 12h13 M16 9l3 3-3 3"
     };
     function silueta(slot) { return '<svg class="sil" viewBox="0 0 24 24" aria-hidden="true"><path d="' + (SIL[slot] || SIL["Trinket 1"]) + '"/></svg>'; }
+    // Forever je dodao predmete s ID-jem od 200000 naviše; Wowhead Classic ih nema, pa ti idu na Forever bazu
+    function itemUrl(id) { return id >= 200000 ? "https://forever.warcraftdb.com/data/item/" + id : "https://www.wowhead.com/classic/item=" + id; }
     function ikona(o, slot) {
       var q = KVALITETA[(o && o.kvaliteta) || "common"] || KVALITETA.common;
       var img = o && o.ikona ? '<img src="' + (/^https:/.test(o.ikona) ? esc(o.ikona) : "https://wow.zamimg.com/images/wow/icons/large/" + esc(o.ikona) + ".jpg") + '" alt="" loading="lazy" onerror="this.remove()">' : "";
@@ -3648,7 +3650,7 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
       var unutra = ikona(o, slot) + '<span class="sl-t"><b' + (o ? ' style="color:' + (KVALITETA[o.kvaliteta] || KVALITETA.common) + '"' : "") + ">" + (o ? esc(o.ime) : "prazno") + '</b><span class="mono">' + esc(slot) + "</span></span>";
       if (!o) return '<div class="sl">' + unutra + "</div>";
       var tt = ttAttr({ ime: o.ime, boja: KVALITETA[o.kvaliteta] || KVALITETA.common, oznaka: "Oprema", redovi: [slot + " · " + (KVAL_IME[o.kvaliteta] || "Common") + (o.ilvl ? " · ilvl " + o.ilvl : ""), o.enchant || "", o.izvor ? "Izvor: " + o.izvor : ""] }, !o.wowhead);
-      return o.wowhead ? '<a class="sl" href="https://www.wowhead.com/classic/item=' + o.wowhead + '" target="_blank" rel="noopener"' + tt + ">" + unutra + "</a>" : '<div class="sl"' + tt + ">" + unutra + "</div>";
+      return o.wowhead ? '<a class="sl" href="' + itemUrl(o.wowhead) + '" target="_blank" rel="noopener"' + tt + ">" + unutra + "</a>" : '<div class="sl"' + tt + ">" + unutra + "</div>";
     }
     var KVALITETA = { poor: "#9d9d9d", common: "#ffffff", uncommon: "#1eff00", rare: "#0070dd", epic: "#a335ee", legendary: "#ff8000" };
     var box = $("prof"), body = $("profBody"), panel = box.querySelector(".prof-panel"), otvorenKlikom = false, zadnjiFokus = null;
@@ -3890,7 +3892,7 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
             var unutra = ikona(c, c.slot) + '<span class="sl-t"><b style="color:' + q + '">' + esc(c.ime) + '</b><span class="mono">' + esc(c.slot || "") + (c.izvor ? " · " + esc(c.izvor) : "") + "</span></span>" +
               '<i class="ck" aria-label="' + (c.gotovo ? "imam" : "nemam") + '"></i>';
             var tt = ttAttr({ ime: c.ime, boja: q, oznaka: "Pre-raid BiS", redovi: [(c.slot || "") + " · " + (KVAL_IME[c.kvaliteta] || "Rare"), c.izvor ? "Izvor: " + c.izvor : "", c.gotovo ? p.igrac + " ga već ima" : p.igrac + ": cilj prije raida"] }, !c.wowhead);
-            return '<li class="' + (c.gotovo ? "ok" : "") + '"' + (c.wowhead ? "" : tt) + ">" + (c.wowhead ? '<a href="https://www.wowhead.com/classic/item=' + c.wowhead + '" target="_blank" rel="noopener"' + tt + ">" + unutra + "</a>" : unutra) + "</li>";
+            return '<li class="' + (c.gotovo ? "ok" : "") + '"' + (c.wowhead ? "" : tt) + ">" + (c.wowhead ? '<a href="' + itemUrl(c.wowhead) + '" target="_blank" rel="noopener"' + tt + ">" + unutra + "</a>" : unutra) + "</li>";
           }).join("") + "</ul></div>" : "") +
           (pf.biljeske ? '<div><h3 class="lab mono">Bilješke</h3><p class="prof-note">' + esc(pf.biljeske) + "</p></div>" : "") +
           (pf.vodic ? vodicHtml(pf.vodic) : "") +
