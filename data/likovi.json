@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-18T02:16:57Z",
+ "azurirano": "2026-12-18T04:18:17Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4820,10 +4820,10 @@
    "azurirano": "2026-12-17T16:04:14Z"
   }
  },
- "provjereno": "2026-12-18T02:16:57Z",
+ "provjereno": "2026-12-18T04:18:17Z",
  "guild": {
   "ime": "TITAN FOREVER",
-  "clanova": 134,
+  "clanova": 136,
   "osnovan": "2026-11-06T06:55:31Z",
   "ruleset": "Normal",
   "roster": [
@@ -4857,7 +4857,7 @@
     "rang": 1,
     "slug": "zaz-baz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T00:08:29Z",
+    "zadnjiLogin": "2026-12-18T03:10:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19090189-avatar.jpg"
    },
    {
@@ -4873,13 +4873,13 @@
    },
    {
     "ime": "Star Smite",
-    "level": 47,
+    "level": 48,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 1,
     "slug": "star-smite",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T00:19:18Z",
+    "zadnjiLogin": "2026-12-18T02:51:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/77011687-avatar.jpg"
    },
    {
@@ -4890,7 +4890,7 @@
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T00:09:50Z",
+    "zadnjiLogin": "2026-12-18T03:40:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
@@ -4967,7 +4967,7 @@
     "rang": 2,
     "slug": "atakama-thunderstorm",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T20:11:19Z",
+    "zadnjiLogin": "2026-12-18T03:39:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/250/7393018-avatar.jpg"
    },
    {
@@ -5079,6 +5079,14 @@
     "ilvl": 4,
     "zadnjiLogin": "2026-11-19T20:05:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/40/10255912-avatar.jpg"
+   },
+   {
+    "ime": "Halo Halomage",
+    "level": 6,
+    "klasa": "Mage",
+    "rasa": "Troll",
+    "rang": 2,
+    "slug": "halo-halomage"
    },
    {
     "ime": "Saman Saulic",
@@ -5275,7 +5283,7 @@
     "rang": 3,
     "slug": "gizzmo-light",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T02:49:18Z",
+    "zadnjiLogin": "2026-12-18T02:43:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/167/18620071-avatar.jpg"
    },
    {
@@ -5363,7 +5371,7 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T15:06:37Z",
+    "zadnjiLogin": "2026-12-18T02:33:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5716,6 +5724,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
+    "ime": "Bota Krek",
+    "level": 37,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bota-krek",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-18T02:33:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
+   },
+   {
     "ime": "Pisko Marko",
     "level": 36,
     "klasa": "Druid",
@@ -5736,17 +5755,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-17T19:08:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
-   },
-   {
-    "ime": "Bota Krek",
-    "level": 36,
-    "klasa": "Hunter",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "bota-krek",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-17T07:16:17Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
    },
    {
     "ime": "Grich Witch",
@@ -6110,6 +6118,17 @@
     "ilvl": null,
     "zadnjiLogin": "2026-11-25T20:15:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/216/90886104-avatar.jpg"
+   },
+   {
+    "ime": "Mara Kamenot",
+    "level": 11,
+    "klasa": "Mage",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "mara-kamenot",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-18T00:31:21Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
     "ime": "Boki Trinaest",
