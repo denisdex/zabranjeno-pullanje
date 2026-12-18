@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-18T06:20:12Z",
+ "azurirano": "2026-12-18T08:22:01Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4820,7 +4820,7 @@
    "azurirano": "2026-12-17T16:04:14Z"
   }
  },
- "provjereno": "2026-12-18T06:20:12Z",
+ "provjereno": "2026-12-18T08:22:01Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 136,
@@ -5082,11 +5082,13 @@
    },
    {
     "ime": "Halo Halomage",
-    "level": 6,
+    "level": 12,
     "klasa": "Mage",
     "rasa": "Troll",
     "rang": 2,
-    "slug": "halo-halomage"
+    "slug": "halo-halomage",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-18T08:04:03Z"
    },
    {
     "ime": "Saman Saulic",
@@ -5305,7 +5307,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T23:14:29Z",
+    "zadnjiLogin": "2026-12-18T08:22:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5327,7 +5329,7 @@
     "rang": 3,
     "slug": "barulancik-dusancik",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T01:26:08Z",
+    "zadnjiLogin": "2026-12-18T07:58:50Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/52566044-avatar.jpg"
    },
    {
@@ -5382,7 +5384,7 @@
     "rang": 3,
     "slug": "fru-lica",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T05:33:28Z",
+    "zadnjiLogin": "2026-12-18T07:51:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/234/140485098-avatar.jpg"
    },
    {
@@ -5555,7 +5557,7 @@
     "rang": 3,
     "slug": "shamke-totemic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T20:06:59Z",
+    "zadnjiLogin": "2026-12-18T08:05:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
    },
    {
@@ -5599,7 +5601,7 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T21:12:09Z",
+    "zadnjiLogin": "2026-12-18T06:37:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
@@ -5852,7 +5854,7 @@
     "rang": 3,
     "slug": "hakkan-cloudland",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T19:19:21Z",
+    "zadnjiLogin": "2026-12-18T07:07:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/72/97243976-avatar.jpg"
    },
    {
