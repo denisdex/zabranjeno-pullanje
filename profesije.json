@@ -147,7 +147,7 @@
       "secondary": [
         {
           "name": "Cooking",
-          "skill": 225
+          "skill": 300
         },
         {
           "name": "Fishing",
@@ -2138,6 +2138,12 @@
       "character": "paladin",
       "profession": "Mining",
       "skill": 264
+    },
+    {
+      "date": "2026-12-18",
+      "character": "rogue",
+      "profession": "Cooking",
+      "skill": 300
     }
   ],
   "flows": [

@@ -9,14 +9,14 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-17T03:47:54Z",
+ "azurirano": "2026-12-18T02:16:57Z",
  "stavke": [
   {
-   "datum": "2026-12-17T01:45:41Z",
-   "naslov": "WoW: Forever Hotfixes - December 16, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+   "datum": "2026-12-18T01:04:17Z",
+   "naslov": "WoW: Forever Hotfixes - December 17, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28",
    "izvor": "Blizzard",
-   "sazetak": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’…",
+   "sazetak": "December 17, 2026 Camping Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff. Classes Mage Arcane Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane…",
    "oznake": [
     "Hotfix"
    ],
