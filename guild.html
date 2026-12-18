@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guild roster · Kafana na Balkanu</title>
+<meta name="description" content="Cijeli roster guilda iz igre: level, rang i zadnji ulazak u igru.">
+<meta name="theme-color" content="#0c0908">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Barlow:wght@600;700;800;900&family=Martian+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --night: #0c0908; --iron: #15100e; --iron-2: #1f1714; --line: rgba(236, 226, 212, .11);
+  --bone: #ece2d4; --dust: #a19282; --blood: #c1121f; --ember: #ff7a2e;
+  --f-display: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "Martian Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --gut: max(16px, env(safe-area-inset-left, 0px));
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--night); color: var(--bone); font: 400 1rem/1.6 var(--f-body); overflow-x: hidden; padding-bottom: env(safe-area-inset-bottom, 0px); }
+::selection { background: var(--blood); color: var(--bone); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+.mono { font-family: var(--f-mono); font-size: .6875rem; letter-spacing: .08em; text-transform: uppercase; }
+.wrap { width: 100%; margin-inline: auto; padding-inline: var(--gut); }
+@media (min-width: 900px) { .wrap { padding-inline: 10vw; } }
+
+.top { position: sticky; top: 0; z-index: 5; background: rgba(12, 9, 8, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 12px; }
+.top a { text-decoration: none; color: var(--dust); }
+.top a:hover { color: var(--bone); }
+.top b { font: 800 1rem/1 var(--f-display); text-transform: uppercase; letter-spacing: .04em; }
+
+.gh { display: grid; gap: 14px; margin: 34px 0 22px; }
+.gh-tag { margin: 0; color: var(--ember); }
+.gh-ime { margin: 0; font: 900 clamp(2rem, 6vw, 4.2rem)/.9 var(--f-display); text-transform: uppercase; letter-spacing: .01em; overflow-wrap: anywhere; }
+.gh-f { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.gh-f div { background: var(--night); padding: 12px 14px; }
+.gh-f dt { color: var(--dust); font-size: .5625rem; margin-bottom: 6px; }
+.gh-f dd { margin: 0; font: 800 1.35rem/1 var(--f-display); font-variant-numeric: tabular-nums; }
+
+.alati { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 14px; }
+@media (min-width: 700px) { .alati { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); } }
+.alati input, .alati select { width: 100%; min-height: 44px; background: var(--iron); color: var(--bone); border: 1px solid var(--line); padding: 10px 12px; font: 500 1rem/1.2 var(--f-body); border-radius: 0; }
+.alati label { display: grid; gap: 6px; }
+.alati label span { color: var(--dust); font-size: .5625rem; }
+.broj { color: var(--dust); margin: 0 0 8px; }
+
+.gr { border-top: 1px solid var(--line); margin-bottom: 60px; }
+.gr-h, .gr-r { display: grid; grid-template-columns: 44px minmax(0, 1.6fr) minmax(5rem, .8fr) 7.5rem 7rem; gap: 14px; align-items: center; padding: 10px 6px; border-bottom: 1px solid var(--line); }
+.gr-h { color: var(--dust); font-size: .5625rem; padding-block: 8px; }
+a.gr-r { color: inherit; text-decoration: none; background: rgba(255, 122, 46, .05); }
+a.gr-r:hover, a.gr-r:focus-visible { background: rgba(255, 122, 46, .1); }
+.gr-av { position: relative; width: 44px; height: 44px; display: grid; place-items: center; overflow: hidden; background: color-mix(in srgb, var(--k) 22%, var(--iron-2)); border: 1px solid color-mix(in srgb, var(--k) 60%, transparent); font: 900 1.2rem/1 var(--f-display); color: var(--k); }
+.gr-av img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.gr-ime { display: grid; gap: 3px; min-width: 0; }
+.gr-ime b { font: 800 1.05rem/1.1 var(--f-display); text-transform: uppercase; letter-spacing: .02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gr-ime span { font-size: .625rem; color: var(--dust); letter-spacing: .04em; }
+.gr-lvl { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 8px; align-items: center; }
+.gr-lvl b { font: 800 1.15rem/1 var(--f-display); font-variant-numeric: tabular-nums; }
+.gr-lvl i { position: relative; height: 5px; background: var(--iron-2); }
+.gr-lvl s { position: absolute; inset: 0 auto 0 0; }
+.gr-c { font-size: .6875rem; color: var(--dust); }
+.gr-rang.gm { color: var(--ember); }
+.prazno { color: var(--dust); padding: 18px 6px; }
+@media (max-width: 699px) {
+  .gr-h { display: none; }
+  .gr-r { grid-template-columns: 44px minmax(0, 1fr) 4.6rem; row-gap: 4px; }
+  .gr-r .gr-c { grid-column: 2 / -1; display: inline; }
+  .gr-r .gr-c:empty { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="mono" href="index.html#guild">Kafana na Balkanu</a>
+  <b>Guild roster</b>
+</div></header>
+
+<main class="wrap">
+  <div class="gh">
+    <p class="gh-tag mono">Horde · guild ekipe · iz igre</p>
+    <h1 class="gh-ime" id="ime">Guild</h1>
+    <dl class="gh-f" id="cinjenice"></dl>
+  </div>
+
+  <div class="alati">
+    <label><span class="mono">Traži lik</span><input id="trazi" type="search" placeholder="Ime lika" autocomplete="off"></label>
+    <label><span class="mono">Klasa</span><select id="klasa"><option value="">Sve klase</option></select></label>
+    <label><span class="mono">Poredaj</span><select id="poredak">
+      <option value="level">Level</option>
+      <option value="login">Zadnji put u igri</option>
+      <option value="rang">Rang</option>
+      <option value="ime">Ime</option>
+    </select></label>
+  </div>
+  <p class="broj mono" id="broj"></p>
+  <div class="gr" id="roster"><p class="prazno mono">Roster se učitava iz igre…</p></div>
+</main>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  "use strict";
+  var H = window.HORDE || {}, nasi = {};
+  (H.igraci || []).forEach(function (p) { nasi[p.lik] = p; });
+  var RANG = H.guildRangovi || {};
+  var BOJE = { Warrior: "#C69B6D", Shaman: "#0070DD", Mage: "#3FC7EB", Rogue: "#FFF468", Paladin: "#F48CBA", Druid: "#FF7C0A", Hunter: "#AAD372", Priest: "#FFFFFF", Warlock: "#8788EE" };
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function slug(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+  function prije(iso) {
+    var t = Date.parse(iso);
+    if (!t) return "";
+    var h = (Date.now() - t) / 36e5;
+    if (h < 1) return "prije manje od sat";
+    if (h < 48) return "prije " + Math.round(h) + " h";
+    return "prije " + Math.round(h / 24) + " dana";
+  }
+  function rangIme(r) { return RANG[r] || (r === 0 ? "Guild Master" : "Rang " + r); }
+
+  fetch("data/likovi.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (ARM) {
+    var G = ARM && ARM.guild;
+    if (!G || !G.roster) { $("roster").innerHTML = '<p class="prazno mono">Podaci o guildu dolaze iz igre (Blizzard API). Još nisu skinuti.</p>'; return; }
+    var R = G.roster.slice();
+    $("ime").textContent = "<" + G.ime + ">";
+    document.title = G.ime + " · guild roster";
+    var lv = R.map(function (m) { return m.level || 0; });
+    var na60 = lv.filter(function (l) { return l >= 60; }).length;
+    var prosjek = lv.length ? Math.round(lv.reduce(function (a, b) { return a + b; }, 0) / lv.length) : 0;
+    var tjedan = R.filter(function (m) { return m.zadnjiLogin && Date.now() - Date.parse(m.zadnjiLogin) < 7 * 864e5; }).length;
+    var osn = G.osnovan ? new Date(G.osnovan) : null;
+    var cin = [["Članova", G.clanova || R.length], ["Na 60", na60], ["Prosječni level", prosjek], ["U igri ovaj tjedan", tjedan], ["Osnovan", osn ? osn.getDate() + ". " + (osn.getMonth() + 1) + ". " + osn.getFullYear() + "." : "–"], ["Refresh", prije(ARM.provjereno || ARM.azurirano) || "–"]];
+    $("cinjenice").innerHTML = cin.map(function (c) { return '<div><dt class="mono">' + c[0] + "</dt><dd>" + esc(c[1]) + "</dd></div>"; }).join("");
+
+    var klase = {};
+    R.forEach(function (m) { if (m.klasa) klase[m.klasa] = (klase[m.klasa] || 0) + 1; });
+    $("klasa").innerHTML += Object.keys(klase).sort().map(function (k) { return '<option value="' + esc(k) + '">' + esc(k) + " (" + klase[k] + ")</option>"; }).join("");
+
+    function red(m) {
+      var p = nasi[m.ime], boja = BOJE[m.klasa] || "#ece2d4";
+      var av = m.avatar ? '<img src="' + esc(m.avatar) + '" alt="" loading="lazy" onerror="this.remove()">' : "";
+      var unutra = '<span class="gr-av" style="--k:' + boja + '">' + esc((m.ime || "?").charAt(0)) + av + "</span>" +
+        '<span class="gr-ime"><b style="color:' + boja + '">' + esc(m.ime) + '</b><span class="mono">' + esc([m.rasa, m.klasa].filter(Boolean).join(" ")) + (p ? " · " + esc(p.igrac) : "") + "</span></span>" +
+        '<span class="gr-lvl"><b>' + (m.level || "–") + '</b><i><s style="width:' + ((m.level || 0) / 60 * 100).toFixed(1) + "%;background:" + boja + '"></s></i></span>' +
+        '<span class="gr-c mono gr-rang' + (m.rang === 0 ? " gm" : "") + '">' + esc(rangIme(m.rang)) + "</span>" +
+        '<span class="gr-c mono">' + (m.zadnjiLogin ? prije(m.zadnjiLogin) : "") + "</span>";
+      return p ? '<a class="gr-r" href="index.html#lik/' + slug(p.lik) + '">' + unutra + "</a>" : '<div class="gr-r">' + unutra + "</div>";
+    }
+    function crtaj() {
+      var q = $("trazi").value.trim().toLowerCase(), k = $("klasa").value, po = $("poredak").value;
+      var L = R.filter(function (m) { return (!k || m.klasa === k) && (!q || String(m.ime).toLowerCase().indexOf(q) >= 0); });
+      L.sort(function (a, b) {
+        if (po === "ime") return String(a.ime).localeCompare(String(b.ime), "hr");
+        if (po === "rang") return (a.rang - b.rang) || ((b.level || 0) - (a.level || 0));
+        if (po === "login") return (Date.parse(b.zadnjiLogin) || 0) - (Date.parse(a.zadnjiLogin) || 0);
+        return ((b.level || 0) - (a.level || 0)) || ((Date.parse(b.zadnjiLogin) || 0) - (Date.parse(a.zadnjiLogin) || 0));
+      });
+      $("broj").textContent = L.length === R.length ? R.length + " likova" : L.length + " od " + R.length + " likova";
+      $("roster").innerHTML = L.length
+        ? '<div class="gr-h mono"><span></span><span>Lik</span><span>Level</span><span>Rang</span><span>Zadnji put u igri</span></div>' + L.map(red).join("")
+        : '<p class="prazno mono">Nitko ne odgovara traženju.</p>';
+    }
+    ["trazi", "klasa", "poredak"].forEach(function (id) { $(id).addEventListener("input", crtaj); });
+    crtaj();
+  });
+})();
+</script>
+</body>
+</html>

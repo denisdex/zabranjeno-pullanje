@@ -724,6 +724,12 @@ a.gr-r:hover, a.gr-r:focus-visible { background: rgba(236, 226, 212, .05); }
 }
 @media (min-width: 1000px) { .ut { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; } }
 .gr-rang.gm { color: var(--ember); }
+.g-link { display: grid; gap: 4px; padding: 18px 20px; margin-bottom: 26px; border: 1px solid var(--line); background: var(--iron); color: inherit; text-decoration: none; }
+.g-link b { font: 800 1.35rem/1.1 var(--f-display); text-transform: uppercase; }
+.g-link .mono { color: var(--dust); }
+.g-link .mono:first-child { color: var(--ember); }
+.g-link:hover, .g-link:focus-visible { border-color: var(--ember); }
+@media (max-width: 699px) { .g-link { width: 100%; } }
 @media (max-width: 760px) {
   .gr-h { display: none; }
   .gr-r { grid-template-columns: 44px minmax(0, 1fr) 4.6rem; row-gap: 4px; }
@@ -3417,17 +3423,6 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
     var osn = G.osnovan ? new Date(G.osnovan) : null;
     $("guildMeta").innerHTML = "Iz igre · " + (D.armoryProvjereno ? "refresh " + prije(D.armoryProvjereno) : "");
     var cinjenice = [["Članova", G.clanova || G.roster.length], ["Prosječni level", prosjek], ["Najviši", Math.max.apply(null, lv.concat([0]))], ["Osnovan", osn ? osn.getDate() + ". " + (osn.getMonth() + 1) + ". " + osn.getFullYear() + "." : "–"], ["Server", "EU · " + (G.ruleset || "Normal")]];
-    var roster = G.roster.map(function (m) {
-      var p = nasi[m.ime], boja = (p && BOJE[m.klasa]) || BOJE_KLASA[m.klasa] || "#ece2d4";
-      var av = m.avatar ? '<img src="' + esc(m.avatar) + '" alt="" loading="lazy" onerror="this.remove()">' : "";
-      var unutra = '<span class="gr-av" style="--k:' + boja + '">' + esc((m.ime || "?").charAt(0)) + av + "</span>" +
-        '<span class="gr-ime"><b style="color:' + boja + '">' + esc(m.ime) + '</b><span class="mono">' + esc([m.rasa, m.klasa].filter(Boolean).join(" ")) + (p ? " · " + esc(p.igrac) : "") + "</span></span>" +
-        '<span class="gr-lvl"><b>' + (m.level || "–") + '</b><i><s style="width:' + ((m.level || 0) / 60 * 100).toFixed(1) + "%;background:" + boja + '"></s></i></span>' +
-        '<span class="gr-c mono">' + (m.ilvl ? "ilvl " + m.ilvl : "") + "</span>" +
-        '<span class="gr-c mono gr-rang' + (m.rang === 0 ? " gm" : "") + '">' + esc(rangIme(m.rang)) + "</span>" +
-        '<span class="gr-c mono">' + (m.zadnjiLogin ? prije(m.zadnjiLogin) : "") + "</span>";
-      return p ? '<a class="gr-r" href="#lik/' + slug(p.lik) + '">' + unutra + "</a>" : '<div class="gr-r">' + unutra + "</div>";
-    }).join("");
     // ekipa u brojkama: statistika iz igre za nas pet, vođa svake brojke označen
     var MJERE = [["Ubojstva", "Total kills"], ["Smrti", "Total deaths"], ["Questovi", "Quests completed"], ["Dungeoni", "Total 5-player dungeons entered"],
       ["Killing blowovi", "Total Killing Blows"], ["Health potioni", "Health potions consumed"], ["Bandage", "Bandages used"], ["Hrana", "Food eaten"],
@@ -3457,7 +3452,7 @@ span[data-tt], b[data-tt], th[data-tt] { text-decoration: underline dotted rgba(
     el.innerHTML =
       '<div class="gh" data-reveal><p class="gh-tag mono">Horde · guild ekipe</p><h3 class="gh-ime">&lt;' + esc(G.ime) + '&gt;</h3>' +
         '<dl class="gh-f">' + cinjenice.map(function (c) { return '<div><dt class="mono">' + c[0] + "</dt><dd>" + esc(String(c[1])) + "</dd></div>"; }).join("") + "</dl></div>" +
-      '<div class="gr" data-reveal><div class="gr-h mono"><span></span><span>Lik</span><span>Level</span><span>ilvl</span><span>Rang</span><span>Zadnji put u igri</span></div>' + roster + "</div>" +
+      '<a class="g-link" href="guild.html" data-reveal><span class="mono">Cijeli roster</span><b>' + (G.clanova || G.roster.length) + ' likova u guildu</b><span class="mono">Level, rang i zadnji put u igri, s traženjem i filtrom po klasi</span></a>' +
       (brojke ? '<h3 class="g-pod lab mono">Ekipa u brojkama</h3><div class="gbs" data-reveal>' + brojke + "</div>" : "") +
       (bk ? '<h3 class="g-pod lab mono">Ubijeni bossovi</h3><ul class="gboss">' + bk + "</ul>" : "") +
       '<p class="g-nap mono">Imena rangova API ne daje; upisuju se u data.js (guildRangovi).</p>';
