@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-19T04:43:46Z",
+ "azurirano": "2026-12-19T06:47:44Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2353,14 +2353,14 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-18T00:47:25Z",
+   "zadnjiLogin": "2026-12-19T05:48:17Z",
    "izvor": "Blizzard API",
    "talenti": [
-    12,
-    8,
-    31
+    16,
+    35,
+    0
    ],
-   "specka": "Subtlety",
+   "specka": "Combat",
    "talentiPopis": [
     {
      "ime": "Malice",
@@ -2381,10 +2381,22 @@
      "opis": "Increases the duration of your Slice and Dice ability by 45%."
     },
     {
-     "ime": "Blood Splatter",
+     "ime": "Vigor",
+     "rang": 2,
+     "stablo": "Assassination",
+     "opis": "Increases your maximum Energy by 10."
+    },
+    {
+     "ime": "Lethality",
+     "rang": 2,
+     "stablo": "Assassination",
+     "opis": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%."
+    },
+    {
+     "ime": "Cold Blood",
      "rang": 1,
      "stablo": "Assassination",
-     "opis": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec."
+     "opis": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%."
     },
     {
      "ime": "Coup de Grace",
@@ -2399,88 +2411,82 @@
      "opis": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5."
     },
     {
+     "ime": "Lightning Reflexes",
+     "rang": 1,
+     "stablo": "Combat",
+     "opis": "Increases your Dodge chance by 1%."
+    },
+    {
      "ime": "Precision",
      "rang": 3,
      "stablo": "Combat",
      "opis": "Improves your chance to hit by 3%."
     },
     {
-     "ime": "Opportunity",
-     "rang": 5,
-     "stablo": "Subtlety",
-     "opis": "Increases the damage dealt by your Backstab, Garrote, Ambush, and Mutilate abilities by 20%."
-    },
-    {
-     "ime": "Dirty Deeds",
+     "ime": "Improved Sprint",
      "rang": 2,
-     "stablo": "Subtlety",
-     "opis": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target."
+     "stablo": "Combat",
+     "opis": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability."
     },
     {
-     "ime": "Camouflage",
-     "rang": 3,
-     "stablo": "Subtlety",
-     "opis": "Reduces your speed penalty from your Stealth ability by 15% and reduces its cooldown by 6 sec."
-    },
-    {
-     "ime": "Improved Ambush",
-     "rang": 3,
-     "stablo": "Subtlety",
-     "opis": "Increases the critical strike chance of your Ambush ability by 45%."
-    },
-    {
-     "ime": "Initiative",
-     "rang": 3,
-     "stablo": "Subtlety",
-     "opis": "Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability."
-    },
-    {
-     "ime": "Premeditation",
-     "rang": 1,
-     "stablo": "Subtlety",
-     "opis": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost."
-    },
-    {
-     "ime": "Serrated Blades",
-     "rang": 3,
-     "stablo": "Subtlety",
-     "opis": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%."
-    },
-    {
-     "ime": "Elusiveness",
+     "ime": "Endurance",
      "rang": 2,
-     "stablo": "Subtlety",
-     "opis": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec."
+     "stablo": "Combat",
+     "opis": "Reduces the cooldown of your Sprint and Evasion abilities by 60%."
     },
     {
-     "ime": "Ghostly Strike",
+     "ime": "Composure",
+     "rang": 2,
+     "stablo": "Combat",
+     "opis": "Increases the Energy cost reduction of your Poised ability by 10."
+    },
+    {
+     "ime": "Flawless Execution",
      "rang": 1,
-     "stablo": "Subtlety",
-     "opis": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point."
+     "stablo": "Combat",
+     "opis": "Reduces the Energy cost of your Eviscerate ability by 15."
     },
     {
-     "ime": "Preparation",
+     "ime": "Weapon Expertise",
+     "rang": 2,
+     "stablo": "Combat",
+     "opis": "Reduces the chance for your attacks to be Dodged or Parried by 2%."
+    },
+    {
+     "ime": "Aggression",
+     "rang": 3,
+     "stablo": "Combat",
+     "opis": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
+    },
+    {
+     "ime": "Dual Wield Specialization",
+     "rang": 2,
+     "stablo": "Combat",
+     "opis": "Increases the damage done by your off-hand weapon by 100%."
+    },
+    {
+     "ime": "Blade Flurry",
      "rang": 1,
-     "stablo": "Subtlety",
-     "opis": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities."
+     "stablo": "Combat",
+     "opis": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec."
     },
     {
-     "ime": "Hemorrhage",
-     "rang": 1,
-     "stablo": "Subtlety",
-     "opis": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
-    },
-    {
-     "ime": "Boot Knife",
+     "ime": "Hack and Slash",
      "rang": 5,
-     "stablo": "Subtlety",
-     "opis": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
+     "stablo": "Combat",
+     "opis": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 5% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace: Your attacks ignore 15% of\r\n    your target's armor."
     },
     {
-     "ime": "Death Mark",
+     "ime": "Flash of Steel",
+     "rang": 5,
+     "stablo": "Combat",
+     "opis": "Increases the Energy generated by your Shank ability by 15 and reduces its cooldown by 2.0 sec."
+    },
+    {
+     "ime": "Adrenaline Rush",
      "rang": 1,
-     "stablo": "Subtlety",
-     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 406 damage cap\r\n   2 points: 24% stored, 677 damage cap\r\n   3 points: 36% stored, 949 damage cap\r\n   4 points: 48% stored, 1,220 damage cap\r\n   5 points: 60% stored, 1,492 damage cap"
+     "stablo": "Combat",
+     "opis": "Increases your Energy regeneration rate by 100% for 15 sec."
     }
    ],
    "oprema": [
@@ -2549,10 +2555,10 @@
     },
     {
      "slot": "Finger 1",
-     "ime": "Masons Fraternity Ring",
+     "ime": "Cutthroat's Signet",
      "kvaliteta": "rare",
-     "wowhead": 9533,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
+     "wowhead": 272408,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg"
     },
     {
      "slot": "Finger 2",
@@ -2584,17 +2590,17 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Barman Shanker",
+     "ime": "Thrash Blade",
      "kvaliteta": "rare",
-     "wowhead": 12791,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132797.jpg"
+     "wowhead": 17705,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg"
     },
     {
      "slot": "Off Hand",
-     "ime": "Dustwallow Dirk",
+     "ime": "Venomspitter",
      "kvaliteta": "rare",
-     "wowhead": 279474,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg"
+     "wowhead": 13183,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135472.jpg"
     },
     {
      "slot": "Ranged",
@@ -2637,24 +2643,24 @@
     }
    ],
    "statovi": {
-    "hp": 4333,
-    "resurs": 100,
+    "hp": 4228,
+    "resurs": 110,
     "resursIme": "Energy",
     "str": 104,
-    "agi": 222,
-    "sta": 206,
+    "agi": 216,
+    "sta": 199,
     "int": 33,
     "spi": 78,
-    "armor": 1471,
-    "ap": 644,
+    "armor": 1459,
+    "ap": 666,
     "spellPower": 0,
-    "crit": 18.16,
+    "crit": 17.95,
     "spellCrit": 10.5,
     "rangedCrit": 10.5,
-    "dodge": 15.28,
+    "dodge": 15.86,
     "parry": 4.96,
     "block": 0.0,
-    "dps": 83.0
+    "dps": 83.1
    },
    "reputacije": [
     {
@@ -2710,12 +2716,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 111
+     "n": 112
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 145
+     "n": 146
     },
     {
      "kat": "Consumables",
@@ -2726,7 +2732,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 119
+     "n": 123
     },
     {
      "kat": "Consumables",
@@ -2796,7 +2802,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 57
+     "n": 59
     },
     {
      "kat": "Dungeons & Raids",
@@ -2901,22 +2907,22 @@
     {
      "kat": "Boss Kills",
      "ime": "Baron Rivendare kills (Stratholme)",
-     "n": 2
+     "n": 4
     },
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 21207
+     "n": 21721
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 16781
+     "n": 17167
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 20892
+     "n": 21406
     },
     {
      "kat": "Creatures",
@@ -2926,7 +2932,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 11172,
+     "n": 11233,
      "opis": "Humanoid"
     },
     {
@@ -2953,17 +2959,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 10075
+     "n": 10219
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6372
+     "n": 6398
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3779,
+     "n": 3780,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -3019,12 +3025,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1000
+     "n": 999
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 27.77777777777778
+     "n": 27
     },
     {
      "kat": "Quests",
@@ -3054,7 +3060,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "Cooking skill",
-     "n": 299
+     "n": 300
     },
     {
      "kat": "Secondary Skills",
@@ -3104,12 +3110,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 358
+     "n": 360
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 6
+     "n": 7
     },
     {
      "kat": "Travel",
@@ -3125,12 +3131,12 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 76
+     "n": 77
     },
     {
      "kat": "Social",
      "ime": "Total times LOL'd",
-     "n": 109
+     "n": 110
     },
     {
      "kat": "Social",
@@ -3155,7 +3161,8 @@
      "Plagued Hatchlings",
      "Ribbly Screwspigot",
      "Operation: Death to Angerforge",
-     "The Great Ezra Grimm"
+     "The Great Ezra Grimm",
+     "In Demand - Titan Relics"
     ],
     "zavrseno": 1129
    },
@@ -3178,7 +3185,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-18T02:16:57Z"
+   "azurirano": "2026-12-19T06:47:44Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -4810,7 +4817,7 @@
    "azurirano": "2026-12-18T16:30:15Z"
   }
  },
- "provjereno": "2026-12-19T04:43:46Z",
+ "provjereno": "2026-12-19T06:47:44Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 137,
@@ -4891,7 +4898,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T23:44:02Z",
+    "zadnjiLogin": "2026-12-19T06:46:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -4979,7 +4986,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T23:09:34Z",
+    "zadnjiLogin": "2026-12-19T06:47:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5144,7 +5151,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T00:47:25Z",
+    "zadnjiLogin": "2026-12-19T05:48:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5155,7 +5162,7 @@
     "rang": 3,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T02:24:41Z",
+    "zadnjiLogin": "2026-12-19T06:42:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
@@ -5177,7 +5184,7 @@
     "rang": 3,
     "slug": "klicc-klacc",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T23:25:53Z",
+    "zadnjiLogin": "2026-12-19T05:55:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/2/7078402-avatar.jpg"
    },
    {
@@ -5309,7 +5316,7 @@
     "rang": 3,
     "slug": "ibra-stabbington",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T21:13:38Z",
+    "zadnjiLogin": "2026-12-19T06:37:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/36/19610404-avatar.jpg"
    },
    {
@@ -5320,7 +5327,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T23:07:52Z",
+    "zadnjiLogin": "2026-12-19T06:34:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5353,7 +5360,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T23:49:47Z",
+    "zadnjiLogin": "2026-12-19T06:41:03Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5658,7 +5665,7 @@
     "rang": 3,
     "slug": "saraon-san",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T20:00:19Z",
+    "zadnjiLogin": "2026-12-19T06:43:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
@@ -5739,6 +5746,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/176/19273136-avatar.jpg"
    },
    {
+    "ime": "Bota Krek",
+    "level": 39,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bota-krek",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-19T06:30:05Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
+   },
+   {
     "ime": "Daenerys Shadows",
     "level": 38,
     "klasa": "Priest",
@@ -5746,7 +5764,7 @@
     "rang": 3,
     "slug": "daenerys-shadows",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T19:28:10Z",
+    "zadnjiLogin": "2026-12-19T06:25:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
@@ -5770,17 +5788,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-18T21:14:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
-   },
-   {
-    "ime": "Bota Krek",
-    "level": 37,
-    "klasa": "Hunter",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "bota-krek",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-19T01:32:07Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
    },
    {
     "ime": "Ambrose Mourne",
@@ -5856,7 +5863,7 @@
     "rang": 3,
     "slug": "hakkan-cloudland",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T22:30:27Z",
+    "zadnjiLogin": "2026-12-19T06:33:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/72/97243976-avatar.jpg"
    },
    {

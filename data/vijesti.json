@@ -9,7 +9,7 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-19T02:40:43Z",
+ "azurirano": "2026-12-19T06:47:44Z",
  "stavke": [
   {
    "datum": "2026-12-19T01:26:25Z",
@@ -310,15 +310,6 @@
    "oznake": [
     "Podcast"
    ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-23T12:00:00Z",
-   "naslov": "Boat and Zeppelin Paths Added to Wowhead's WoW: Forever World Map Tool",
-   "link": "https://www.wowhead.com/news=383056/boat-and-zeppelin-paths-added-to-wowheads-wow-forever-world-map-tool",
-   "izvor": "Wowhead",
-   "sazetak": "Want some help getting around the world? Our WoW: Forever World Map Tool has been updated and now shows boats and Zeppelin paths in WoW: Forever! Continue reading »",
-   "oznake": [],
    "vrsta": "vijest"
   }
  ]
