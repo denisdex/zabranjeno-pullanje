@@ -9,8 +9,28 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-18T18:32:28Z",
+ "azurirano": "2026-12-19T02:40:43Z",
  "stavke": [
+  {
+   "datum": "2026-12-19T01:26:25Z",
+   "naslov": "A Letter From the WoW Forever Team",
+   "link": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+   "izvor": "Blizzard",
+   "sazetak": "Greetings! As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to take a moment to let…",
+   "oznake": [],
+   "vrsta": "vijest"
+  },
+  {
+   "datum": "2026-12-19T01:17:20Z",
+   "naslov": "WoW: Forever Hotfixes - December 18, 2026",
+   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29",
+   "izvor": "Blizzard",
+   "sazetak": "December 18, 2026 Camping Camping buffs are no longer lost when a player receives a similar buff. Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in…",
+   "oznake": [
+    "Hotfix"
+   ],
+   "vrsta": "patch"
+  },
   {
    "datum": "2026-12-18T18:09:20Z",
    "naslov": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
@@ -19,17 +39,6 @@
    "sazetak": "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
    "oznake": [],
    "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-12-18T01:04:17Z",
-   "naslov": "WoW: Forever Hotfixes - December 17, 2026",
-   "link": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28",
-   "izvor": "Blizzard",
-   "sazetak": "December 17, 2026 Camping Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff. Classes Mage Arcane Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane…",
-   "oznake": [
-    "Hotfix"
-   ],
-   "vrsta": "patch"
   },
   {
    "datum": "2026-12-16T02:13:28Z",
