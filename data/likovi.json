@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-20T07:17:41Z",
+ "azurirano": "2026-12-20T09:19:13Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4071,7 +4071,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-20T01:34:49Z",
+   "zadnjiLogin": "2026-12-20T09:08:39Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4375,19 +4375,19 @@
     {
      "ime": "Thunder Bluff",
      "status": "Revered",
-     "vrijednost": 1310,
+     "vrijednost": 1347,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 7740,
+     "vrijednost": 7890,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 5605,
+     "vrijednost": 5642,
      "max": 12000
     },
     {
@@ -4708,7 +4708,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1004
+     "n": 1003
     },
     {
      "kat": "Quests",
@@ -4793,7 +4793,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 368
+     "n": 369
     },
     {
      "kat": "Travel",
@@ -4814,7 +4814,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 111
+     "n": 112
     },
     {
      "kat": "Social",
@@ -4855,7 +4855,6 @@
      "Proving Grounds",
      "Shards of the Felvine",
      "Villains of Darrowshire",
-     "The Temple of Atal'Hakkar",
      "The Heart of the Mountain",
      "The Active Agent",
      "Krom'Grul",
@@ -4872,7 +4871,7 @@
      "Barov Family Fortune",
      "Elven Legends"
     ],
-    "zavrseno": 1155
+    "zavrseno": 1156
    },
    "mountovi": [
     "White Kodo"
@@ -4889,10 +4888,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-20T03:11:06Z"
+   "azurirano": "2026-12-20T09:19:13Z"
   }
  },
- "provjereno": "2026-12-20T07:17:41Z",
+ "provjereno": "2026-12-20T09:19:13Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 140,
@@ -4973,7 +4972,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T01:12:00Z",
+    "zadnjiLogin": "2026-12-20T08:58:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5358,7 +5357,7 @@
     "rang": 3,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T01:34:49Z",
+    "zadnjiLogin": "2026-12-20T09:08:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -5402,7 +5401,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T23:07:04Z",
+    "zadnjiLogin": "2026-12-20T09:15:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5479,7 +5478,7 @@
     "rang": 3,
     "slug": "fru-lica",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T22:39:08Z",
+    "zadnjiLogin": "2026-12-20T09:12:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/234/140485098-avatar.jpg"
    },
    {
@@ -5567,7 +5566,7 @@
     "rang": 3,
     "slug": "edifier-porsche",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T19:52:05Z",
+    "zadnjiLogin": "2026-12-20T08:31:34Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/152/19810968-avatar.jpg"
    },
    {
@@ -5656,6 +5655,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/40/12208168-avatar.jpg"
    },
    {
+    "ime": "Petra Odgjorce",
+    "level": 47,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "petra-odgjorce",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-20T08:20:27Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
+   },
+   {
     "ime": "Shamke Totemic",
     "level": 47,
     "klasa": "Shaman",
@@ -5676,17 +5686,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-19T22:49:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/133/15273093-avatar.jpg"
-   },
-   {
-    "ime": "Petra Odgjorce",
-    "level": 46,
-    "klasa": "Shaman",
-    "rasa": "Troll",
-    "rang": 3,
-    "slug": "petra-odgjorce",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-19T20:16:34Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
     "ime": "Samo Jako",
@@ -5751,8 +5750,19 @@
     "rang": 3,
     "slug": "vojko-vol",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T20:37:06Z",
+    "zadnjiLogin": "2026-12-20T07:28:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/25/18394649-avatar.jpg"
+   },
+   {
+    "ime": "Saraon San",
+    "level": 44,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "saraon-san",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-20T07:32:36Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
     "ime": "Troloslav Sjekirko",
@@ -5764,17 +5774,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-14T20:35:05Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/106/170583402-avatar.jpg"
-   },
-   {
-    "ime": "Saraon San",
-    "level": 43,
-    "klasa": "Warlock",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "saraon-san",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-19T21:40:27Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
     "ime": "Vorgath Moonash",
@@ -5795,7 +5794,7 @@
     "rang": 3,
     "slug": "kardinal-gjuro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T20:01:44Z",
+    "zadnjiLogin": "2026-12-20T07:41:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/13031697-avatar.jpg"
    },
    {
@@ -5872,7 +5871,7 @@
     "rang": 3,
     "slug": "nosinger-totemovic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-19T17:37:48Z",
+    "zadnjiLogin": "2026-12-20T09:07:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
    },
    {
@@ -6360,6 +6359,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/24/178731544-avatar.jpg"
    },
    {
+    "ime": "Valen Erebus",
+    "level": 29,
+    "klasa": "Priest",
+    "rasa": "Undead",
+    "rang": 5,
+    "slug": "valen-erebus",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-20T08:37:04Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/230/63316198-avatar.jpg"
+   },
+   {
     "ime": "Thrallok Earthbinder",
     "level": 28,
     "klasa": "Shaman",
@@ -6369,17 +6379,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-16T19:20:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/144492294-avatar.jpg"
-   },
-   {
-    "ime": "Valen Erebus",
-    "level": 28,
-    "klasa": "Priest",
-    "rasa": "Undead",
-    "rang": 5,
-    "slug": "valen-erebus",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-19T23:24:20Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/230/63316198-avatar.jpg"
    },
    {
     "ime": "Nami Mrtvami",
