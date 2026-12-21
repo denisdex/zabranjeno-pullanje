@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-21T06:37:11Z",
+ "azurirano": "2026-12-21T08:40:21Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4999,7 +4999,7 @@
    "azurirano": "2026-12-21T00:30:17Z"
   }
  },
- "provjereno": "2026-12-21T06:37:11Z",
+ "provjereno": "2026-12-21T08:40:21Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 139,
@@ -5069,7 +5069,7 @@
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T05:30:20Z",
+    "zadnjiLogin": "2026-12-21T06:41:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
@@ -5190,7 +5190,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T22:25:53Z",
+    "zadnjiLogin": "2026-12-21T07:03:03Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5432,7 +5432,7 @@
     "rang": 3,
     "slug": "luda-baba",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T17:08:01Z",
+    "zadnjiLogin": "2026-12-21T08:11:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/103/11434599-avatar.jpg"
    },
    {
@@ -5531,7 +5531,7 @@
     "rang": 3,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T06:18:37Z",
+    "zadnjiLogin": "2026-12-21T08:26:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5652,7 +5652,7 @@
     "rang": 3,
     "slug": "fabulist-discoball",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T17:58:02Z",
+    "zadnjiLogin": "2026-12-21T07:46:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/157/6824861-avatar.jpg"
    },
    {
@@ -5939,6 +5939,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
    },
    {
+    "ime": "Bota Krek",
+    "level": 40,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bota-krek",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-21T07:04:01Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
+   },
+   {
     "ime": "Daenerys Shadows",
     "level": 40,
     "klasa": "Priest",
@@ -5950,17 +5961,6 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
-    "ime": "Bota Krek",
-    "level": 39,
-    "klasa": "Hunter",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "bota-krek",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-21T06:37:51Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
-   },
-   {
     "ime": "Nosinger Totemovic",
     "level": 37,
     "klasa": "Shaman",
@@ -5968,7 +5968,7 @@
     "rang": 3,
     "slug": "nosinger-totemovic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T10:59:06Z",
+    "zadnjiLogin": "2026-12-21T07:24:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
    },
    {
@@ -6199,7 +6199,7 @@
     "rang": 3,
     "slug": "mara-kamenot",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-20T23:55:30Z",
+    "zadnjiLogin": "2026-12-21T08:25:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
