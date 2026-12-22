@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-22T05:00:55Z",
+ "azurirano": "2026-12-22T07:05:07Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4999,10 +4999,10 @@
    "azurirano": "2026-12-22T00:55:36Z"
   }
  },
- "provjereno": "2026-12-22T05:00:55Z",
+ "provjereno": "2026-12-22T07:05:07Z",
  "guild": {
   "ime": "TITAN FOREVER",
-  "clanova": 140,
+  "clanova": 141,
   "osnovan": "2026-11-06T06:55:31Z",
   "ruleset": "Normal",
   "roster": [
@@ -5047,7 +5047,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T23:00:45Z",
+    "zadnjiLogin": "2026-12-22T05:20:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -5063,13 +5063,13 @@
    },
    {
     "ime": "Oko Sakato",
-    "level": 44,
+    "level": 45,
     "klasa": "Mage",
     "rasa": "Troll",
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T03:56:53Z",
+    "zadnjiLogin": "2026-12-22T06:02:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
@@ -5080,7 +5080,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T13:50:11Z",
+    "zadnjiLogin": "2026-12-22T05:16:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5234,7 +5234,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T23:02:59Z",
+    "zadnjiLogin": "2026-12-22T06:05:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5256,7 +5256,7 @@
     "rang": 2,
     "slug": "fru-lica",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T20:35:39Z",
+    "zadnjiLogin": "2026-12-22T06:31:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/234/140485098-avatar.jpg"
    },
    {
@@ -5597,7 +5597,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T00:03:01Z",
+    "zadnjiLogin": "2026-12-22T07:08:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5630,8 +5630,19 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T13:49:44Z",
+    "zadnjiLogin": "2026-12-22T06:49:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
+   },
+   {
+    "ime": "Heimdall Guardsman",
+    "level": 60,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "heimdall-guardsman",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T01:46:58Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/20542712-avatar.jpg"
    },
    {
     "ime": "Kain Promaja",
@@ -5928,6 +5939,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/71/9523271-avatar.jpg"
    },
    {
+    "ime": "Bota Krek",
+    "level": 41,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "bota-krek",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T07:05:02Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
+   },
+   {
     "ime": "Pisko Marko",
     "level": 40,
     "klasa": "Druid",
@@ -5948,17 +5970,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-21T20:24:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
-   },
-   {
-    "ime": "Bota Krek",
-    "level": 40,
-    "klasa": "Hunter",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "bota-krek",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-21T14:02:27Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
    },
    {
     "ime": "Daenerys Shadows",
@@ -6247,6 +6258,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/187/192996283-avatar.jpg"
    },
    {
+    "ime": "Hight Druid",
+    "level": 23,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "hight-druid",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T06:18:58Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/196481586-avatar.jpg"
+   },
+   {
     "ime": "Infuzija Bustyaaxx",
     "level": 22,
     "klasa": "Warrior",
@@ -6278,17 +6300,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-22T02:48:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/95/193217119-avatar.jpg"
-   },
-   {
-    "ime": "Hight Druid",
-    "level": 22,
-    "klasa": "Druid",
-    "rasa": "Tauren",
-    "rang": 3,
-    "slug": "hight-druid",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-22T01:21:30Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/196481586-avatar.jpg"
    },
    {
     "ime": "Minar Windfury",
