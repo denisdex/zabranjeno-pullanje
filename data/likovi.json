@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-22T00:55:36Z",
+ "azurirano": "2026-12-22T02:58:49Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3300,7 +3300,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-18T09:43:57Z",
+   "zadnjiLogin": "2026-12-22T02:31:59Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -3373,7 +3373,7 @@
      "ime": "Seal of Command",
      "rang": 1,
      "stablo": "Retribution",
-     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 119 to 125 Holy damage, 243 to 251 if the target is stunned or incapacitated."
+     "opis": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 122 to 129 Holy damage, 249 to 257 if the target is stunned or incapacitated."
     },
     {
      "ime": "Pursuit of Justice",
@@ -3470,10 +3470,10 @@
     },
     {
      "slot": "Wrist",
-     "ime": "Bracers of Valor",
+     "ime": "Soulforge Wristguards",
      "kvaliteta": "rare",
-     "wowhead": 16735,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg"
+     "wowhead": 226985,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg"
     },
     {
      "slot": "Hands",
@@ -3528,7 +3528,7 @@
    "profesije": [
     {
      "name": "Mining",
-     "skill": 264,
+     "skill": 265,
      "max": 300,
      "vrsta": "primarna"
     },
@@ -3558,24 +3558,24 @@
     }
    ],
    "statovi": {
-    "hp": 4941,
-    "resurs": 3257,
+    "hp": 4971,
+    "resurs": 3392,
     "resursIme": "Mana",
-    "str": 240,
-    "agi": 73,
-    "sta": 256,
-    "int": 135,
-    "spi": 94,
-    "armor": 3841,
-    "ap": 680,
-    "spellPower": 140,
-    "crit": 12.31,
-    "spellCrit": 13.75,
-    "rangedCrit": 2.35,
-    "dodge": 5.11,
-    "parry": 5.72,
-    "block": 5.72,
-    "dps": 104.2
+    "str": 233,
+    "agi": 70,
+    "sta": 258,
+    "int": 144,
+    "spi": 92,
+    "armor": 3870,
+    "ap": 666,
+    "spellPower": 151,
+    "crit": 12.2,
+    "spellCrit": 13.9,
+    "rangedCrit": 2.68,
+    "dodge": 5.0,
+    "parry": 5.76,
+    "block": 5.76,
+    "dps": 103.1
    },
    "reputacije": [
     {
@@ -3603,6 +3603,12 @@
      "max": 12000
     },
     {
+     "ime": "Argent Dawn",
+     "status": "Friendly",
+     "vrijednost": 5757,
+     "max": 6000
+    },
+    {
      "ime": "Gadgetzan",
      "status": "Friendly",
      "vrijednost": 5277,
@@ -3618,12 +3624,6 @@
      "ime": "Powderfuse",
      "status": "Friendly",
      "vrijednost": 4700,
-     "max": 6000
-    },
-    {
-     "ime": "Booty Bay",
-     "status": "Friendly",
-     "vrijednost": 4395,
      "max": 6000
     }
    ],
@@ -3652,7 +3652,7 @@
     {
      "kat": "Consumables",
      "ime": "Mana potions consumed",
-     "n": 63
+     "n": 66
     },
     {
      "kat": "Consumables",
@@ -3662,7 +3662,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 582
+     "n": 597
     },
     {
      "kat": "Consumables",
@@ -3712,7 +3712,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 46
+     "n": 48
     },
     {
      "kat": "Dungeons & Raids",
@@ -3807,7 +3807,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Darkmaster Gandling kills (Scholomance)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -3817,17 +3817,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18544
+     "n": 19141
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 15757
+     "n": 16251
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18273
+     "n": 18852
     },
     {
      "kat": "Creatures",
@@ -3837,13 +3837,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 9513,
+     "n": 9686,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 263
+     "n": 281
     },
     {
      "kat": "Honorable Kills",
@@ -3864,12 +3864,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 6511
+     "n": 6624
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5009
+     "n": 5013
     },
     {
      "kat": "Killing Blows",
@@ -3880,17 +3880,17 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 145
+     "n": 147
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 59
+     "n": 61
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 45
+     "n": 47
     },
     {
      "kat": "Dungeons and Raids",
@@ -3940,7 +3940,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 785
+     "n": 788
     },
     {
      "kat": "Quests",
@@ -3950,7 +3950,7 @@
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 181
+     "n": 185
     },
     {
      "kat": "Skills",
@@ -4020,7 +4020,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 305
+     "n": 309
     },
     {
      "kat": "Travel",
@@ -4030,18 +4030,18 @@
     {
      "kat": "Travel",
      "ime": "Mage Portals taken",
-     "n": 3
+     "n": 6
     },
     {
      "kat": "Travel",
      "ime": "Mage portal taken most",
-     "n": 3,
+     "n": 5,
      "opis": "Portal to Orgrimmar"
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 55
+     "n": 57
     },
     {
      "kat": "Social",
@@ -4058,25 +4058,22 @@
     "uLogu": [
      "Halt the Hail",
      "Summit Sentries",
-     "Winterfall Ritual Totem",
      "Windswept Wards",
      "Crystalline Elements",
-     "Craftsman's Writ: Orcish War Leggings",
      "Blackmaw Magic",
      "Wake Memories",
      "Barkskin Beginnings",
      "The Darkstone Tablet",
      "Mother's Milk",
      "Oculus Illusions",
-     "An Earnest Proposition",
-     "Plagued Hatchlings",
-     "Shroud of the Winter Wilds",
+     "The Ectoplasmic Distiller",
      "Eyes of the Watchers",
      "Operation: Death to Angerforge",
      "The Great Ezra Grimm",
+     "Barov Family Fortune",
      "The Madness Within"
     ],
-    "zavrseno": 895
+    "zavrseno": 914
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -4099,7 +4096,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-18T10:25:06Z"
+   "azurirano": "2026-12-22T02:58:49Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4999,7 +4996,7 @@
    "azurirano": "2026-12-22T00:55:36Z"
   }
  },
- "provjereno": "2026-12-22T00:55:36Z",
+ "provjereno": "2026-12-22T02:58:49Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 140,
@@ -5179,7 +5176,7 @@
     "rang": 2,
     "slug": "atakama-thunderstorm",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T21:26:08Z",
+    "zadnjiLogin": "2026-12-22T02:14:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/250/7393018-avatar.jpg"
    },
    {
@@ -5201,7 +5198,7 @@
     "rang": 2,
     "slug": "tanagor-karanir",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T21:22:56Z",
+    "zadnjiLogin": "2026-12-22T01:40:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/118/9325174-avatar.jpg"
    },
    {
@@ -5245,7 +5242,7 @@
     "rang": 2,
     "slug": "gangrena-stihija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T00:06:46Z",
+    "zadnjiLogin": "2026-12-22T01:34:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/97/82663521-avatar.jpg"
    },
    {
@@ -5366,7 +5363,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T09:43:57Z",
+    "zadnjiLogin": "2026-12-22T02:31:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -5531,7 +5528,7 @@
     "rang": 3,
     "slug": "gizzmo-light",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T17:51:00Z",
+    "zadnjiLogin": "2026-12-22T02:14:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/167/18620071-avatar.jpg"
    },
    {
@@ -5553,7 +5550,7 @@
     "rang": 3,
     "slug": "izida-god",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T16:03:23Z",
+    "zadnjiLogin": "2026-12-22T02:39:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/83/20169043-avatar.jpg"
    },
    {
@@ -5656,6 +5653,28 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/157/6824861-avatar.jpg"
    },
    {
+    "ime": "Blokadimir Studenkovic",
+    "level": 57,
+    "klasa": "Mage",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "blokadimir-studenkovic",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T01:45:05Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/63/7449919-avatar.jpg"
+   },
+   {
+    "ime": "Svetomir Morozhiv",
+    "level": 56,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "svetomir-morozhiv",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T01:46:25Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
+   },
+   {
     "ime": "Edifier Porsche",
     "level": 56,
     "klasa": "Hunter",
@@ -5665,28 +5684,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-21T13:42:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/152/19810968-avatar.jpg"
-   },
-   {
-    "ime": "Blokadimir Studenkovic",
-    "level": 56,
-    "klasa": "Mage",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "blokadimir-studenkovic",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-21T17:55:34Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/63/7449919-avatar.jpg"
-   },
-   {
-    "ime": "Svetomir Morozhiv",
-    "level": 55,
-    "klasa": "Paladin",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "svetomir-morozhiv",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-21T01:14:16Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
    },
    {
     "ime": "Sathrian Lævateinn",
@@ -5935,7 +5932,7 @@
     "rang": 3,
     "slug": "pisko-marko",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T22:44:50Z",
+    "zadnjiLogin": "2026-12-22T02:34:40Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/209/11636433-avatar.jpg"
    },
    {
@@ -6276,8 +6273,19 @@
     "rang": 3,
     "slug": "elferiyon-nightfall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T14:43:21Z",
+    "zadnjiLogin": "2026-12-22T02:48:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/95/193217119-avatar.jpg"
+   },
+   {
+    "ime": "Hight Druid",
+    "level": 22,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "hight-druid",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T01:21:30Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/196481586-avatar.jpg"
    },
    {
     "ime": "Minar Windfury",
@@ -6300,17 +6308,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-14T20:40:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/98/107002210-avatar.jpg"
-   },
-   {
-    "ime": "Hight Druid",
-    "level": 21,
-    "klasa": "Druid",
-    "rasa": "Tauren",
-    "rang": 3,
-    "slug": "hight-druid",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-21T23:51:42Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/196481586-avatar.jpg"
    },
    {
     "ime": "Woste Manijak",
