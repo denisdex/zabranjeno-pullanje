@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-22T09:08:29Z",
+ "azurirano": "2026-12-22T11:10:08Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -1000,20 +1000,20 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-22T07:53:46Z",
+   "zadnjiLogin": "2026-12-22T11:04:49Z",
    "izvor": "Blizzard API",
    "talenti": [
-    17,
-    34,
+    13,
+    38,
     0
    ],
    "specka": "Fury",
    "talentiPopis": [
     {
-     "ime": "Improved Heroic Strike",
-     "rang": 3,
+     "ime": "Deflection",
+     "rang": 2,
      "stablo": "Arms",
-     "opis": "Reduces the cost of your Heroic Strike ability by 3 Rage."
+     "opis": "Increases your Parry chance by 2%."
     },
     {
      "ime": "Improved Rend",
@@ -1041,15 +1041,9 @@
     },
     {
      "ime": "Deep Wounds",
-     "rang": 3,
-     "stablo": "Arms",
-     "opis": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec."
-    },
-    {
-     "ime": "Impale",
      "rang": 2,
      "stablo": "Arms",
-     "opis": "Increases the critical strike damage bonus of your abilities by 20%."
+     "opis": "Your critical strikes cause your opponent to Bleed, dealing 40% of your melee weapon's average damage over 12 sec."
     },
     {
      "ime": "Cruelty",
@@ -1070,6 +1064,12 @@
      "opis": "Increases your chance to hit with off-hand attacks by 10%."
     },
     {
+     "ime": "Blood Craze",
+     "rang": 3,
+     "stablo": "Fury",
+     "opis": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack."
+    },
+    {
      "ime": "Enrage",
      "rang": 5,
      "stablo": "Fury",
@@ -1088,22 +1088,22 @@
      "opis": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec."
     },
     {
-     "ime": "Improved Execute",
+     "ime": "Improved Berserker Rage",
      "rang": 2,
      "stablo": "Fury",
-     "opis": "Reduces the Rage cost of your Execute ability by 5."
-    },
-    {
-     "ime": "Improved Berserker Rage",
-     "rang": 1,
-     "stablo": "Fury",
-     "opis": "Your Berserker Rage ability will instantly generate 5 Rage and has a 50% chance to remove all movement impairing effects when activated."
+     "opis": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated."
     },
     {
      "ime": "Death Wish",
      "rang": 1,
      "stablo": "Fury",
      "opis": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec."
+    },
+    {
+     "ime": "Gore Drinker",
+     "rang": 2,
+     "stablo": "Fury",
+     "opis": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health."
     },
     {
      "ime": "Improved Whirlwind",
@@ -1297,7 +1297,7 @@
     "spellCrit": 7.0,
     "rangedCrit": 8.0,
     "dodge": 4.46,
-    "parry": 4.96,
+    "parry": 6.96,
     "block": 4.96,
     "dps": 100.4
    },
@@ -1371,7 +1371,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 97
+     "n": 98
     },
     {
      "kat": "Consumables",
@@ -1391,7 +1391,7 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 278
+     "n": 279
     },
     {
      "kat": "Consumables",
@@ -1561,17 +1561,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 18902
+     "n": 18968
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 15135
+     "n": 15201
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 18603
+     "n": 18669
     },
     {
      "kat": "Creatures",
@@ -1581,7 +1581,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 10016,
+     "n": 10017,
      "opis": "Humanoid"
     },
     {
@@ -1608,12 +1608,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 8821
+     "n": 8887
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5369
+     "n": 5435
     },
     {
      "kat": "Killing Blows",
@@ -1684,12 +1684,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 853
+     "n": 859
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 40.61904761904762
+     "n": 40.904761904761905
     },
     {
      "kat": "Quests",
@@ -1774,7 +1774,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 281
+     "n": 282
     },
     {
      "kat": "Travel",
@@ -1795,7 +1795,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 117
+     "n": 118
     },
     {
      "kat": "Social",
@@ -1824,19 +1824,18 @@
      "Pusillin and the Elder Azj'Tordin",
      "The Heart of the Mountain",
      "A Shifty Merchant",
-     "Blood Tinged Skies",
      "The Active Agent",
      "Get to the Roots of It",
+     "Of Love and Family",
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
      "Ribbly Screwspigot",
-     "Carrion Grubbage",
      "Operation: Death to Angerforge",
      "Houses of the Holy",
      "Barov Family Fortune",
      "Elven Legends"
     ],
-    "zavrseno": 952
+    "zavrseno": 958
    },
    "mountovi": [
     "Brown Wolf"
@@ -1851,7 +1850,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-22T09:08:29Z"
+   "azurirano": "2026-12-22T11:10:08Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4104,7 +4103,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-21T23:09:56Z",
+   "zadnjiLogin": "2026-12-22T10:35:34Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4995,10 +4994,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-22T00:55:36Z"
+   "azurirano": "2026-12-22T11:10:08Z"
   }
  },
- "provjereno": "2026-12-22T09:08:29Z",
+ "provjereno": "2026-12-22T11:10:08Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 141,
@@ -5090,7 +5089,7 @@
     "rang": 1,
     "slug": "trajanoff-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T18:10:31Z",
+    "zadnjiLogin": "2026-12-22T09:54:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
    },
    {
@@ -5233,7 +5232,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T08:25:55Z",
+    "zadnjiLogin": "2026-12-22T10:23:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5277,7 +5276,7 @@
     "rang": 2,
     "slug": "dzonin-thevein",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T21:08:31Z",
+    "zadnjiLogin": "2026-12-22T09:52:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/187/18504123-avatar.jpg"
    },
    {
@@ -5288,7 +5287,7 @@
     "rang": 2,
     "slug": "meglenia-uma",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T13:51:18Z",
+    "zadnjiLogin": "2026-12-22T10:38:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/126/11492734-avatar.jpg"
    },
    {
@@ -5442,7 +5441,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T07:53:46Z",
+    "zadnjiLogin": "2026-12-22T11:04:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5453,7 +5452,7 @@
     "rang": 3,
     "slug": "evilution-coldaxe",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T03:12:40Z",
+    "zadnjiLogin": "2026-12-22T09:10:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/219/11189467-avatar.jpg"
    },
    {
@@ -5464,7 +5463,7 @@
     "rang": 3,
     "slug": "luda-baba",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T16:56:46Z",
+    "zadnjiLogin": "2026-12-22T09:24:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/103/11434599-avatar.jpg"
    },
    {
@@ -5508,7 +5507,7 @@
     "rang": 3,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T23:09:56Z",
+    "zadnjiLogin": "2026-12-22T10:35:34Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -5607,7 +5606,7 @@
     "rang": 3,
     "slug": "newto-healing",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T23:09:44Z",
+    "zadnjiLogin": "2026-12-22T10:11:28Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
    },
    {
