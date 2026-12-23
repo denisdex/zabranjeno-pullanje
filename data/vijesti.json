@@ -9,7 +9,7 @@
    "url": "https://www.wowhead.com/news/rss/classic"
   }
  ],
- "azurirano": "2026-12-20T15:25:48Z",
+ "azurirano": "2026-12-23T15:52:27Z",
  "stavke": [
   {
    "datum": "2026-12-20T15:00:00Z",
@@ -307,17 +307,6 @@
     "Beta",
     "Raid",
     "Klase"
-   ],
-   "vrsta": "vijest"
-  },
-  {
-   "datum": "2026-09-25T18:28:04Z",
-   "naslov": "World of Warcraft: Forever Podcast & Brewfest in This Week's WoW Weekly",
-   "link": "https://www.wowhead.com/news=383127/world-of-warcraft-forever-podcast-and-brewfest-in-this-weeks-wow-weekly",
-   "izvor": "Wowhead",
-   "sazetak": "Blizzard has posted this week's WoW Weekly which includes the first episode of the WoW: Forever Podcast, Brewfest and more! Continue reading »",
-   "oznake": [
-    "Podcast"
    ],
    "vrsta": "vijest"
   }

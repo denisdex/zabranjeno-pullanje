@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-23T13:50:42Z",
+ "azurirano": "2026-12-23T15:52:27Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -999,7 +999,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-23T01:19:44Z",
+   "zadnjiLogin": "2026-12-23T15:51:47Z",
    "izvor": "Blizzard API",
    "talenti": [
     17,
@@ -1290,7 +1290,7 @@
     "int": 27,
     "spi": 83,
     "armor": 3158,
-    "ap": 824,
+    "ap": 796,
     "spellPower": 0,
     "crit": 18.0,
     "spellCrit": 7.5,
@@ -1298,7 +1298,7 @@
     "dodge": 4.5,
     "parry": 5.0,
     "block": 5.0,
-    "dps": 100.3
+    "dps": 98.3
    },
    "reputacije": [
     {
@@ -1416,6 +1416,11 @@
      "kat": "Reputation",
      "ime": "Total factions encountered",
      "n": 27
+    },
+    {
+     "kat": "Gear",
+     "ime": "Equipped epic items in item slots",
+     "n": 1
     },
     {
      "kat": "Gear",
@@ -1623,7 +1628,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 169
+     "n": 170
     },
     {
      "kat": "Dungeons and Raids",
@@ -1683,12 +1688,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 872
+     "n": 874
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 39.63636363636363
+     "n": 39.72727272727273
     },
     {
      "kat": "Quests",
@@ -1773,7 +1778,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 288
+     "n": 289
     },
     {
      "kat": "Travel",
@@ -1794,7 +1799,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 120
+     "n": 121
     },
     {
      "kat": "Social",
@@ -1809,30 +1814,30 @@
    ],
    "questovi": {
     "uLogu": [
-     "Egg Freezing",
-     "Blackmaw Pouches",
-     "Field of Honor: Week 1",
-     "Special Deliveries",
-     "Bijou's Belongings",
-     "Anthion's Strange Request",
-     "Commander Gor'shak",
-     "The Love Potion",
-     "Mother's Milk",
-     "Lethtendris's Web",
-     "Pusillin and the Elder Azj'Tordin",
-     "The Heart of the Mountain",
-     "Pip Quickwit, At Your Service!",
-     "Get to the Roots of It",
      "Lost Thunderbrew Recipe",
      "Urok Doomhowl",
-     "Ribbly Screwspigot",
-     "Find Myranda",
-     "Operation: Death to Angerforge",
      "Houses of the Holy",
+     "Mother's Milk",
+     "Elven Legends",
+     "Anthion's Strange Request",
      "Barov Family Fortune",
-     "Elven Legends"
+     "Operation: Death to Angerforge",
+     "Pusillin and the Elder Azj'Tordin",
+     "In Dreams",
+     "Bijou's Belongings",
+     "Ribbly Screwspigot",
+     "Lethtendris's Web",
+     "The Love Potion",
+     "Commander Gor'shak",
+     "Egg Freezing",
+     "The Heart of the Mountain",
+     "Breastplate of Bloodthirst",
+     "Get to the Roots of It",
+     "Field of Honor: Week 1",
+     "Blackmaw Pouches",
+     "Special Deliveries"
     ],
-    "zavrseno": 987
+    "zavrseno": 986
    },
    "mountovi": [
     "Brown Wolf"
@@ -1847,7 +1852,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg",
-   "azurirano": "2026-12-23T01:39:53Z"
+   "azurirano": "2026-12-23T15:52:27Z"
   },
   "Janica Frostelich": {
    "level": 18,
@@ -4994,7 +4999,7 @@
    "azurirano": "2026-12-23T01:39:53Z"
   }
  },
- "provjereno": "2026-12-23T13:50:42Z",
+ "provjereno": "2026-12-23T15:52:27Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 147,
@@ -5119,7 +5124,7 @@
     "rang": 2,
     "slug": "lock-mile",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T11:27:56Z",
+    "zadnjiLogin": "2026-12-23T15:07:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/2526225-avatar.jpg"
    },
    {
@@ -5229,7 +5234,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T13:23:06Z",
+    "zadnjiLogin": "2026-12-23T14:19:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5278,13 +5283,13 @@
    },
    {
     "ime": "Meglenia Uma",
-    "level": 53,
+    "level": 54,
     "klasa": "Warlock",
     "rasa": "Orc",
     "rang": 2,
     "slug": "meglenia-uma",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T10:01:12Z",
+    "zadnjiLogin": "2026-12-23T15:14:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/126/11492734-avatar.jpg"
    },
    {
@@ -5416,7 +5421,7 @@
     "rang": 3,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T14:37:09Z",
+    "zadnjiLogin": "2026-12-23T13:53:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
@@ -5460,7 +5465,7 @@
     "rang": 3,
     "slug": "melee-kitic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T01:19:44Z",
+    "zadnjiLogin": "2026-12-23T15:51:47Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/206/8412878-avatar.jpg"
    },
    {
@@ -5504,7 +5509,7 @@
     "rang": 3,
     "slug": "hot-cheese",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T11:15:05Z",
+    "zadnjiLogin": "2026-12-23T15:21:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/189/13302205-avatar.jpg"
    },
    {
@@ -5636,7 +5641,7 @@
     "rang": 3,
     "slug": "newto-healing",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T13:41:51Z",
+    "zadnjiLogin": "2026-12-23T15:30:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
    },
    {
@@ -5680,7 +5685,7 @@
     "rang": 3,
     "slug": "fabulist-discoball",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T12:03:28Z",
+    "zadnjiLogin": "2026-12-23T15:49:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/157/6824861-avatar.jpg"
    },
    {
@@ -5691,7 +5696,7 @@
     "rang": 3,
     "slug": "blokadimir-studenkovic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T11:23:47Z",
+    "zadnjiLogin": "2026-12-23T15:52:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/63/7449919-avatar.jpg"
    },
    {
@@ -5702,7 +5707,7 @@
     "rang": 3,
     "slug": "svetomir-morozhiv",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T13:31:02Z",
+    "zadnjiLogin": "2026-12-23T14:52:26Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
    },
    {
@@ -5754,7 +5759,7 @@
     "rang": 3,
     "slug": "shamke-totemic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T13:37:01Z",
+    "zadnjiLogin": "2026-12-23T15:30:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
    },
    {
@@ -6161,7 +6166,7 @@
     "rang": 3,
     "slug": "mara-kamenot",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T13:22:42Z",
+    "zadnjiLogin": "2026-12-23T14:46:14Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
@@ -6436,7 +6441,7 @@
     "rang": 4,
     "slug": "chibe-tamo",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T12:59:03Z",
+    "zadnjiLogin": "2026-12-23T14:23:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/142275513-avatar.jpg"
    },
    {
@@ -6491,7 +6496,7 @@
     "rang": 5,
     "slug": "drood-transformer",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T13:16:58Z",
+    "zadnjiLogin": "2026-12-23T15:07:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/80/18106704-avatar.jpg"
    },
    {
