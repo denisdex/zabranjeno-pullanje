@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-23T05:43:26Z",
+ "azurirano": "2026-12-23T07:45:15Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4994,7 +4994,7 @@
    "azurirano": "2026-12-23T01:39:53Z"
   }
  },
- "provjereno": "2026-12-23T05:43:26Z",
+ "provjereno": "2026-12-23T07:45:15Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 147,
@@ -5009,7 +5009,7 @@
     "rang": 0,
     "slug": "shadowko-titan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T21:58:20Z",
+    "zadnjiLogin": "2026-12-23T06:56:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/252/11552764-avatar.jpg"
    },
    {
@@ -5229,7 +5229,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T22:44:12Z",
+    "zadnjiLogin": "2026-12-23T07:40:38Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5251,7 +5251,7 @@
     "rang": 2,
     "slug": "fru-lica",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T19:40:32Z",
+    "zadnjiLogin": "2026-12-23T06:56:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/234/140485098-avatar.jpg"
    },
    {
@@ -5343,6 +5343,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/67/542531-avatar.jpg"
    },
    {
+    "ime": "Dread Thorn",
+    "level": 60,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "dread-thorn",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-22T20:05:53Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/95/663135-avatar.jpg"
+   },
+   {
     "ime": "Nemke Hordash",
     "level": 60,
     "klasa": "Druid",
@@ -5385,6 +5396,17 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-22T22:11:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/61/4252477-avatar.jpg"
+   },
+   {
+    "ime": "Psyy Forever",
+    "level": 60,
+    "klasa": "Shaman",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "psyy-forever",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-23T00:56:43Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/46/4340526-avatar.jpg"
    },
    {
     "ime": "Jinu Spiritwalker",
@@ -5482,7 +5504,7 @@
     "rang": 3,
     "slug": "hot-cheese",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T20:39:30Z",
+    "zadnjiLogin": "2026-12-23T06:25:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/189/13302205-avatar.jpg"
    },
    {
@@ -5517,6 +5539,17 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-21T22:04:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/181/14543797-avatar.jpg"
+   },
+   {
+    "ime": "Predator Grijeh",
+    "level": 60,
+    "klasa": "Shaman",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "predator-grijeh",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-23T00:47:08Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/104/18356328-avatar.jpg"
    },
    {
     "ime": "Gizzmo Light",
@@ -5592,7 +5625,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T03:28:27Z",
+    "zadnjiLogin": "2026-12-23T07:13:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5627,39 +5660,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-23T05:42:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
-   },
-   {
-    "ime": "Predator Grijeh",
-    "level": 60,
-    "klasa": "Shaman",
-    "rasa": "Tauren",
-    "rang": 3,
-    "slug": "predator-grijeh",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-23T00:47:08Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/104/18356328-avatar.jpg"
-   },
-   {
-    "ime": "Dread Thorn",
-    "level": 60,
-    "klasa": "Hunter",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "dread-thorn",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-22T20:05:53Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/95/663135-avatar.jpg"
-   },
-   {
-    "ime": "Psyy Forever",
-    "level": 60,
-    "klasa": "Shaman",
-    "rasa": "Tauren",
-    "rang": 3,
-    "slug": "psyy-forever",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-23T00:56:43Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/46/4340526-avatar.jpg"
    },
    {
     "ime": "Kain Promaja",
@@ -5765,8 +5765,19 @@
     "rang": 3,
     "slug": "metasploit-harness",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T18:39:15Z",
+    "zadnjiLogin": "2026-12-23T07:15:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
+   },
+   {
+    "ime": "Boki Dee",
+    "level": 50,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "boki-dee",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-23T07:21:45Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/3/194712579-avatar.jpg"
    },
    {
     "ime": "Dkevil Dkevil",
@@ -5787,19 +5798,8 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T20:04:54Z",
+    "zadnjiLogin": "2026-12-23T05:59:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
-   },
-   {
-    "ime": "Boki Dee",
-    "level": 49,
-    "klasa": "Paladin",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "boki-dee",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-22T19:45:42Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/3/194712579-avatar.jpg"
    },
    {
     "ime": "Cela Lock",
