@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-23T07:45:15Z",
+ "azurirano": "2026-12-23T09:46:47Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4994,7 +4994,7 @@
    "azurirano": "2026-12-23T01:39:53Z"
   }
  },
- "provjereno": "2026-12-23T07:45:15Z",
+ "provjereno": "2026-12-23T09:46:47Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 147,
@@ -5185,7 +5185,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T22:39:19Z",
+    "zadnjiLogin": "2026-12-23T09:31:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5229,7 +5229,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T07:40:38Z",
+    "zadnjiLogin": "2026-12-23T08:34:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5350,7 +5350,7 @@
     "rang": 3,
     "slug": "dread-thorn",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T20:05:53Z",
+    "zadnjiLogin": "2026-12-23T08:55:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/95/663135-avatar.jpg"
    },
    {
@@ -5592,7 +5592,7 @@
     "rang": 3,
     "slug": "elenaria-darkwhisper",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T14:48:26Z",
+    "zadnjiLogin": "2026-12-23T08:25:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/213/39878357-avatar.jpg"
    },
    {
@@ -5680,7 +5680,7 @@
     "rang": 3,
     "slug": "fabulist-discoball",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T23:49:29Z",
+    "zadnjiLogin": "2026-12-23T09:29:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/157/6824861-avatar.jpg"
    },
    {
@@ -5748,13 +5748,13 @@
    },
    {
     "ime": "Shamke Totemic",
-    "level": 50,
+    "level": 51,
     "klasa": "Shaman",
     "rasa": "Tauren",
     "rang": 3,
     "slug": "shamke-totemic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T20:43:21Z",
+    "zadnjiLogin": "2026-12-23T09:10:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
    },
    {
@@ -5974,7 +5974,7 @@
     "rang": 3,
     "slug": "daenerys-shadows",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T23:25:22Z",
+    "zadnjiLogin": "2026-12-23T09:14:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
@@ -6128,7 +6128,7 @@
     "rang": 3,
     "slug": "bahti-bazz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T19:27:57Z",
+    "zadnjiLogin": "2026-12-23T09:45:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/96/12378208-avatar.jpg"
    },
    {
@@ -6161,7 +6161,7 @@
     "rang": 3,
     "slug": "mara-kamenot",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T23:43:57Z",
+    "zadnjiLogin": "2026-12-23T09:14:27Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
@@ -6275,6 +6275,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/51/124744499-avatar.jpg"
    },
    {
+    "ime": "Infuzija Bustyaaxx",
+    "level": 23,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "infuzija-bustyaaxx",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-23T09:48:24Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/75/35829067-avatar.jpg"
+   },
+   {
     "ime": "Veliki Shaban",
     "level": 23,
     "klasa": "Shaman",
@@ -6295,17 +6306,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-22T21:22:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/196481586-avatar.jpg"
-   },
-   {
-    "ime": "Infuzija Bustyaaxx",
-    "level": 22,
-    "klasa": "Warrior",
-    "rasa": "Tauren",
-    "rang": 3,
-    "slug": "infuzija-bustyaaxx",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-22T19:55:27Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/75/35829067-avatar.jpg"
    },
    {
     "ime": "Contessa Kursar",
