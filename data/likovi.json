@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-24T04:06:00Z",
+ "azurirano": "2026-12-24T06:09:36Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2339,7 +2339,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-24T01:49:06Z",
+   "zadnjiLogin": "2026-12-24T04:55:28Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -2650,7 +2650,7 @@
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 4096,
+     "vrijednost": 4348,
      "max": 21000
     },
     {
@@ -2662,7 +2662,7 @@
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 9596,
+     "vrijednost": 9808,
      "max": 12000
     },
     {
@@ -2674,19 +2674,19 @@
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 5083,
+     "vrijednost": 5176,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 4738,
+     "vrijednost": 4831,
      "max": 12000
     },
     {
      "ime": "Earthen Ring",
      "status": "Honored",
-     "vrijednost": 146,
+     "vrijednost": 252,
      "max": 12000
     },
     {
@@ -2700,7 +2700,7 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 114
+     "n": 115
     },
     {
      "kat": "Consumables",
@@ -2756,7 +2756,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 28
+     "n": 29
     },
     {
      "kat": "Gear",
@@ -2821,7 +2821,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 76
+     "n": 77
     },
     {
      "kat": "Dungeons & Raids",
@@ -2851,7 +2851,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Nanaya Kills (Shaper's Terrace)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -2941,17 +2941,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 28085
+     "n": 28177
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 22470
+     "n": 22558
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 26922
+     "n": 27010
     },
     {
      "kat": "Creatures",
@@ -2967,7 +2967,7 @@
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 398
+     "n": 402
     },
     {
      "kat": "Honorable Kills",
@@ -3009,7 +3009,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 11353
+     "n": 11378
     },
     {
      "kat": "Killing Blows",
@@ -3111,12 +3111,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1034
+     "n": 1037
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 24.61904761904762
+     "n": 24.69047619047619
     },
     {
      "kat": "Quests",
@@ -3196,7 +3196,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 393
+     "n": 396
     },
     {
      "kat": "Travel",
@@ -3206,12 +3206,12 @@
     {
      "kat": "Travel",
      "ime": "Mage Portals taken",
-     "n": 13
+     "n": 16
     },
     {
      "kat": "Travel",
      "ime": "Mage portal taken most",
-     "n": 7,
+     "n": 9,
      "opis": "Portal to Orgrimmar"
     },
     {
@@ -3245,13 +3245,10 @@
      "The Heart of the Mountain",
      "Conquering Arathi Basin",
      "Barkskin Beginnings",
-     "Crystalline Elements",
-     "Essence of Seeping Slimes",
-     "The Dark Crystal",
      "Blackmaw Magic",
      "Conflict at Darkspear Islands"
     ],
-    "zavrseno": 1193
+    "zavrseno": 1196
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -3273,7 +3270,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-24T02:04:01Z"
+   "azurirano": "2026-12-24T06:09:36Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -4988,7 +4985,7 @@
    "azurirano": "2026-12-23T19:57:06Z"
   }
  },
- "provjereno": "2026-12-24T04:06:00Z",
+ "provjereno": "2026-12-24T06:09:36Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 148,
@@ -5212,7 +5209,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T20:27:17Z",
+    "zadnjiLogin": "2026-12-24T05:52:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5377,7 +5374,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T01:49:06Z",
+    "zadnjiLogin": "2026-12-24T04:55:28Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5641,7 +5638,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T21:48:04Z",
+    "zadnjiLogin": "2026-12-24T05:49:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5674,7 +5671,7 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T02:27:36Z",
+    "zadnjiLogin": "2026-12-24T04:14:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5792,7 +5789,7 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T20:31:08Z",
+    "zadnjiLogin": "2026-12-24T06:12:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
@@ -5990,7 +5987,7 @@
     "rang": 3,
     "slug": "bota-krek",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-22T14:35:27Z",
+    "zadnjiLogin": "2026-12-24T05:28:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/22/110975766-avatar.jpg"
    },
    {
