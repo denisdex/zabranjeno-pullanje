@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-24T02:04:01Z",
+ "azurirano": "2026-12-24T04:06:00Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4988,7 +4988,7 @@
    "azurirano": "2026-12-23T19:57:06Z"
   }
  },
- "provjereno": "2026-12-24T02:04:01Z",
+ "provjereno": "2026-12-24T04:06:00Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 148,
@@ -5058,7 +5058,7 @@
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T04:39:32Z",
+    "zadnjiLogin": "2026-12-24T02:10:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
@@ -5410,7 +5410,7 @@
     "rang": 3,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T23:55:22Z",
+    "zadnjiLogin": "2026-12-24T03:46:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
@@ -5674,7 +5674,7 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T20:26:11Z",
+    "zadnjiLogin": "2026-12-24T02:27:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5689,6 +5689,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/208/404432-avatar.jpg"
    },
    {
+    "ime": "Svetomir Morozhiv",
+    "level": 58,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "svetomir-morozhiv",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-24T02:07:18Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
+   },
+   {
     "ime": "Blokadimir Studenkovic",
     "level": 58,
     "klasa": "Mage",
@@ -5698,17 +5709,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-23T15:52:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/63/7449919-avatar.jpg"
-   },
-   {
-    "ime": "Svetomir Morozhiv",
-    "level": 57,
-    "klasa": "Paladin",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "svetomir-morozhiv",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-23T16:25:07Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
    },
    {
     "ime": "Edifier Porsche",
@@ -6474,7 +6474,7 @@
     "rang": 4,
     "slug": "mash-ina",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-17T02:49:57Z",
+    "zadnjiLogin": "2026-12-24T02:09:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/201/73522377-avatar.jpg"
    },
    {
