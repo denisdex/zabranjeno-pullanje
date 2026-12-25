@@ -1,108 +1,132 @@
 {
- "azurirano": "2026-12-24T22:33:20Z",
+ "azurirano": "2026-12-25T00:35:35Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-24T00:05:27Z",
+   "zadnjiLogin": "2026-12-25T00:30:55Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
-    5,
-    46
+    34,
+    0
    ],
-   "specka": "Restoration",
+   "specka": "Enhancement",
    "talentiPopis": [
     {
-     "ime": "Ancestral Knowledge",
+     "ime": "Concussion",
+     "rang": 5,
+     "stablo": "Elemental Combat",
+     "opis": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%."
+    },
+    {
+     "ime": "Elemental Devastation",
+     "rang": 3,
+     "stablo": "Elemental Combat",
+     "opis": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec."
+    },
+    {
+     "ime": "Reverberation",
+     "rang": 3,
+     "stablo": "Elemental Combat",
+     "opis": "Reduces the cooldown of your Shock spells by 0.6 sec."
+    },
+    {
+     "ime": "Call of Flame",
+     "rang": 3,
+     "stablo": "Elemental Combat",
+     "opis": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec."
+    },
+    {
+     "ime": "Elemental Focus",
+     "rang": 1,
+     "stablo": "Elemental Combat",
+     "opis": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%."
+    },
+    {
+     "ime": "Trial by Fire",
+     "rang": 2,
+     "stablo": "Elemental Combat",
+     "opis": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec."
+    },
+    {
+     "ime": "Thundering Strikes",
      "rang": 5,
      "stablo": "Enhancement",
-     "opis": "Increases your Intellect by 10%."
+     "opis": "Improves your chance to get a critical strike with all spells and attacks by 5%."
     },
     {
-     "ime": "Improved Healing Wave",
-     "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Reduces the casting time of your Healing Wave spell by 0.5 sec."
-    },
-    {
-     "ime": "Tidal Focus",
-     "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
-    },
-    {
-     "ime": "Mindfulness",
+     "ime": "Ancestral Knowledge",
      "rang": 3,
-     "stablo": "Restoration",
-     "opis": "Allows 50% of your Mana regeneration to continue while casting."
+     "stablo": "Enhancement",
+     "opis": "Increases your Intellect by 6%."
     },
     {
-     "ime": "Totemic Focus",
-     "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Reduces the Mana cost of your totems and any spells that summon or move them by 25%."
-    },
-    {
-     "ime": "Ancestral Healing",
+     "ime": "Mental Dexterity",
      "rang": 3,
-     "stablo": "Restoration",
-     "opis": "Increases your target's armor value by 25% for 15 sec after getting a critical effect from one of your healing spells."
+     "stablo": "Enhancement",
+     "opis": "Increases your Attack Power by an amount equal to 100% of your Intellect."
     },
     {
-     "ime": "Healing Focus",
+     "ime": "Elemental Weapons",
      "rang": 3,
-     "stablo": "Restoration",
-     "opis": "Gives your healing spells a 70% chance to not lose casting time when you take damage."
+     "stablo": "Enhancement",
+     "opis": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%."
     },
     {
-     "ime": "Water Shield",
+     "ime": "Shamanistic Focus",
      "rang": 1,
-     "stablo": "Restoration",
-     "opis": "The caster is surrounded by 4 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time."
+     "stablo": "Enhancement",
+     "opis": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%."
     },
     {
-     "ime": "Tidal Mastery",
+     "ime": "Flurry",
      "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Increases the critical effect chance of your healing spells by 5%."
+     "stablo": "Enhancement",
+     "opis": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike."
     },
     {
-     "ime": "Restorative Totems",
+     "ime": "Stormstrike",
+     "rang": 1,
+     "stablo": "Enhancement",
+     "opis": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec."
+    },
+    {
+     "ime": "Improved Ghost Wolf",
+     "rang": 2,
+     "stablo": "Enhancement",
+     "opis": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors."
+    },
+    {
+     "ime": "Spirit Weapons",
+     "rang": 1,
+     "stablo": "Enhancement",
+     "opis": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active."
+    },
+    {
+     "ime": "Mental Quickness",
+     "rang": 2,
+     "stablo": "Enhancement",
+     "opis": "Increases your spell damage and healing by up to 30% of your Intellect."
+    },
+    {
+     "ime": "Improved Stormstrike",
+     "rang": 2,
+     "stablo": "Enhancement",
+     "opis": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry."
+    },
+    {
+     "ime": "Maelstrom Weapon",
      "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Increases the effect of your Mana Spring Totem by 25% and increases the effect of your Healing Stream Totem by 50%."
+     "stablo": "Enhancement",
+     "opis": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 60% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec."
     },
     {
-     "ime": "Mana Tide Totem",
+     "ime": "Rage of the Farseer",
      "rang": 1,
-     "stablo": "Restoration",
-     "opis": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards."
-    },
-    {
-     "ime": "Healing Way",
-     "rang": 3,
-     "stablo": "Restoration",
-     "opis": "Increases the amount healed by your Healing Wave spell by 25%."
-    },
-    {
-     "ime": "Nature's Swiftness",
-     "rang": 1,
-     "stablo": "Restoration",
-     "opis": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell."
-    },
-    {
-     "ime": "Purification",
-     "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec."
-    },
-    {
-     "ime": "Riptide",
-     "rang": 1,
-     "stablo": "Restoration",
-     "opis": "Heals a friendly target for 913 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%."
+     "stablo": "Enhancement",
+     "opis": "Increases your attack speed by 30% for 25 sec."
     }
    ],
    "oprema": [
@@ -115,17 +139,17 @@
     },
     {
      "slot": "Neck",
-     "ime": "Dragon's Eye",
+     "ime": "Nacreous Shell Necklace",
      "kvaliteta": "rare",
-     "wowhead": 10829,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133279.jpg"
+     "wowhead": 22403,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133297.jpg"
     },
     {
      "slot": "Shoulder",
-     "ime": "Lead Surveyor's Mantle",
+     "ime": "Hermit's Pauldron",
      "kvaliteta": "rare",
-     "wowhead": 11842,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135046.jpg"
+     "wowhead": 275737,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg"
     },
     {
      "slot": "Chest",
@@ -137,24 +161,26 @@
     },
     {
      "slot": "Waist",
-     "ime": "Barrage Girdle",
+     "ime": "Girdle of The Five Thunders",
      "kvaliteta": "rare",
-     "wowhead": 18721,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132507.jpg"
+     "wowhead": 227018,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg"
     },
     {
      "slot": "Legs",
-     "ime": "Woollies of the Prancing Minstrel",
+     "ime": "Warbear Woolies",
      "kvaliteta": "rare",
-     "wowhead": 13383,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134594.jpg"
+     "wowhead": 15065,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Feet",
-     "ime": "Magister's Boots",
+     "ime": "Bloodmail Boots",
      "kvaliteta": "rare",
-     "wowhead": 16682,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132536.jpg"
+     "wowhead": 14616,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+     "enchant": "Enchanted: Stamina +5 and Armor +40"
     },
     {
      "slot": "Wrist",
@@ -207,18 +233,18 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Argent Crusader",
-     "kvaliteta": "rare",
-     "wowhead": 13249,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135150.jpg",
-     "enchant": "Windfury 4"
+     "ime": "The Unstoppable Force",
+     "kvaliteta": "epic",
+     "wowhead": 19323,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
+     "enchant": "Enchanted: Crusader"
     },
     {
      "slot": "Ranged",
-     "ime": "Totem of Sustaining",
+     "ime": "Totem of the Maelstrom",
      "kvaliteta": "rare",
-     "wowhead": 23200,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134918.jpg"
+     "wowhead": 272432,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/1020304.jpg"
     }
    ],
    "profesije": [
@@ -254,24 +280,24 @@
     }
    ],
    "statovi": {
-    "hp": 4210,
-    "resurs": 4585,
+    "hp": 4720,
+    "resurs": 3715,
     "resursIme": "Mana",
-    "str": 118,
-    "agi": 49,
-    "sta": 214,
-    "int": 223,
-    "spi": 178,
-    "armor": 2027,
-    "ap": 394,
-    "spellPower": 138,
-    "crit": 4.69,
-    "spellCrit": 9.57,
-    "rangedCrit": 4.5,
-    "dodge": 4.19,
-    "parry": 0.0,
+    "str": 183,
+    "agi": 75,
+    "sta": 248,
+    "int": 165,
+    "spi": 137,
+    "armor": 2225,
+    "ap": 715,
+    "spellPower": 103,
+    "crit": 17.01,
+    "spellCrit": 15.59,
+    "rangedCrit": 11.5,
+    "dodge": 5.51,
+    "parry": 5.0,
     "block": 5.0,
-    "dps": 67.5
+    "dps": 107.6
    },
    "reputacije": [
     {
@@ -327,23 +353,23 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 234
+     "n": 239
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 92
+     "n": 108
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 33,
-     "opis": "Runecloth Bandage"
+     "n": 43,
+     "opis": "Heavy Runecloth Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 12
+     "n": 13
     },
     {
      "kat": "Consumables",
@@ -358,7 +384,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1175
+     "n": 1183
     },
     {
      "kat": "Consumables",
@@ -478,7 +504,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 83
+     "n": 85
     },
     {
      "kat": "Dungeons & Raids",
@@ -598,17 +624,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 27954
+     "n": 28060
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 20827
+     "n": 20828
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 26779
+     "n": 26885
     },
     {
      "kat": "Creatures",
@@ -618,7 +644,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 13974,
+     "n": 14039,
      "opis": "Humanoid"
     },
     {
@@ -676,17 +702,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 10730
+     "n": 10823
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6955
+     "n": 6956
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 4142,
+     "n": 4143,
      "opis": "Kalimdor"
     },
     {
@@ -718,7 +744,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 369
+     "n": 372
     },
     {
      "kat": "Battlegrounds",
@@ -748,12 +774,12 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 67
+     "n": 70
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 49
+     "n": 52
     },
     {
      "kat": "Dungeons and Raids",
@@ -808,7 +834,7 @@
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 28.714285714285715
+     "n": 27.916666666666668
     },
     {
      "kat": "Quests",
@@ -893,7 +919,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 524
+     "n": 528
     },
     {
      "kat": "Travel",
@@ -968,7 +994,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-24T02:04:01Z"
+   "azurirano": "2026-12-25T00:35:35Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -4987,7 +5013,7 @@
    "azurirano": "2026-12-23T19:57:06Z"
   }
  },
- "provjereno": "2026-12-24T22:33:20Z",
+ "provjereno": "2026-12-25T00:35:35Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 151,
@@ -5002,7 +5028,7 @@
     "rang": 0,
     "slug": "shadowko-titan",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T18:28:19Z",
+    "zadnjiLogin": "2026-12-24T23:54:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/252/11552764-avatar.jpg"
    },
    {
@@ -5024,7 +5050,7 @@
     "rang": 1,
     "slug": "zaz-baz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T08:29:14Z",
+    "zadnjiLogin": "2026-12-25T00:33:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19090189-avatar.jpg"
    },
    {
@@ -5035,7 +5061,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T06:52:48Z",
+    "zadnjiLogin": "2026-12-25T00:19:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -5068,7 +5094,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T08:19:51Z",
+    "zadnjiLogin": "2026-12-25T00:37:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5079,7 +5105,7 @@
     "rang": 1,
     "slug": "trajanoff-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T08:00:06Z",
+    "zadnjiLogin": "2026-12-24T23:38:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
    },
    {
@@ -5112,7 +5138,7 @@
     "rang": 2,
     "slug": "lock-mile",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T16:13:36Z",
+    "zadnjiLogin": "2026-12-24T23:56:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/2526225-avatar.jpg"
    },
    {
@@ -5123,7 +5149,7 @@
     "rang": 2,
     "slug": "spart-ironwall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T15:39:05Z",
+    "zadnjiLogin": "2026-12-24T23:53:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/2674716-avatar.jpg"
    },
    {
@@ -5145,7 +5171,7 @@
     "rang": 2,
     "slug": "wedz-sparrow",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T20:54:09Z",
+    "zadnjiLogin": "2026-12-24T23:53:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/30/6621470-avatar.jpg"
    },
    {
@@ -5167,7 +5193,7 @@
     "rang": 2,
     "slug": "klicc-klacc",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-21T15:10:59Z",
+    "zadnjiLogin": "2026-12-24T23:47:14Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/2/7078402-avatar.jpg"
    },
    {
@@ -5189,7 +5215,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T17:45:17Z",
+    "zadnjiLogin": "2026-12-25T00:00:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5200,7 +5226,7 @@
     "rang": 2,
     "slug": "tanagor-karanir",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T16:04:54Z",
+    "zadnjiLogin": "2026-12-24T23:53:26Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/118/9325174-avatar.jpg"
    },
    {
@@ -5211,7 +5237,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T13:12:44Z",
+    "zadnjiLogin": "2026-12-24T23:50:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5233,7 +5259,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T22:23:00Z",
+    "zadnjiLogin": "2026-12-24T23:52:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5288,7 +5314,7 @@
     "rang": 2,
     "slug": "ministar-silvezhina",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T13:23:45Z",
+    "zadnjiLogin": "2026-12-24T23:29:47Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/109/14159469-avatar.jpg"
    },
    {
@@ -5299,7 +5325,7 @@
     "rang": 2,
     "slug": "halo-halomage",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-18T17:24:36Z",
+    "zadnjiLogin": "2026-12-25T00:13:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/202/18759626-avatar.jpg"
    },
    {
@@ -5321,7 +5347,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T00:05:27Z",
+    "zadnjiLogin": "2026-12-25T00:30:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5354,7 +5380,7 @@
     "rang": 3,
     "slug": "nemke-hordash",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T20:05:39Z",
+    "zadnjiLogin": "2026-12-24T23:57:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/114/1588594-avatar.jpg"
    },
    {
@@ -5398,7 +5424,7 @@
     "rang": 3,
     "slug": "psyy-forever",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T21:37:29Z",
+    "zadnjiLogin": "2026-12-25T00:11:27Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/46/4340526-avatar.jpg"
    },
    {
@@ -5409,7 +5435,7 @@
     "rang": 3,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T21:21:28Z",
+    "zadnjiLogin": "2026-12-24T22:57:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
@@ -5519,7 +5545,7 @@
     "rang": 3,
     "slug": "lulamira-lula",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T17:30:02Z",
+    "zadnjiLogin": "2026-12-24T23:55:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/116/13575796-avatar.jpg"
    },
    {
@@ -5541,7 +5567,7 @@
     "rang": 3,
     "slug": "forever-hellangelica",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T16:04:46Z",
+    "zadnjiLogin": "2026-12-24T23:00:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/181/14543797-avatar.jpg"
    },
    {
@@ -5552,7 +5578,7 @@
     "rang": 3,
     "slug": "drood-transformer",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T21:10:50Z",
+    "zadnjiLogin": "2026-12-25T00:29:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/80/18106704-avatar.jpg"
    },
    {
@@ -5563,7 +5589,7 @@
     "rang": 3,
     "slug": "predator-grijeh",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T21:31:40Z",
+    "zadnjiLogin": "2026-12-25T00:33:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/104/18356328-avatar.jpg"
    },
    {
@@ -5618,7 +5644,7 @@
     "rang": 3,
     "slug": "zixka-wolfcaller",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T19:04:03Z",
+    "zadnjiLogin": "2026-12-24T22:37:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/146/51755410-avatar.jpg"
    },
    {
@@ -5651,7 +5677,7 @@
     "rang": 3,
     "slug": "newto-healing",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T21:31:16Z",
+    "zadnjiLogin": "2026-12-24T23:01:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
    },
    {
@@ -5695,7 +5721,7 @@
     "rang": 3,
     "slug": "svetomir-morozhiv",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T22:26:08Z",
+    "zadnjiLogin": "2026-12-25T00:18:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
    },
    {
@@ -5736,7 +5762,7 @@
     "rang": 3,
     "slug": "tomatoboss-tomato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T20:36:33Z",
+    "zadnjiLogin": "2026-12-24T23:08:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/241/69348337-avatar.jpg"
    },
    {
@@ -5762,6 +5788,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/3/194712579-avatar.jpg"
    },
    {
+    "ime": "Metasploit Harness",
+    "level": 52,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "metasploit-harness",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-24T23:22:01Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
+   },
+   {
     "ime": "Djoka Sapotoka",
     "level": 52,
     "klasa": "Shaman",
@@ -5782,17 +5819,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-24T21:07:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
-   },
-   {
-    "ime": "Metasploit Harness",
-    "level": 51,
-    "klasa": "Shaman",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "metasploit-harness",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-24T17:33:28Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
    },
    {
     "ime": "Rammstein Kg",
@@ -5817,6 +5843,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/211/12813011-avatar.jpg"
    },
    {
+    "ime": "Nele Zaborav",
+    "level": 49,
+    "klasa": "Priest",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "nele-zaborav",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-24T23:16:41Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/133/15273093-avatar.jpg"
+   },
+   {
     "ime": "Troloslav Sjekirko",
     "level": 49,
     "klasa": "Warrior",
@@ -5837,17 +5874,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-18T00:40:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/42/9384490-avatar.jpg"
-   },
-   {
-    "ime": "Nele Zaborav",
-    "level": 48,
-    "klasa": "Priest",
-    "rasa": "Troll",
-    "rang": 3,
-    "slug": "nele-zaborav",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-23T22:58:44Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/133/15273093-avatar.jpg"
    },
    {
     "ime": "Samo Jako",
@@ -5879,7 +5905,7 @@
     "rang": 3,
     "slug": "creditcard-securitycode",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T21:07:45Z",
+    "zadnjiLogin": "2026-12-25T00:33:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/176/19273136-avatar.jpg"
    },
    {
@@ -5967,7 +5993,7 @@
     "rang": 3,
     "slug": "daenerys-shadows",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T22:12:40Z",
+    "zadnjiLogin": "2026-12-24T23:43:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/241/124833009-avatar.jpg"
    },
    {
@@ -6033,7 +6059,7 @@
     "rang": 3,
     "slug": "grich-witch",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T18:06:41Z",
+    "zadnjiLogin": "2026-12-25T00:32:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/145/18666897-avatar.jpg"
    },
    {
@@ -6044,19 +6070,30 @@
     "rang": 3,
     "slug": "skeletor-paymon",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T18:06:38Z",
+    "zadnjiLogin": "2026-12-25T00:33:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/1/18817025-avatar.jpg"
    },
    {
     "ime": "Ambrose Mourne",
-    "level": 36,
+    "level": 37,
     "klasa": "Warrior",
     "rasa": "Undead",
     "rang": 3,
     "slug": "ambrose-mourne",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T23:35:36Z",
+    "zadnjiLogin": "2026-12-25T00:26:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/34/4147490-avatar.jpg"
+   },
+   {
+    "ime": "Mara Kamenot",
+    "level": 37,
+    "klasa": "Mage",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "mara-kamenot",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-24T23:35:52Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
     "ime": "Katusy Bambusi",
@@ -6077,19 +6114,8 @@
     "rang": 3,
     "slug": "dcm-zr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T00:31:37Z",
+    "zadnjiLogin": "2026-12-25T00:12:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/226/178562786-avatar.jpg"
-   },
-   {
-    "ime": "Mara Kamenot",
-    "level": 36,
-    "klasa": "Mage",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "mara-kamenot",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-24T18:57:41Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
     "ime": "Hakkan Cloudland",
@@ -6434,24 +6460,24 @@
    },
    {
     "ime": "Chibe Tamo",
-    "level": 33,
+    "level": 34,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "chibe-tamo",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T20:46:55Z",
+    "zadnjiLogin": "2026-12-25T00:32:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/142275513-avatar.jpg"
    },
    {
     "ime": "Trula Sisa",
-    "level": 26,
+    "level": 28,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 4,
     "slug": "trula-sisa",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T19:39:16Z",
+    "zadnjiLogin": "2026-12-24T22:51:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/196/196628420-avatar.jpg"
    },
    {
@@ -6572,7 +6598,7 @@
     "rang": 5,
     "slug": "strider-wolthor",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-23T03:14:55Z",
+    "zadnjiLogin": "2026-12-24T23:53:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/24/178731544-avatar.jpg"
    },
    {
