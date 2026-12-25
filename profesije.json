@@ -117,7 +117,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 263
+          "skill": 275
         },
         {
           "name": "First Aid",
@@ -151,7 +151,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 238
+          "skill": 264
         },
         {
           "name": "First Aid",
@@ -2186,6 +2186,18 @@
       "character": "rogue",
       "profession": "Fishing",
       "skill": 238
+    },
+    {
+      "date": "2026-12-25",
+      "character": "venos",
+      "profession": "Fishing",
+      "skill": 275
+    },
+    {
+      "date": "2026-12-25",
+      "character": "rogue",
+      "profession": "Fishing",
+      "skill": 264
     }
   ],
   "flows": [
