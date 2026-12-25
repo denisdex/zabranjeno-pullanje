@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-25T02:37:41Z",
+ "azurirano": "2026-12-25T04:39:30Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-25T00:30:55Z",
+   "zadnjiLogin": "2026-12-25T02:55:16Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -237,7 +237,7 @@
      "kvaliteta": "epic",
      "wowhead": 19323,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
-     "enchant": "Enchanted: Crusader"
+     "enchant": "Enchanted: Crusader; Windfury 4"
     },
     {
      "slot": "Ranged",
@@ -624,17 +624,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 28060
+     "n": 28160
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 20828
+     "n": 20895
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 26885
+     "n": 26985
     },
     {
      "kat": "Creatures",
@@ -644,7 +644,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 14039,
+     "n": 14041,
      "opis": "Humanoid"
     },
     {
@@ -702,12 +702,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 10823
+     "n": 10923
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6956
+     "n": 7056
     },
     {
      "kat": "Killing Blows",
@@ -919,7 +919,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 528
+     "n": 530
     },
     {
      "kat": "Travel",
@@ -994,7 +994,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-25T00:35:35Z"
+   "azurirano": "2026-12-25T04:39:30Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -5013,7 +5013,7 @@
    "azurirano": "2026-12-23T19:57:06Z"
   }
  },
- "provjereno": "2026-12-25T02:37:41Z",
+ "provjereno": "2026-12-25T04:39:30Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 151,
@@ -5072,7 +5072,7 @@
     "rang": 1,
     "slug": "star-smite",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-25T02:06:08Z",
+    "zadnjiLogin": "2026-12-25T02:40:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/77011687-avatar.jpg"
    },
    {
@@ -5193,7 +5193,7 @@
     "rang": 2,
     "slug": "klicc-klacc",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T23:47:14Z",
+    "zadnjiLogin": "2026-12-25T03:10:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/2/7078402-avatar.jpg"
    },
    {
@@ -5347,7 +5347,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-25T00:30:55Z",
+    "zadnjiLogin": "2026-12-25T02:55:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5699,7 +5699,7 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T16:31:36Z",
+    "zadnjiLogin": "2026-12-25T03:43:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
