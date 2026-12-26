@@ -117,7 +117,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 275
+          "skill": 300
         },
         {
           "name": "First Aid",
@@ -2216,6 +2216,12 @@
       "character": "paladin",
       "profession": "Mining",
       "skill": 266
+    },
+    {
+      "date": "2026-12-26",
+      "character": "venos",
+      "profession": "Fishing",
+      "skill": 300
     }
   ],
   "flows": [
