@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-26T03:12:49Z",
+ "azurirano": "2026-12-26T05:17:03Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-26T01:57:39Z",
+   "zadnjiLogin": "2026-12-26T03:19:51Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -205,10 +205,10 @@
     },
     {
      "slot": "Finger 2",
-     "ime": "Painweaver Band",
+     "ime": "Engraved Band",
      "kvaliteta": "rare",
-     "wowhead": 13098,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg"
+     "wowhead": 260219,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/1379209.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -237,7 +237,7 @@
      "kvaliteta": "epic",
      "wowhead": 19323,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
-     "enchant": "Enchanted: Crusader; Windfury 4"
+     "enchant": "Enchanted: Crusader"
     },
     {
      "slot": "Ranged",
@@ -280,24 +280,24 @@
     }
    ],
    "statovi": {
-    "hp": 4720,
+    "hp": 4585,
     "resurs": 3715,
     "resursIme": "Mana",
-    "str": 183,
+    "str": 197,
     "agi": 75,
-    "sta": 248,
+    "sta": 239,
     "int": 165,
-    "spi": 137,
+    "spi": 147,
     "armor": 2225,
-    "ap": 715,
+    "ap": 731,
     "spellPower": 103,
-    "crit": 17.01,
-    "spellCrit": 15.59,
-    "rangedCrit": 11.53,
+    "crit": 16.51,
+    "spellCrit": 15.09,
+    "rangedCrit": 11.11,
     "dodge": 5.51,
     "parry": 5.0,
     "block": 5.0,
-    "dps": 107.6
+    "dps": 108.7
    },
    "reputacije": [
     {
@@ -309,31 +309,31 @@
     {
      "ime": "Orgrimmar",
      "status": "Revered",
-     "vrijednost": 3581,
+     "vrijednost": 3631,
      "max": 21000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 9356,
+     "vrijednost": 9368,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 7413,
+     "vrijednost": 7426,
      "max": 12000
     },
     {
      "ime": "Undercity",
      "status": "Honored",
-     "vrijednost": 5231,
+     "vrijednost": 5243,
      "max": 12000
     },
     {
      "ime": "Argent Dawn",
      "status": "Honored",
-     "vrijednost": 3659,
+     "vrijednost": 3759,
      "max": 12000
     },
     {
@@ -384,7 +384,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1205
+     "n": 1208
     },
     {
      "kat": "Consumables",
@@ -414,7 +414,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 30
+     "n": 31
     },
     {
      "kat": "Gear",
@@ -424,7 +424,7 @@
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "Gear",
@@ -434,7 +434,7 @@
     {
      "kat": "Gear",
      "ime": "Mounts owned",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Player vs. Player",
@@ -624,17 +624,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 28982
+     "n": 28986
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 21573
+     "n": 21577
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 27787
+     "n": 27791
     },
     {
      "kat": "Creatures",
@@ -644,7 +644,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 14222,
+     "n": 14223,
      "opis": "Humanoid"
     },
     {
@@ -702,17 +702,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 11168
+     "n": 11172
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 7166
+     "n": 7170
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 4193,
+     "n": 4196,
      "opis": "Kalimdor"
     },
     {
@@ -744,7 +744,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 374
+     "n": 378
     },
     {
      "kat": "Battlegrounds",
@@ -794,7 +794,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 12
+     "n": 13
     },
     {
      "kat": "World",
@@ -804,7 +804,7 @@
     {
      "kat": "Resurrection",
      "ime": "Resurrected by priests",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Resurrection",
@@ -829,12 +829,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1013
+     "n": 1023
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 27.37837837837838
+     "n": 27.64864864864865
     },
     {
      "kat": "Quests",
@@ -919,7 +919,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 540
+     "n": 543
     },
     {
      "kat": "Travel",
@@ -962,6 +962,7 @@
      "Twisted Tools",
      "A Revenge Now Bitter",
      "Elven Legends",
+     "Zaeldarr the Outcast",
      "Anthion's Strange Request",
      "Barov Family Fortune",
      "Hameya's Plea",
@@ -969,7 +970,6 @@
      "Oculus Illusions",
      "The Restless Souls",
      "A Taste of Flame",
-     "The Great Ezra Grimm",
      "Capture a Mine",
      "Grark Lorkrub",
      "The Darkstone Tablet",
@@ -978,23 +978,20 @@
      "It's Dangerous to Go Alone",
      "The Love Potion",
      "The Heart of the Mountain",
-     "The Matron Protectorate",
      "Irondeep Supplies",
-     "The Active Agent",
-     "Blackmaw Reclamation",
+     "Wrath of the Blue Flight",
      "The Twin Bears",
-     "A Cousin Abroad",
      "Barkskin Beginnings",
      "Field of Honor: Week 1",
-     "Bleeding Edge",
      "Now We're Cooking",
      "Blackmaw Pouches"
     ],
-    "zavrseno": 1187
+    "zavrseno": 1217
    },
    "mountovi": [
     "Black Wolf",
-    "Cerulean Prideclaw"
+    "Cerulean Prideclaw",
+    "Swift Brown Wolf"
    ],
    "petovi": [
     "Green Wing Macaw",
@@ -1007,7 +1004,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-26T03:12:49Z"
+   "azurirano": "2026-12-26T05:17:03Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -5079,7 +5076,7 @@
    "azurirano": "2026-12-25T16:56:31Z"
   }
  },
- "provjereno": "2026-12-26T03:12:49Z",
+ "provjereno": "2026-12-26T05:17:03Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 152,
@@ -5413,7 +5410,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T01:57:39Z",
+    "zadnjiLogin": "2026-12-26T03:19:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5721,7 +5718,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T02:07:54Z",
+    "zadnjiLogin": "2026-12-26T05:08:46Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5754,7 +5751,7 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-25T16:16:58Z",
+    "zadnjiLogin": "2026-12-26T03:24:54Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
