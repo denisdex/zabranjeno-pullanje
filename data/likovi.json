@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-27T11:53:41Z",
+ "azurirano": "2026-12-27T13:57:28Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -5097,7 +5097,7 @@
    "azurirano": "2026-12-27T03:42:02Z"
   }
  },
- "provjereno": "2026-12-27T11:53:41Z",
+ "provjereno": "2026-12-27T13:57:28Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 154,
@@ -5189,7 +5189,7 @@
     "rang": 1,
     "slug": "trajanoff-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T09:19:40Z",
+    "zadnjiLogin": "2026-12-27T12:08:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
    },
    {
@@ -5233,7 +5233,7 @@
     "rang": 2,
     "slug": "spart-ironwall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T09:48:39Z",
+    "zadnjiLogin": "2026-12-27T12:09:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/2674716-avatar.jpg"
    },
    {
@@ -5354,7 +5354,7 @@
     "rang": 2,
     "slug": "gangrena-stihija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T21:15:13Z",
+    "zadnjiLogin": "2026-12-27T13:53:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/97/82663521-avatar.jpg"
    },
    {
@@ -5398,7 +5398,7 @@
     "rang": 2,
     "slug": "ministar-silvezhina",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T10:37:20Z",
+    "zadnjiLogin": "2026-12-27T12:15:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/109/14159469-avatar.jpg"
    },
    {
@@ -5453,7 +5453,7 @@
     "rang": 3,
     "slug": "dread-thorn",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T09:11:53Z",
+    "zadnjiLogin": "2026-12-27T12:14:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/95/663135-avatar.jpg"
    },
    {
@@ -5717,7 +5717,7 @@
     "rang": 3,
     "slug": "zixka-wolfcaller",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T20:12:23Z",
+    "zadnjiLogin": "2026-12-27T13:04:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/146/51755410-avatar.jpg"
    },
    {
@@ -5750,7 +5750,7 @@
     "rang": 3,
     "slug": "newto-healing",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T01:12:58Z",
+    "zadnjiLogin": "2026-12-27T13:44:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
    },
    {
@@ -5879,7 +5879,7 @@
     "rang": 3,
     "slug": "wujizo-greenhood",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T19:03:58Z",
+    "zadnjiLogin": "2026-12-27T12:08:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/9/6767881-avatar.jpg"
    },
    {
@@ -6011,7 +6011,7 @@
     "rang": 3,
     "slug": "vojko-vol",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T11:16:06Z",
+    "zadnjiLogin": "2026-12-27T11:59:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/25/18394649-avatar.jpg"
    },
    {
@@ -6055,7 +6055,7 @@
     "rang": 3,
     "slug": "carobnjak-mirko",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T08:25:38Z",
+    "zadnjiLogin": "2026-12-27T12:25:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/68/15915588-avatar.jpg"
    },
    {
@@ -6099,8 +6099,19 @@
     "rang": 3,
     "slug": "alerion-rottrage",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T23:18:51Z",
+    "zadnjiLogin": "2026-12-27T13:00:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
+   },
+   {
+    "ime": "Mara Kamenot",
+    "level": 44,
+    "klasa": "Mage",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "mara-kamenot",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-27T14:00:20Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
     "ime": "Block Elblock",
@@ -6112,17 +6123,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-27T01:39:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/231/115382503-avatar.jpg"
-   },
-   {
-    "ime": "Mara Kamenot",
-    "level": 43,
-    "klasa": "Mage",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "mara-kamenot",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-27T00:18:38Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
     "ime": "Bota Krek",
@@ -6154,7 +6154,7 @@
     "rang": 3,
     "slug": "katusy-bambusi",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T21:08:34Z",
+    "zadnjiLogin": "2026-12-27T13:14:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/233/15922153-avatar.jpg"
    },
    {
@@ -6345,6 +6345,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/21/19929109-avatar.jpg"
    },
    {
+    "ime": "Infuzija Bustyaaxx",
+    "level": 28,
+    "klasa": "Warrior",
+    "rasa": "Tauren",
+    "rang": 3,
+    "slug": "infuzija-bustyaaxx",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-27T13:46:21Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/75/35829067-avatar.jpg"
+   },
+   {
     "ime": "Stanoje Glavash",
     "level": 27,
     "klasa": "Rogue",
@@ -6354,17 +6365,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-11-28T00:42:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/236/26977260-avatar.jpg"
-   },
-   {
-    "ime": "Infuzija Bustyaaxx",
-    "level": 27,
-    "klasa": "Warrior",
-    "rasa": "Tauren",
-    "rang": 3,
-    "slug": "infuzija-bustyaaxx",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-26T20:15:04Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/75/35829067-avatar.jpg"
    },
    {
     "ime": "Parpan Jopara",
@@ -6572,7 +6572,7 @@
     "rang": 4,
     "slug": "trula-sisa",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T09:23:57Z",
+    "zadnjiLogin": "2026-12-27T12:27:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/196/196628420-avatar.jpg"
    },
    {
@@ -6665,13 +6665,13 @@
    },
    {
     "ime": "Truli Sushi",
-    "level": 45,
+    "level": 46,
     "klasa": "Mage",
     "rasa": "Undead",
     "rang": 5,
     "slug": "truli-sushi",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T08:08:17Z",
+    "zadnjiLogin": "2026-12-27T12:44:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/20/178325524-avatar.jpg"
    },
    {
