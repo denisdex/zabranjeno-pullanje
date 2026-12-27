@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-27T03:42:02Z",
+ "azurirano": "2026-12-27T05:45:30Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2435,7 +2435,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-26T17:30:43Z",
+   "zadnjiLogin": "2026-12-27T05:45:19Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -2562,7 +2562,7 @@
      "ime": "Death Mark",
      "rang": 1,
      "stablo": "Subtlety",
-     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 417 damage cap\r\n   2 points: 24% stored, 698 damage cap\r\n   3 points: 36% stored, 979 damage cap\r\n   4 points: 48% stored, 1,259 damage cap\r\n   5 points: 60% stored, 1,540 damage cap"
+     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 417 damage cap\r\n   2 points: 24% stored, 697 damage cap\r\n   3 points: 36% stored, 977 damage cap\r\n   4 points: 48% stored, 1,257 damage cap\r\n   5 points: 60% stored, 1,537 damage cap"
     }
    ],
    "oprema": [
@@ -2583,9 +2583,9 @@
     },
     {
      "slot": "Shoulder",
-     "ime": "Shadowcraft Spaulders",
+     "ime": "Darkmantle Spaulders",
      "kvaliteta": "rare",
-     "wowhead": 16708,
+     "wowhead": 226826,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg"
     },
     {
@@ -2611,9 +2611,9 @@
     },
     {
      "slot": "Feet",
-     "ime": "Shadowcraft Boots",
-     "kvaliteta": "rare",
-     "wowhead": 16711,
+     "ime": "Darkmantle Footpads",
+     "kvaliteta": "epic",
+     "wowhead": 226831,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg"
     },
     {
@@ -2641,10 +2641,10 @@
     },
     {
      "slot": "Finger 2",
-     "ime": "Dark Iron Signet",
-     "kvaliteta": "uncommon",
-     "wowhead": 270119,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg"
+     "ime": "Don Julio's Band",
+     "kvaliteta": "epic",
+     "wowhead": 19325,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg"
     },
     {
      "slot": "Trinket 1",
@@ -2673,16 +2673,14 @@
      "ime": "Barman Shanker",
      "kvaliteta": "rare",
      "wowhead": 12791,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132797.jpg",
-     "enchant": "Instant Poison VI (163 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132797.jpg"
     },
     {
      "slot": "Off Hand",
      "ime": "Frightalon",
      "kvaliteta": "rare",
      "wowhead": 14024,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg",
-     "enchant": "Deadly Poison IV (167 |4Charge:Charges;)"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg"
     },
     {
      "slot": "Ranged",
@@ -2713,7 +2711,7 @@
     },
     {
      "name": "Fishing",
-     "skill": 275,
+     "skill": 279,
      "max": 300,
      "vrsta": "sekundarna"
     },
@@ -2725,60 +2723,60 @@
     }
    ],
    "statovi": {
-    "hp": 4048,
+    "hp": 4228,
     "resurs": 100,
     "resursIme": "Energy",
     "str": 85,
-    "agi": 311,
-    "sta": 187,
+    "agi": 315,
+    "sta": 199,
     "int": 33,
     "spi": 84,
-    "armor": 1660,
-    "ap": 694,
+    "armor": 1689,
+    "ap": 668,
     "spellPower": 0,
-    "crit": 20.23,
-    "spellCrit": 8.5,
-    "rangedCrit": 12.19,
-    "dodge": 21.46,
+    "crit": 20.87,
+    "spellCrit": 9.0,
+    "rangedCrit": 13.11,
+    "dodge": 21.73,
     "parry": 5.0,
     "block": 0.0,
-    "dps": 86.6
+    "dps": 84.7
    },
    "reputacije": [
     {
      "ime": "Frostwolf Clan",
-     "status": "Revered",
-     "vrijednost": 16953,
-     "max": 21000
+     "status": "Exalted",
+     "vrijednost": 312,
+     "max": 1000
     },
     {
      "ime": "Undercity",
      "status": "Revered",
-     "vrijednost": 4507,
+     "vrijednost": 4600,
      "max": 21000
     },
     {
      "ime": "Argent Dawn",
      "status": "Revered",
-     "vrijednost": 1058,
+     "vrijednost": 1376,
      "max": 21000
     },
     {
      "ime": "Orgrimmar",
      "status": "Honored",
-     "vrijednost": 9967,
+     "vrijednost": 10338,
      "max": 12000
     },
     {
      "ime": "Darkspear Trolls",
      "status": "Honored",
-     "vrijednost": 5335,
+     "vrijednost": 5427,
      "max": 12000
     },
     {
      "ime": "Thunder Bluff",
      "status": "Honored",
-     "vrijednost": 4990,
+     "vrijednost": 5083,
      "max": 12000
     },
     {
@@ -2798,12 +2796,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 118
+     "n": 120
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 163
+     "n": 164
     },
     {
      "kat": "Consumables",
@@ -2814,7 +2812,7 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 182
+     "n": 190
     },
     {
      "kat": "Consumables",
@@ -2829,12 +2827,17 @@
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 252
+     "n": 266
     },
     {
      "kat": "Consumables",
      "ime": "Healthstones used",
      "n": 2
+    },
+    {
+     "kat": "Reputation",
+     "ime": "Most factions at Exalted",
+     "n": 1
     },
     {
      "kat": "Reputation",
@@ -2854,17 +2857,17 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 29
+     "n": 30
     },
     {
      "kat": "Gear",
      "ime": "Equipped epic items in item slots",
-     "n": 2
+     "n": 4
     },
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 3
+     "n": 5
     },
     {
      "kat": "Gear",
@@ -2874,17 +2877,17 @@
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
-     "n": 50
+     "n": 60
     },
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from opposite faction",
-     "n": 48
+     "n": 58
     },
     {
      "kat": "Battlegrounds",
      "ime": "Battlegrounds played",
-     "n": 36
+     "n": 39
     },
     {
      "kat": "Battlegrounds",
@@ -2894,7 +2897,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Alterac Valley battles",
-     "n": 30
+     "n": 33
     },
     {
      "kat": "Battlegrounds",
@@ -2909,7 +2912,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Alterac Valley towers captured",
-     "n": 2
+     "n": 5
     },
     {
      "kat": "World",
@@ -2919,12 +2922,12 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 96
+     "n": 99
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 17
+     "n": 21
     },
     {
      "kat": "Boss Kills",
@@ -3014,7 +3017,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Emperor Dagran Thaurissan kills (Blackrock Depths)",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Boss Kills",
@@ -3029,7 +3032,7 @@
     {
      "kat": "Boss Kills",
      "ime": "General Drakkisath kills (Upper Blackrock Spire)",
-     "n": 6
+     "n": 8
     },
     {
      "kat": "Boss Kills",
@@ -3039,22 +3042,22 @@
     {
      "kat": "Boss Kills",
      "ime": "Baron Rivendare kills (Stratholme)",
-     "n": 11
+     "n": 12
     },
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 36069
+     "n": 38794
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 29577
+     "n": 31813
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 33160
+     "n": 35469
     },
     {
      "kat": "Creatures",
@@ -3064,18 +3067,18 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 17494,
+     "n": 18742,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 469
+     "n": 491
     },
     {
      "kat": "Honorable Kills",
      "ime": "Total Honorable Kills",
-     "n": 2439
+     "n": 2833
     },
     {
      "kat": "Honorable Kills",
@@ -3091,18 +3094,18 @@
     {
      "kat": "Honorable Kills",
      "ime": "Battleground Honorable Kills",
-     "n": 2428
+     "n": 2822
     },
     {
      "kat": "Honorable Kills",
      "ime": "Battleground with the most Honorable Kills",
-     "n": 2389,
+     "n": 2783,
      "opis": "Alterac Valley"
     },
     {
      "kat": "Honorable Kills",
      "ime": "Alterac Valley Honorable Kills",
-     "n": 2389
+     "n": 2783
     },
     {
      "kat": "Honorable Kills",
@@ -3112,34 +3115,34 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 12281
+     "n": 12691
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6484
+     "n": 6494
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3809,
+     "n": 3813,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Killing Blows",
      "ime": "Battleground Killing Blows",
-     "n": 159
+     "n": 167
     },
     {
      "kat": "Killing Blows",
      "ime": "Battleground with the most Killing Blows",
-     "n": 154,
+     "n": 162,
      "opis": "Alterac Valley"
     },
     {
      "kat": "Killing Blows",
      "ime": "Alterac Valley Killing Blows",
-     "n": 154
+     "n": 162
     },
     {
      "kat": "Killing Blows",
@@ -3149,12 +3152,12 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 193
+     "n": 208
     },
     {
      "kat": "Battlegrounds",
      "ime": "Deaths in Alterac Valley",
-     "n": 66
+     "n": 80
     },
     {
      "kat": "Battlegrounds",
@@ -3169,12 +3172,12 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 56
+     "n": 57
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 38
+     "n": 39
     },
     {
      "kat": "Dungeons and Raids",
@@ -3214,17 +3217,17 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1053
+     "n": 1065
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 23.4
+     "n": 23.666666666666668
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 94
+     "n": 97
     },
     {
      "kat": "Skills",
@@ -3274,12 +3277,12 @@
     {
      "kat": "Secondary Skills",
      "ime": "Fish caught",
-     "n": 1089
+     "n": 1125
     },
     {
      "kat": "Secondary Skills",
      "ime": "Fish and other things caught",
-     "n": 1089
+     "n": 1125
     },
     {
      "kat": "Professions",
@@ -3299,28 +3302,28 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 414
+     "n": 422
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 13
+     "n": 24
     },
     {
      "kat": "Travel",
      "ime": "Mage Portals taken",
-     "n": 20
+     "n": 25
     },
     {
      "kat": "Travel",
      "ime": "Mage portal taken most",
-     "n": 10,
-     "opis": "Portal to Orgrimmar"
+     "n": 15,
+     "opis": "Portal to Undercity"
     },
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 95
+     "n": 100
     },
     {
      "kat": "Social",
@@ -3337,23 +3340,20 @@
     "uLogu": [
      "Lost Thunderbrew Recipe",
      "Mother's Milk",
-     "The Challenge",
      "The Gordok Ogre Suit",
      "The Madness Within",
      "Krastinov's Bag of Horrors",
      "Operation: Death to Angerforge",
      "That's Asking A Lot",
+     "Final Preparations",
      "Ribbly Screwspigot",
-     "For Great Honor",
      "Commander Gor'shak",
      "The Heart of the Mountain",
-     "Conquering Arathi Basin",
      "Breastplate of Bloodthirst",
      "Barkskin Beginnings",
-     "Blackmaw Magic",
-     "Conflict at Darkspear Islands"
+     "Blackmaw Magic"
     ],
-    "zavrseno": 1214
+    "zavrseno": 1275
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -3371,12 +3371,12 @@
     "Zergling"
    ],
    "pvp": {
-    "hk": 2439,
+    "hk": 2833,
     "rang": 0
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-26T17:32:27Z"
+   "azurirano": "2026-12-27T05:45:30Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -5097,7 +5097,7 @@
    "azurirano": "2026-12-27T03:42:02Z"
   }
  },
- "provjereno": "2026-12-27T03:42:02Z",
+ "provjereno": "2026-12-27T05:45:30Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 154,
@@ -5486,7 +5486,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T17:30:43Z",
+    "zadnjiLogin": "2026-12-27T05:45:19Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5739,7 +5739,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T22:45:14Z",
+    "zadnjiLogin": "2026-12-27T05:34:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -6572,7 +6572,7 @@
     "rang": 4,
     "slug": "trula-sisa",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T21:47:27Z",
+    "zadnjiLogin": "2026-12-27T05:46:21Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/196/196628420-avatar.jpg"
    },
    {
