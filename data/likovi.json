@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-28T06:19:17Z",
+ "azurirano": "2026-12-28T08:22:44Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-28T00:38:24Z",
+   "zadnjiLogin": "2026-12-28T07:40:29Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -830,12 +830,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1031
+     "n": 1029
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 26.435897435897434
+     "n": 26.384615384615383
     },
     {
      "kat": "Quests",
@@ -1001,7 +1001,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-28T02:15:16Z"
+   "azurirano": "2026-12-28T08:22:44Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -5118,7 +5118,7 @@
    "azurirano": "2026-12-27T03:42:02Z"
   }
  },
- "provjereno": "2026-12-28T06:19:17Z",
+ "provjereno": "2026-12-28T08:22:44Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 153,
@@ -5144,7 +5144,7 @@
     "rang": 1,
     "slug": "edo-majka",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-16T00:31:51Z",
+    "zadnjiLogin": "2026-12-28T07:25:03Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/195/7108291-avatar.jpg"
    },
    {
@@ -5375,7 +5375,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T22:19:43Z",
+    "zadnjiLogin": "2026-12-28T08:21:48Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5452,7 +5452,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T00:38:24Z",
+    "zadnjiLogin": "2026-12-28T07:40:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5628,7 +5628,7 @@
     "rang": 3,
     "slug": "hot-cheese",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T20:57:21Z",
+    "zadnjiLogin": "2026-12-28T08:13:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/189/13302205-avatar.jpg"
    },
    {
@@ -5826,7 +5826,7 @@
     "rang": 3,
     "slug": "boki-dee",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T06:13:28Z",
+    "zadnjiLogin": "2026-12-28T07:30:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/3/194712579-avatar.jpg"
    },
    {
@@ -5977,7 +5977,7 @@
     "rang": 3,
     "slug": "vojko-vol",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T22:03:40Z",
+    "zadnjiLogin": "2026-12-28T06:40:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/25/18394649-avatar.jpg"
    },
    {
@@ -6012,6 +6012,17 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-13T14:27:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/211/12813011-avatar.jpg"
+   },
+   {
+    "ime": "Saraon San",
+    "level": 49,
+    "klasa": "Warlock",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "saraon-san",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-28T08:06:27Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
     "ime": "Daenerys Shadows",
@@ -6056,17 +6067,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-27T21:05:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/68/15915588-avatar.jpg"
-   },
-   {
-    "ime": "Saraon San",
-    "level": 48,
-    "klasa": "Warlock",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "saraon-san",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-27T17:53:20Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
     "ime": "Sole Sensei",
@@ -6131,7 +6131,7 @@
     "rang": 3,
     "slug": "mara-kamenot",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T17:53:16Z",
+    "zadnjiLogin": "2026-12-28T08:01:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
