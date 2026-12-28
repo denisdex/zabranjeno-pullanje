@@ -151,7 +151,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 279
+          "skill": 300
         },
         {
           "name": "First Aid",
@@ -2228,6 +2228,12 @@
       "character": "rogue",
       "profession": "Fishing",
       "skill": 279
+    },
+    {
+      "date": "2026-12-28",
+      "character": "rogue",
+      "profession": "Fishing",
+      "skill": 300
     }
   ],
   "flows": [
