@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-28T08:22:44Z",
+ "azurirano": "2026-12-28T10:24:26Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2434,7 +2434,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-28T04:49:28Z",
+   "zadnjiLogin": "2026-12-28T09:42:39Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -2673,14 +2673,16 @@
      "ime": "Barman Shanker",
      "kvaliteta": "rare",
      "wowhead": 12791,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132797.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132797.jpg",
+     "enchant": "Deadly Poison IV (108 |4Charge:Charges;)"
     },
     {
      "slot": "Off Hand",
      "ime": "Frightalon",
      "kvaliteta": "rare",
      "wowhead": 14024,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg"
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg",
+     "enchant": "Instant Poison VI (198 |4Charge:Charges;)"
     },
     {
      "slot": "Ranged",
@@ -2736,7 +2738,7 @@
     "spellPower": 0,
     "crit": 22.04,
     "spellCrit": 10.0,
-    "rangedCrit": 14.32,
+    "rangedCrit": 14.8,
     "dodge": 22.08,
     "parry": 5.0,
     "block": 0.0,
@@ -2857,7 +2859,7 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 30
+     "n": 29
     },
     {
      "kat": "Gear",
@@ -3052,17 +3054,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 40111
+     "n": 40153
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 32812
+     "n": 32851
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 36770
+     "n": 36812
     },
     {
      "kat": "Creatures",
@@ -3072,7 +3074,7 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 19260,
+     "n": 19299,
      "opis": "Humanoid"
     },
     {
@@ -3120,12 +3122,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 12946
+     "n": 12993
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6542
+     "n": 6589
     },
     {
      "kat": "Killing Blows",
@@ -3227,12 +3229,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1071
+     "n": 1072
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 23.282608695652176
+     "n": 23.304347826086957
     },
     {
      "kat": "Quests",
@@ -3282,7 +3284,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "Fishing skill",
-     "n": 279
+     "n": 300
     },
     {
      "kat": "Secondary Skills",
@@ -3312,7 +3314,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 431
+     "n": 432
     },
     {
      "kat": "Travel",
@@ -3358,10 +3360,11 @@
      "Commander Gor'shak",
      "The Heart of the Mountain",
      "Barkskin Beginnings",
+     "Open Season",
      "The Gods of the Summit",
      "Blackmaw Magic"
     ],
-    "zavrseno": 1298
+    "zavrseno": 1299
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -3384,7 +3387,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-28T06:19:17Z"
+   "azurirano": "2026-12-28T10:24:26Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -5118,7 +5121,7 @@
    "azurirano": "2026-12-27T03:42:02Z"
   }
  },
- "provjereno": "2026-12-28T08:22:44Z",
+ "provjereno": "2026-12-28T10:24:26Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 153,
@@ -5320,7 +5323,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T22:45:25Z",
+    "zadnjiLogin": "2026-12-28T09:20:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5463,7 +5466,7 @@
     "rang": 3,
     "slug": "asdi-ara",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T21:52:50Z",
+    "zadnjiLogin": "2026-12-28T09:56:26Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/67/542531-avatar.jpg"
    },
    {
@@ -5507,7 +5510,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T04:49:28Z",
+    "zadnjiLogin": "2026-12-28T09:42:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -6125,13 +6128,13 @@
    },
    {
     "ime": "Mara Kamenot",
-    "level": 44,
+    "level": 45,
     "klasa": "Mage",
     "rasa": "Orc",
     "rang": 3,
     "slug": "mara-kamenot",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T08:01:08Z",
+    "zadnjiLogin": "2026-12-28T10:13:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
    },
    {
@@ -6565,13 +6568,13 @@
    },
    {
     "ime": "Trula Sisa",
-    "level": 41,
+    "level": 42,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 4,
     "slug": "trula-sisa",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T12:27:16Z",
+    "zadnjiLogin": "2026-12-28T09:17:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/196/196628420-avatar.jpg"
    },
    {
@@ -6670,7 +6673,7 @@
     "rang": 5,
     "slug": "truli-sushi",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T21:59:42Z",
+    "zadnjiLogin": "2026-12-28T10:23:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/20/178325524-avatar.jpg"
    },
    {
@@ -6769,7 +6772,7 @@
     "rang": 5,
     "slug": "mauzerinho-mauzerinhoo",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T11:25:44Z",
+    "zadnjiLogin": "2026-12-28T09:40:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/178790962-avatar.jpg"
    },
    {
@@ -6780,7 +6783,7 @@
     "rang": 5,
     "slug": "critty-litty",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T16:23:22Z",
+    "zadnjiLogin": "2026-12-28T09:17:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/196154616-avatar.jpg"
    },
    {
