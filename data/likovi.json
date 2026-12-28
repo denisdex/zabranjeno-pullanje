@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-28T00:11:29Z",
+ "azurirano": "2026-12-28T02:15:16Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-27T20:08:54Z",
+   "zadnjiLogin": "2026-12-28T00:38:24Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -359,18 +359,18 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 120
+     "n": 125
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 55,
+     "n": 60,
      "opis": "Heavy Runecloth Bandage"
     },
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 15
+     "n": 16
     },
     {
      "kat": "Consumables",
@@ -385,7 +385,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1226
+     "n": 1230
     },
     {
      "kat": "Consumables",
@@ -500,7 +500,7 @@
     {
      "kat": "World",
      "ime": "Duels lost",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Dungeons & Raids",
@@ -625,17 +625,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 29566
+     "n": 29731
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 22134
+     "n": 22299
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 28360
+     "n": 28525
     },
     {
      "kat": "Creatures",
@@ -703,17 +703,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 11409
+     "n": 11572
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 7365
+     "n": 7528
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 4383,
+     "n": 4546,
      "opis": "Kalimdor"
     },
     {
@@ -745,7 +745,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 385
+     "n": 386
     },
     {
      "kat": "Battlegrounds",
@@ -795,7 +795,7 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 13
+     "n": 14
     },
     {
      "kat": "World",
@@ -830,12 +830,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1029
+     "n": 1031
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 27.07894736842105
+     "n": 26.435897435897434
     },
     {
      "kat": "Quests",
@@ -905,7 +905,7 @@
     {
      "kat": "Professions",
      "ime": "Alchemy Recipes learned",
-     "n": 56
+     "n": 60
     },
     {
      "kat": "Professions",
@@ -920,7 +920,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 554
+     "n": 559
     },
     {
      "kat": "Travel",
@@ -1001,7 +1001,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-27T22:09:15Z"
+   "azurirano": "2026-12-28T02:15:16Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -5096,7 +5096,7 @@
    "azurirano": "2026-12-27T03:42:02Z"
   }
  },
- "provjereno": "2026-12-28T00:11:29Z",
+ "provjereno": "2026-12-28T02:15:16Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 153,
@@ -5287,7 +5287,7 @@
     "rang": 2,
     "slug": "atakama-thunderstorm",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T22:28:53Z",
+    "zadnjiLogin": "2026-12-28T00:53:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/250/7393018-avatar.jpg"
    },
    {
@@ -5320,7 +5320,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T22:19:39Z",
+    "zadnjiLogin": "2026-12-28T02:13:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5430,7 +5430,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T20:08:54Z",
+    "zadnjiLogin": "2026-12-28T00:38:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5518,7 +5518,7 @@
     "rang": 3,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-26T20:34:08Z",
+    "zadnjiLogin": "2026-12-28T01:01:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
@@ -5727,7 +5727,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T23:26:38Z",
+    "zadnjiLogin": "2026-12-28T02:16:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -6179,6 +6179,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/1/18817025-avatar.jpg"
    },
    {
+    "ime": "Ambrose Mourne",
+    "level": 38,
+    "klasa": "Warrior",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "ambrose-mourne",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-28T00:13:44Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/34/4147490-avatar.jpg"
+   },
+   {
     "ime": "Dcm Zr",
     "level": 38,
     "klasa": "Mage",
@@ -6186,19 +6197,8 @@
     "rang": 3,
     "slug": "dcm-zr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-27T23:38:05Z",
+    "zadnjiLogin": "2026-12-28T00:57:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/226/178562786-avatar.jpg"
-   },
-   {
-    "ime": "Ambrose Mourne",
-    "level": 37,
-    "klasa": "Warrior",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "ambrose-mourne",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-25T23:46:22Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/34/4147490-avatar.jpg"
    },
    {
     "ime": "Hakkan Cloudland",
