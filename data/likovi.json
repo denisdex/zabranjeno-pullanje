@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-29T05:33:33Z",
+ "azurirano": "2026-12-29T08:09:08Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2436,7 +2436,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-28T18:07:59Z",
+   "zadnjiLogin": "2026-12-29T06:00:30Z",
    "izvor": "Blizzard API",
    "talenti": [
     12,
@@ -2563,7 +2563,7 @@
      "ime": "Death Mark",
      "rang": 1,
      "stablo": "Subtlety",
-     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 425 damage cap\r\n   2 points: 24% stored, 713 damage cap\r\n   3 points: 36% stored, 1000 damage cap\r\n   4 points: 48% stored, 1,286 damage cap\r\n   5 points: 60% stored, 1,573 damage cap"
+     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 427 damage cap\r\n   2 points: 24% stored, 716 damage cap\r\n   3 points: 36% stored, 1,003 damage cap\r\n   4 points: 48% stored, 1,292 damage cap\r\n   5 points: 60% stored, 1,580 damage cap"
     }
    ],
    "oprema": [
@@ -2672,17 +2672,18 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Barman Shanker",
-     "kvaliteta": "rare",
-     "wowhead": 12791,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132797.jpg"
+     "ime": "Edge of Obsession",
+     "kvaliteta": "epic",
+     "wowhead": 278670,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/7869437.jpg",
+     "enchant": "Enchanted: Crusader"
     },
     {
      "slot": "Off Hand",
-     "ime": "Frightalon",
+     "ime": "Distracting Dagger",
      "kvaliteta": "rare",
-     "wowhead": 14024,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg"
+     "wowhead": 18392,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
     },
     {
      "slot": "Ranged",
@@ -2725,24 +2726,24 @@
     }
    ],
    "statovi": {
-    "hp": 4378,
+    "hp": 4468,
     "resurs": 100,
     "resursIme": "Energy",
     "str": 89,
-    "agi": 320,
-    "sta": 209,
+    "agi": 337,
+    "sta": 215,
     "int": 33,
     "spi": 86,
-    "armor": 1715,
-    "ap": 717,
+    "armor": 1749,
+    "ap": 714,
     "spellPower": 0,
-    "crit": 22.04,
+    "crit": 22.67,
     "spellCrit": 10.0,
-    "rangedCrit": 15.24,
-    "dodge": 22.08,
+    "rangedCrit": 16.67,
+    "dodge": 23.25,
     "parry": 5.0,
     "block": 0.0,
-    "dps": 88.2
+    "dps": 103.2
    },
    "reputacije": [
     {
@@ -2760,7 +2761,7 @@
     {
      "ime": "Argent Dawn",
      "status": "Revered",
-     "vrijednost": 2091,
+     "vrijednost": 2559,
      "max": 21000
     },
     {
@@ -2803,7 +2804,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 170
+     "n": 173
     },
     {
      "kat": "Consumables",
@@ -2814,27 +2815,27 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 215
+     "n": 232
     },
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 19
+     "n": 23
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 20
+     "n": 23
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 291
+     "n": 315
     },
     {
      "kat": "Consumables",
      "ime": "Healthstones used",
-     "n": 2
+     "n": 3
     },
     {
      "kat": "Reputation",
@@ -2859,17 +2860,22 @@
     {
      "kat": "Reputation",
      "ime": "Total factions encountered",
-     "n": 29
+     "n": 30
     },
     {
      "kat": "Gear",
      "ime": "Equipped epic items in item slots",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 10
+     "n": 11
+    },
+    {
+     "kat": "Gear",
+     "ime": "Epic items looted",
+     "n": 1
     },
     {
      "kat": "Gear",
@@ -2879,7 +2885,7 @@
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
-     "n": 60
+     "n": 61
     },
     {
      "kat": "Player vs. Player",
@@ -2924,16 +2930,21 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 101
+     "n": 103
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 23
+     "n": 24
     },
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 20-player raids entered",
+     "n": 1
+    },
+    {
+     "kat": "Dungeons & Raids",
+     "ime": "Total 40-player raids entered",
      "n": 1
     },
     {
@@ -3029,7 +3040,7 @@
     {
      "kat": "Boss Kills",
      "ime": "King Gordok kills (Dire Maul)",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Boss Kills",
@@ -3044,7 +3055,7 @@
     {
      "kat": "Boss Kills",
      "ime": "Darkmaster Gandling kills (Scholomance)",
-     "n": 8
+     "n": 9
     },
     {
      "kat": "Boss Kills",
@@ -3052,19 +3063,24 @@
      "n": 13
     },
     {
+     "kat": "Boss Kills",
+     "ime": "Onyxia kills (Onyxia's Lair)",
+     "n": 1
+    },
+    {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 40288
+     "n": 41378
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 32966
+     "n": 33958
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 36947
+     "n": 38019
     },
     {
      "kat": "Creatures",
@@ -3074,13 +3090,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 19397,
+     "n": 20051,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 507
+     "n": 525
     },
     {
      "kat": "Honorable Kills",
@@ -3122,17 +3138,17 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 13137
+     "n": 13591
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 6733
+     "n": 7020
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3858,
+     "n": 3867,
      "opis": "Eastern Kingdoms"
     },
     {
@@ -3159,7 +3175,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 222
+     "n": 234
     },
     {
      "kat": "Battlegrounds",
@@ -3179,7 +3195,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 69
+     "n": 79
     },
     {
      "kat": "Dungeons and Raids",
@@ -3189,12 +3205,17 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 23
+     "n": 32
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 20-player raids",
      "n": 3
+    },
+    {
+     "kat": "Dungeons and Raids",
+     "ime": "Total deaths in 40-player raids",
+     "n": 1
     },
     {
      "kat": "World",
@@ -3209,37 +3230,37 @@
     {
      "kat": "Resurrection",
      "ime": "Rebirthed by druids",
-     "n": 2
-    },
-    {
-     "kat": "Resurrection",
-     "ime": "Revived by druids",
-     "n": 15
-    },
-    {
-     "kat": "Resurrection",
-     "ime": "Spirit returned to body by shamans",
      "n": 3
     },
     {
      "kat": "Resurrection",
+     "ime": "Revived by druids",
+     "n": 16
+    },
+    {
+     "kat": "Resurrection",
+     "ime": "Spirit returned to body by shamans",
+     "n": 4
+    },
+    {
+     "kat": "Resurrection",
      "ime": "Redeemed by paladins",
-     "n": 9
+     "n": 12
     },
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1076
+     "n": 1084
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 22.893617021276597
+     "n": 23.06382978723404
     },
     {
      "kat": "Quests",
      "ime": "Quests abandoned",
-     "n": 100
+     "n": 102
     },
     {
      "kat": "Skills",
@@ -3304,7 +3325,7 @@
     {
      "kat": "Professions",
      "ime": "Engineering Schematics learned",
-     "n": 143
+     "n": 145
     },
     {
      "kat": "Professions",
@@ -3314,17 +3335,17 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 432
+     "n": 437
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 27
+     "n": 33
     },
     {
      "kat": "Travel",
      "ime": "Mage Portals taken",
-     "n": 28
+     "n": 31
     },
     {
      "kat": "Travel",
@@ -3335,7 +3356,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 103
+     "n": 105
     },
     {
      "kat": "Social",
@@ -3353,19 +3374,15 @@
      "Lost Thunderbrew Recipe",
      "Mother's Milk",
      "The Madness Within",
-     "Krastinov's Bag of Horrors",
      "Operation: Death to Angerforge",
-     "That's Asking A Lot",
      "Ribbly Screwspigot",
+     "Kirtonos the Herald",
      "Commander Gor'shak",
      "The Heart of the Mountain",
-     "Water of Hyjal",
      "The Gods of the Summit",
-     "Burrow Bonding",
-     "Wicked Wisdom",
      "Blackmaw Magic"
     ],
-    "zavrseno": 1303
+    "zavrseno": 1311
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -3388,7 +3405,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-28T18:36:13Z"
+   "azurirano": "2026-12-29T08:09:08Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -5130,7 +5147,7 @@
    "azurirano": "2026-12-28T18:36:13Z"
   }
  },
- "provjereno": "2026-12-29T05:33:33Z",
+ "provjereno": "2026-12-29T08:09:08Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 154,
@@ -5167,7 +5184,7 @@
     "rang": 1,
     "slug": "zaz-baz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T02:31:49Z",
+    "zadnjiLogin": "2026-12-29T06:40:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19090189-avatar.jpg"
    },
    {
@@ -5178,7 +5195,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T00:07:44Z",
+    "zadnjiLogin": "2026-12-29T07:14:48Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -5211,7 +5228,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T00:09:01Z",
+    "zadnjiLogin": "2026-12-29T07:25:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5288,7 +5305,7 @@
     "rang": 2,
     "slug": "wedz-sparrow",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T01:08:00Z",
+    "zadnjiLogin": "2026-12-29T08:10:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/30/6621470-avatar.jpg"
    },
    {
@@ -5387,7 +5404,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T22:23:53Z",
+    "zadnjiLogin": "2026-12-29T07:42:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5519,7 +5536,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T18:07:59Z",
+    "zadnjiLogin": "2026-12-29T06:00:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5651,7 +5668,7 @@
     "rang": 3,
     "slug": "lulamira-lula",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T02:00:58Z",
+    "zadnjiLogin": "2026-12-29T07:18:42Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/116/13575796-avatar.jpg"
    },
    {
@@ -5761,7 +5778,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T01:58:30Z",
+    "zadnjiLogin": "2026-12-29T07:00:32Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5901,7 +5918,7 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T20:03:01Z",
+    "zadnjiLogin": "2026-12-29T05:47:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
@@ -5967,7 +5984,7 @@
     "rang": 3,
     "slug": "vojko-vol",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T21:40:03Z",
+    "zadnjiLogin": "2026-12-29T07:12:13Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/25/18394649-avatar.jpg"
    },
    {
@@ -6797,13 +6814,13 @@
    },
    {
     "ime": "Critty Litty",
-    "level": 17,
+    "level": 18,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 5,
     "slug": "critty-litty",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T22:51:21Z",
+    "zadnjiLogin": "2026-12-29T07:37:17Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/196154616-avatar.jpg"
    },
    {
