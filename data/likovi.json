@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-29T18:21:19Z",
+ "azurirano": "2026-12-29T20:25:00Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4247,7 +4247,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-29T17:43:59Z",
+   "zadnjiLogin": "2026-12-29T19:11:15Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -4629,12 +4629,17 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 683
+     "n": 685
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 353
+     "n": 354
+    },
+    {
+     "kat": "Consumables",
+     "ime": "Healthstones used",
+     "n": 1
     },
     {
      "kat": "Reputation",
@@ -4664,7 +4669,7 @@
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 3
+     "n": 4
     },
     {
      "kat": "Gear",
@@ -4719,7 +4724,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 21
+     "n": 22
     },
     {
      "kat": "Boss Kills",
@@ -4809,17 +4814,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 24101
+     "n": 24306
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 19823
+     "n": 20021
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 22990
+     "n": 23193
     },
     {
      "kat": "Creatures",
@@ -4829,13 +4834,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 12363,
+     "n": 12459,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 395
+     "n": 397
     },
     {
      "kat": "Honorable Kills",
@@ -4861,7 +4866,7 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7935
+     "n": 7977
     },
     {
      "kat": "Killing Blows",
@@ -4893,7 +4898,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 205
+     "n": 206
     },
     {
      "kat": "Battlegrounds",
@@ -4908,7 +4913,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 57
+     "n": 58
     },
     {
      "kat": "Dungeons and Raids",
@@ -4918,7 +4923,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 18
+     "n": 19
     },
     {
      "kat": "World",
@@ -4963,7 +4968,7 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1044
+     "n": 1046
     },
     {
      "kat": "Quests",
@@ -5048,12 +5053,12 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 380
+     "n": 382
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 27
+     "n": 28
     },
     {
      "kat": "Travel",
@@ -5069,7 +5074,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 121
+     "n": 122
     },
     {
      "kat": "Social",
@@ -5100,13 +5105,13 @@
      "The Swamp Talker",
      "The Restless Souls",
      "Operation: Death to Angerforge",
+     "Seal of Ascension",
      "Good Luck Charm",
      "Fallen Sky Lords",
      "The Hand of Rastakhan",
      "Ribbly Screwspigot",
      "For Great Honor",
      "Lethtendris's Web",
-     "Seal of Ascension",
      "Metzen the Reindeer",
      "The Videre Elixir",
      "A Plague Upon Thee",
@@ -5123,7 +5128,7 @@
      "Blackmaw Magic",
      "Conflict at Darkspear Islands"
     ],
-    "zavrseno": 1197
+    "zavrseno": 1198
    },
    "mountovi": [
     "White Kodo"
@@ -5142,10 +5147,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-29T18:21:19Z"
+   "azurirano": "2026-12-29T20:25:00Z"
   }
  },
- "provjereno": "2026-12-29T18:21:19Z",
+ "provjereno": "2026-12-29T20:25:00Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 156,
@@ -5182,7 +5187,7 @@
     "rang": 1,
     "slug": "zaz-baz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T06:40:41Z",
+    "zadnjiLogin": "2026-12-29T18:58:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19090189-avatar.jpg"
    },
    {
@@ -5193,7 +5198,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T18:10:14Z",
+    "zadnjiLogin": "2026-12-29T20:01:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -5226,7 +5231,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T18:15:29Z",
+    "zadnjiLogin": "2026-12-29T19:27:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5270,7 +5275,7 @@
     "rang": 2,
     "slug": "lock-mile",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:08:11Z",
+    "zadnjiLogin": "2026-12-29T18:52:59Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/2526225-avatar.jpg"
    },
    {
@@ -5281,7 +5286,7 @@
     "rang": 2,
     "slug": "spart-ironwall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:10:08Z",
+    "zadnjiLogin": "2026-12-29T20:16:27Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/2674716-avatar.jpg"
    },
    {
@@ -5314,7 +5319,7 @@
     "rang": 2,
     "slug": "slemcuga-tapsiguz",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T20:33:56Z",
+    "zadnjiLogin": "2026-12-29T19:34:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/65/6888001-avatar.jpg"
    },
    {
@@ -5347,7 +5352,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T14:05:01Z",
+    "zadnjiLogin": "2026-12-29T19:18:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5369,7 +5374,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T15:01:25Z",
+    "zadnjiLogin": "2026-12-29T19:56:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5545,7 +5550,7 @@
     "rang": 3,
     "slug": "medzikl-dotic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T21:53:42Z",
+    "zadnjiLogin": "2026-12-29T19:40:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/61/4252477-avatar.jpg"
    },
    {
@@ -5655,7 +5660,7 @@
     "rang": 3,
     "slug": "hot-cheese",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:25:26Z",
+    "zadnjiLogin": "2026-12-29T19:18:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/189/13302205-avatar.jpg"
    },
    {
@@ -5666,7 +5671,7 @@
     "rang": 3,
     "slug": "lulamira-lula",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:51:23Z",
+    "zadnjiLogin": "2026-12-29T18:38:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/116/13575796-avatar.jpg"
    },
    {
@@ -5677,7 +5682,7 @@
     "rang": 3,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:43:59Z",
+    "zadnjiLogin": "2026-12-29T19:11:15Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -5699,7 +5704,7 @@
     "rang": 3,
     "slug": "drood-transformer",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T14:59:24Z",
+    "zadnjiLogin": "2026-12-29T18:42:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/80/18106704-avatar.jpg"
    },
    {
@@ -5787,7 +5792,7 @@
     "rang": 3,
     "slug": "newto-healing",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T15:23:35Z",
+    "zadnjiLogin": "2026-12-29T19:19:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
    },
    {
@@ -5809,7 +5814,7 @@
     "rang": 3,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T04:37:11Z",
+    "zadnjiLogin": "2026-12-29T18:48:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5898,6 +5903,17 @@
     "slug": "sathrian-lævateinn"
    },
    {
+    "ime": "Petra Odgjorce",
+    "level": 55,
+    "klasa": "Shaman",
+    "rasa": "Troll",
+    "rang": 3,
+    "slug": "petra-odgjorce",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-29T19:39:15Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
+   },
+   {
     "ime": "Metasploit Harness",
     "level": 55,
     "klasa": "Shaman",
@@ -5907,17 +5923,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-28T21:09:38Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
-   },
-   {
-    "ime": "Petra Odgjorce",
-    "level": 54,
-    "klasa": "Shaman",
-    "rasa": "Troll",
-    "rang": 3,
-    "slug": "petra-odgjorce",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-29T16:33:10Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
     "ime": "Wujizo Greenhood",
@@ -6004,7 +6009,7 @@
     "rang": 3,
     "slug": "rammstein-kg",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T21:12:35Z",
+    "zadnjiLogin": "2026-12-29T18:53:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/40/12208168-avatar.jpg"
    },
    {
@@ -6026,7 +6031,7 @@
     "rang": 3,
     "slug": "carobnjak-mirko",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:15:34Z",
+    "zadnjiLogin": "2026-12-29T19:07:40Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/68/15915588-avatar.jpg"
    },
    {
@@ -6037,7 +6042,7 @@
     "rang": 3,
     "slug": "saraon-san",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T08:31:20Z",
+    "zadnjiLogin": "2026-12-29T18:27:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
@@ -6081,7 +6086,7 @@
     "rang": 3,
     "slug": "kardinal-gjuro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T16:56:31Z",
+    "zadnjiLogin": "2026-12-29T19:13:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/17/13031697-avatar.jpg"
    },
    {
@@ -6097,13 +6102,13 @@
    },
    {
     "ime": "Vorgath Moonash",
-    "level": 47,
+    "level": 48,
     "klasa": "Warlock",
     "rasa": "Orc",
     "rang": 3,
     "slug": "vorgath-moonash",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:56:52Z",
+    "zadnjiLogin": "2026-12-29T19:49:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/71/9523271-avatar.jpg"
    },
    {
@@ -6202,7 +6207,7 @@
     "rang": 3,
     "slug": "dcm-zr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T13:47:23Z",
+    "zadnjiLogin": "2026-12-29T19:29:48Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/226/178562786-avatar.jpg"
    },
    {
@@ -6389,7 +6394,7 @@
     "rang": 3,
     "slug": "infuzija-bustyaaxx",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T19:22:38Z",
+    "zadnjiLogin": "2026-12-29T19:09:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/75/35829067-avatar.jpg"
    },
    {
@@ -6686,7 +6691,7 @@
     "rang": 5,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T00:50:25Z",
+    "zadnjiLogin": "2026-12-29T18:50:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
@@ -6708,7 +6713,7 @@
     "rang": 5,
     "slug": "samnua-pala",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T15:26:30Z",
+    "zadnjiLogin": "2026-12-29T19:28:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/7/108772871-avatar.jpg"
    },
    {
@@ -6719,7 +6724,7 @@
     "rang": 5,
     "slug": "valen-erebus",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T19:14:03Z",
+    "zadnjiLogin": "2026-12-29T19:27:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/230/63316198-avatar.jpg"
    },
    {
@@ -6741,7 +6746,7 @@
     "rang": 5,
     "slug": "strider-wolthor",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-24T23:53:52Z",
+    "zadnjiLogin": "2026-12-29T20:02:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/24/178731544-avatar.jpg"
    },
    {
@@ -6823,24 +6828,24 @@
    },
    {
     "ime": "Critty Litty",
-    "level": 19,
+    "level": 20,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 5,
     "slug": "critty-litty",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:40:26Z",
+    "zadnjiLogin": "2026-12-29T19:34:20Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/196154616-avatar.jpg"
    },
    {
     "ime": "Only Member",
-    "level": 16,
+    "level": 19,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 5,
     "slug": "only-member",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T14:35:29Z",
+    "zadnjiLogin": "2026-12-29T19:31:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/131/197145219-avatar.jpg"
    },
    {
