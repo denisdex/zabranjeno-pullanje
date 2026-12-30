@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-30T14:57:51Z",
+ "azurirano": "2026-12-30T17:01:22Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2435,7 +2435,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-30T13:32:43Z",
+   "zadnjiLogin": "2026-12-30T15:33:49Z",
    "izvor": "Blizzard API",
    "talenti": [
     13,
@@ -2821,7 +2821,7 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 173
+     "n": 174
     },
     {
      "kat": "Consumables",
@@ -3192,7 +3192,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 236
+     "n": 237
     },
     {
      "kat": "Battlegrounds",
@@ -3236,6 +3236,11 @@
     },
     {
      "kat": "World",
+     "ime": "Deaths from fatigue",
+     "n": 1
+    },
+    {
+     "kat": "World",
      "ime": "Deaths from falling",
      "n": 6
     },
@@ -3267,12 +3272,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1083
+     "n": 1084
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 22.102040816326532
+     "n": 22.122448979591837
     },
     {
      "kat": "Quests",
@@ -3352,7 +3357,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 442
+     "n": 443
     },
     {
      "kat": "Travel",
@@ -3398,9 +3403,10 @@
      "The Heart of the Mountain",
      "The Gods of the Summit",
      "In Demand - Titan Relics",
-     "Blackmaw Magic"
+     "Blackmaw Magic",
+     "Mechanical Romance"
     ],
-    "zavrseno": 1307
+    "zavrseno": 1308
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -3423,13 +3429,13 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-30T14:57:51Z"
+   "azurirano": "2026-12-30T17:01:22Z"
   },
   "Arsen Deadic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-30T13:18:02Z",
+   "zadnjiLogin": "2026-12-30T16:05:56Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -3496,7 +3502,7 @@
      "ime": "Holy Shield",
      "rang": 1,
      "stablo": "Protection",
-     "opis": "Increases chance to block by 30% for 10 sec, and deals 65 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
+     "opis": "Increases chance to block by 30% for 10 sec, and deals 69 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges."
     },
     {
      "ime": "Reckoning",
@@ -3563,10 +3569,10 @@
     },
     {
      "slot": "Neck",
-     "ime": "Mark of Fordring",
+     "ime": "Woven Ivy Necklace",
      "kvaliteta": "rare",
-     "wowhead": 15411,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
+     "wowhead": 19159,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134196.jpg"
     },
     {
      "slot": "Shoulder",
@@ -3598,9 +3604,9 @@
     },
     {
      "slot": "Feet",
-     "ime": "Corpselight Greaves",
+     "ime": "Master Cannoneer Boots",
      "kvaliteta": "rare",
-     "wowhead": 14537,
+     "wowhead": 13381,
      "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/132590.jpg"
     },
     {
@@ -3619,10 +3625,10 @@
     },
     {
      "slot": "Finger 1",
-     "ime": "Don Mauricio's Band of Domination",
+     "ime": "Ezra's Seal of Authenticity",
      "kvaliteta": "rare",
-     "wowhead": 22433,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg"
+     "wowhead": 276396,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg"
     },
     {
      "slot": "Finger 2",
@@ -3633,10 +3639,10 @@
     },
     {
      "slot": "Trinket 1",
-     "ime": "Heart of Wyrmthalak",
-     "kvaliteta": "rare",
-     "wowhead": 22321,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg"
+     "ime": "Argent Dawn Commission",
+     "kvaliteta": "common",
+     "wowhead": 12846,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg"
     },
     {
      "slot": "Trinket 2",
@@ -3654,10 +3660,17 @@
     },
     {
      "slot": "Main Hand",
-     "ime": "Bonecrusher",
+     "ime": "Hammer of the Fallen Thane",
      "kvaliteta": "rare",
-     "wowhead": 18420,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133477.jpg"
+     "wowhead": 227935,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/133720.jpg"
+    },
+    {
+     "slot": "Off Hand",
+     "ime": "Rattlecage Buckler",
+     "kvaliteta": "rare",
+     "wowhead": 14528,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg"
     },
     {
      "slot": "Ranged",
@@ -3700,24 +3713,24 @@
     }
    ],
    "statovi": {
-    "hp": 5196,
-    "resurs": 3077,
+    "hp": 5571,
+    "resurs": 3407,
     "resursIme": "Mana",
-    "str": 182,
-    "agi": 63,
-    "sta": 273,
-    "int": 123,
+    "str": 181,
+    "agi": 72,
+    "sta": 298,
+    "int": 145,
     "spi": 80,
-    "armor": 4188,
-    "ap": 564,
-    "spellPower": 59,
-    "crit": 12.85,
-    "spellCrit": 14.55,
-    "rangedCrit": 4.49,
-    "dodge": 6.37,
-    "parry": 13.23,
-    "block": 7.48,
-    "dps": 94.1
+    "armor": 6447,
+    "ap": 522,
+    "spellPower": 121,
+    "crit": 10.34,
+    "spellCrit": 11.92,
+    "rangedCrit": 1.94,
+    "dodge": 7.41,
+    "parry": 13.35,
+    "block": 8.6,
+    "dps": 63.0
    },
    "reputacije": [
     {
@@ -3804,7 +3817,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 634
+     "n": 635
     },
     {
      "kat": "Consumables",
@@ -3864,7 +3877,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 5-player dungeons entered",
-     "n": 58
+     "n": 59
     },
     {
      "kat": "Dungeons & Raids",
@@ -3949,7 +3962,7 @@
     {
      "kat": "Boss Kills",
      "ime": "King Gordok kills (Dire Maul)",
-     "n": 1
+     "n": 2
     },
     {
      "kat": "Boss Kills",
@@ -3974,17 +3987,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 22163
+     "n": 22325
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 18475
+     "n": 18620
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 21848
+     "n": 22009
     },
     {
      "kat": "Creatures",
@@ -3994,13 +4007,13 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 10627,
+     "n": 10699,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 306
+     "n": 307
     },
     {
      "kat": "Honorable Kills",
@@ -4021,12 +4034,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 7658
+     "n": 7707
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 5474
+     "n": 5479
     },
     {
      "kat": "Killing Blows",
@@ -4037,17 +4050,17 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 161
+     "n": 162
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 71
+     "n": 72
     },
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 5-player dungeons",
-     "n": 57
+     "n": 58
     },
     {
      "kat": "Dungeons and Raids",
@@ -4182,7 +4195,7 @@
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 17
+     "n": 19
     },
     {
      "kat": "Travel",
@@ -4260,7 +4273,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-30T14:57:51Z"
+   "azurirano": "2026-12-30T17:01:22Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -4268,134 +4281,6 @@
    "guild": "TITAN FOREVER",
    "zadnjiLogin": "2026-12-30T10:36:23Z",
    "izvor": "Blizzard API",
-   "talenti": [
-    9,
-    33,
-    9
-   ],
-   "specka": "Feral Combat",
-   "talentiPopis": [
-    {
-     "ime": "Genesis",
-     "rang": 5,
-     "stablo": "Balance",
-     "opis": "Increases the periodic damage and healing done by your spells and abilities by 10%."
-    },
-    {
-     "ime": "Nature's Majesty",
-     "rang": 2,
-     "stablo": "Balance",
-     "opis": "Increases your critical strike chance with spells and melee attacks by 4%."
-    },
-    {
-     "ime": "Nature's Reach",
-     "rang": 2,
-     "stablo": "Balance",
-     "opis": "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%."
-    },
-    {
-     "ime": "Ferocity",
-     "rang": 5,
-     "stablo": "Feral Combat",
-     "opis": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 5 Rage or Energy."
-    },
-    {
-     "ime": "Furor",
-     "rang": 5,
-     "stablo": "Feral Combat",
-     "opis": "Gives you a 100% chance to gain 10 Rage when shapeshifting into Bear Form or Dire Bear Form. Shapeshifting into Cat Form restores 100% of the Energy you had when last in Cat Form, plus 10 Energy per second spent outside Bear Form or Dire Bear Form, up to 100 Energy."
-    },
-    {
-     "ime": "Feral Swiftness",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%."
-    },
-    {
-     "ime": "Savage Fury",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by 10%."
-    },
-    {
-     "ime": "Feral Charge",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Requires Bear Form, Dire Bear Form\r\nCharge an enemy, immobilizing them and interrupting any spell they are casting for 4 sec.\r\n\r\n"
-    },
-    {
-     "ime": "Sharpened Claws",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by 6%."
-    },
-    {
-     "ime": "Predatory Strikes",
-     "rang": 3,
-     "stablo": "Feral Combat",
-     "opis": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
-    },
-    {
-     "ime": "Lacerate",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Lacerates the enemy target, making them bleed for 23 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
-    },
-    {
-     "ime": "Predatory Discipline",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy."
-    },
-    {
-     "ime": "Blood Frenzy",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 100% chance to add an additional Combo Point."
-    },
-    {
-     "ime": "Leader of the Pack",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the Critical Strike chance of all party or raid members within 45 yards by 3%."
-    },
-    {
-     "ime": "Natural Instinct",
-     "rang": 2,
-     "stablo": "Feral Combat",
-     "opis": "Increases the critical strike damage bonus of your melee abilities by 20% and increases your spell healing by 25% of your Intellect."
-    },
-    {
-     "ime": "Rend and Tear",
-     "rang": 4,
-     "stablo": "Feral Combat",
-     "opis": "Increases damage done by your melee abilities on Bleeding targets by 12%."
-    },
-    {
-     "ime": "Primal Bite",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Bite the target, dealing 100% normal damage plus 45 and generating a high amount of threat."
-    },
-    {
-     "ime": "Shifting Power",
-     "rang": 1,
-     "stablo": "Feral Combat",
-     "opis": "Instantly convert 644 Mana into 40 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting."
-    },
-    {
-     "ime": "Heart of the Wild",
-     "rang": 5,
-     "stablo": "Restoration",
-     "opis": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
-    },
-    {
-     "ime": "Naturalist",
-     "rang": 4,
-     "stablo": "Restoration",
-     "opis": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.4 sec and increases all damage you deal by 8%."
-    }
-   ],
    "oprema": [
     {
      "slot": "Head",
@@ -5166,10 +5051,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2026-12-30T10:50:39Z"
+   "azurirano": "2026-12-30T17:01:22Z"
   }
  },
- "provjereno": "2026-12-30T14:57:51Z",
+ "provjereno": "2026-12-30T17:01:22Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 151,
@@ -5305,7 +5190,7 @@
     "rang": 2,
     "slug": "spart-ironwall",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T13:16:11Z",
+    "zadnjiLogin": "2026-12-30T15:10:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/28/2674716-avatar.jpg"
    },
    {
@@ -5327,7 +5212,7 @@
     "rang": 2,
     "slug": "wedz-sparrow",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T12:15:07Z",
+    "zadnjiLogin": "2026-12-30T15:39:21Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/30/6621470-avatar.jpg"
    },
    {
@@ -5360,7 +5245,7 @@
     "rang": 2,
     "slug": "atakama-thunderstorm",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T22:46:48Z",
+    "zadnjiLogin": "2026-12-30T16:38:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/250/7393018-avatar.jpg"
    },
    {
@@ -5382,7 +5267,7 @@
     "rang": 2,
     "slug": "tanagor-karanir",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T09:45:16Z",
+    "zadnjiLogin": "2026-12-30T16:16:12Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/118/9325174-avatar.jpg"
    },
    {
@@ -5393,7 +5278,7 @@
     "rang": 2,
     "slug": "lulamira-lula",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T13:55:41Z",
+    "zadnjiLogin": "2026-12-30T15:05:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/116/13575796-avatar.jpg"
    },
    {
@@ -5404,7 +5289,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T14:57:16Z",
+    "zadnjiLogin": "2026-12-30T15:51:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5437,7 +5322,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T14:10:11Z",
+    "zadnjiLogin": "2026-12-30T16:41:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5459,7 +5344,7 @@
     "rang": 2,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T06:57:08Z",
+    "zadnjiLogin": "2026-12-30T16:53:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5481,7 +5366,7 @@
     "rang": 2,
     "slug": "meglenia-uma",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T14:56:51Z",
+    "zadnjiLogin": "2026-12-30T16:06:47Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/126/11492734-avatar.jpg"
    },
    {
@@ -5569,7 +5454,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T13:18:02Z",
+    "zadnjiLogin": "2026-12-30T16:05:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -5580,7 +5465,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T13:32:43Z",
+    "zadnjiLogin": "2026-12-30T15:33:49Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5646,7 +5531,7 @@
     "rang": 3,
     "slug": "svetomir-morozhiv",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T13:41:23Z",
+    "zadnjiLogin": "2026-12-30T16:41:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/139/7085451-avatar.jpg"
    },
    {
@@ -5734,7 +5619,7 @@
     "rang": 3,
     "slug": "drood-transformer",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T22:35:07Z",
+    "zadnjiLogin": "2026-12-30T16:03:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/80/18106704-avatar.jpg"
    },
    {
@@ -5778,7 +5663,7 @@
     "rang": 3,
     "slug": "elenaria-darkwhisper",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T15:07:53Z",
+    "zadnjiLogin": "2026-12-30T16:43:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/213/39878357-avatar.jpg"
    },
    {
@@ -5870,6 +5755,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/63/7449919-avatar.jpg"
    },
    {
+    "ime": "Edifier Porsche",
+    "level": 59,
+    "klasa": "Hunter",
+    "rasa": null,
+    "rang": 3,
+    "slug": "edifier-porsche",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-30T16:01:59Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/152/19810968-avatar.jpg"
+   },
+   {
     "ime": "Shamke Totemic",
     "level": 59,
     "klasa": "Shaman",
@@ -5881,17 +5777,6 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
    },
    {
-    "ime": "Edifier Porsche",
-    "level": 58,
-    "klasa": "Hunter",
-    "rasa": null,
-    "rang": 3,
-    "slug": "edifier-porsche",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-30T11:33:16Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/152/19810968-avatar.jpg"
-   },
-   {
     "ime": "Tomatoboss Tomato",
     "level": 58,
     "klasa": "Rogue",
@@ -5901,6 +5786,17 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-30T00:11:16Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/241/69348337-avatar.jpg"
+   },
+   {
+    "ime": "Metasploit Harness",
+    "level": 56,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "metasploit-harness",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-30T16:58:08Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
    },
    {
     "ime": "Sathrian Lævateinn",
@@ -5918,19 +5814,8 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T06:50:56Z",
+    "zadnjiLogin": "2026-12-30T16:09:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
-   },
-   {
-    "ime": "Metasploit Harness",
-    "level": 55,
-    "klasa": "Shaman",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "metasploit-harness",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-28T21:09:38Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
    },
    {
     "ime": "Wujizo Greenhood",
@@ -5962,7 +5847,7 @@
     "rang": 3,
     "slug": "nele-zaborav",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T00:33:09Z",
+    "zadnjiLogin": "2026-12-30T16:07:44Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/133/15273093-avatar.jpg"
    },
    {
@@ -6127,7 +6012,7 @@
     "rang": 3,
     "slug": "alerion-rottrage",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T21:06:05Z",
+    "zadnjiLogin": "2026-12-30T16:02:34Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
    },
    {
@@ -6572,13 +6457,13 @@
    },
    {
     "ime": "Chibe Tamo",
-    "level": 36,
+    "level": 37,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 4,
     "slug": "chibe-tamo",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T13:15:43Z",
+    "zadnjiLogin": "2026-12-30T15:36:50Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/142275513-avatar.jpg"
    },
    {
@@ -6671,13 +6556,13 @@
    },
    {
     "ime": "Samnua Pala",
-    "level": 40,
+    "level": 41,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 5,
     "slug": "samnua-pala",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T10:42:36Z",
+    "zadnjiLogin": "2026-12-30T16:52:04Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/7/108772871-avatar.jpg"
    },
    {
@@ -6769,6 +6654,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/180/128363956-avatar.jpg"
    },
    {
+    "ime": "Only Member",
+    "level": 24,
+    "klasa": "Warrior",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "only-member",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-30T16:59:01Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/131/197145219-avatar.jpg"
+   },
+   {
     "ime": "Saman Shauliic",
     "level": 23,
     "klasa": "Shaman",
@@ -6791,17 +6687,6 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/178790962-avatar.jpg"
    },
    {
-    "ime": "Only Member",
-    "level": 23,
-    "klasa": "Warrior",
-    "rasa": "Orc",
-    "rang": 5,
-    "slug": "only-member",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-30T14:13:41Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/131/197145219-avatar.jpg"
-   },
-   {
     "ime": "Critty Litty",
     "level": 20,
     "klasa": "Rogue",
@@ -6809,18 +6694,18 @@
     "rang": 5,
     "slug": "critty-litty",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T14:54:27Z",
+    "zadnjiLogin": "2026-12-30T16:16:52Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/196154616-avatar.jpg"
    },
    {
     "ime": "Shadowko Druid",
-    "level": 14,
+    "level": 15,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 5,
     "slug": "shadowko-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T10:46:40Z",
+    "zadnjiLogin": "2026-12-30T16:11:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/31/196353311-avatar.jpg"
    },
    {
