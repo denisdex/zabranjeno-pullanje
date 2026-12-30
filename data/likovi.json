@@ -1,11 +1,11 @@
 {
- "azurirano": "2026-12-30T06:44:51Z",
+ "azurirano": "2026-12-30T08:47:11Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-29T21:29:52Z",
+   "zadnjiLogin": "2026-12-30T08:07:27Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -829,12 +829,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1033
+     "n": 1031
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 25.825
+     "n": 25.146341463414632
     },
     {
      "kat": "Quests",
@@ -984,7 +984,7 @@
      "Now We're Cooking",
      "Blackmaw Pouches"
     ],
-    "zavrseno": 1227
+    "zavrseno": 1223
    },
    "mountovi": [
     "Black Wolf",
@@ -1002,7 +1002,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-29T22:27:10Z"
+   "azurirano": "2026-12-30T08:47:11Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -5150,7 +5150,7 @@
    "azurirano": "2026-12-29T20:25:00Z"
   }
  },
- "provjereno": "2026-12-30T06:44:51Z",
+ "provjereno": "2026-12-30T08:47:11Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 151,
@@ -5330,7 +5330,7 @@
     "rang": 2,
     "slug": "klicc-klacc",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T05:23:12Z",
+    "zadnjiLogin": "2026-12-30T08:42:07Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/2/7078402-avatar.jpg"
    },
    {
@@ -5363,7 +5363,7 @@
     "rang": 2,
     "slug": "tanagor-karanir",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T06:41:38Z",
+    "zadnjiLogin": "2026-12-30T07:23:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/118/9325174-avatar.jpg"
    },
    {
@@ -5418,7 +5418,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T06:44:41Z",
+    "zadnjiLogin": "2026-12-30T08:02:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5440,7 +5440,7 @@
     "rang": 2,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T18:48:58Z",
+    "zadnjiLogin": "2026-12-30T06:57:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5506,7 +5506,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T21:29:52Z",
+    "zadnjiLogin": "2026-12-30T08:07:27Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5517,7 +5517,7 @@
     "rang": 3,
     "slug": "asdi-ara",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T17:14:52Z",
+    "zadnjiLogin": "2026-12-30T08:41:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/67/542531-avatar.jpg"
    },
    {
@@ -5528,7 +5528,7 @@
     "rang": 3,
     "slug": "dread-thorn",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T22:53:47Z",
+    "zadnjiLogin": "2026-12-30T07:59:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/95/663135-avatar.jpg"
    },
    {
@@ -5899,7 +5899,7 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T20:48:51Z",
+    "zadnjiLogin": "2026-12-30T06:50:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
@@ -6185,7 +6185,7 @@
     "rang": 3,
     "slug": "nosinger-totemovic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T18:02:18Z",
+    "zadnjiLogin": "2026-12-30T06:53:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
    },
    {
@@ -6592,7 +6592,7 @@
     "rang": 4,
     "slug": "mash-ina",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-28T18:37:37Z",
+    "zadnjiLogin": "2026-12-30T07:20:23Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/201/73522377-avatar.jpg"
    },
    {
@@ -6779,7 +6779,7 @@
     "rang": 5,
     "slug": "critty-litty",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-29T19:34:20Z",
+    "zadnjiLogin": "2026-12-30T07:56:47Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/196154616-avatar.jpg"
    },
    {
