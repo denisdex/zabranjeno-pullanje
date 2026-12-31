@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-31T05:16:49Z",
+ "azurirano": "2026-12-31T07:20:39Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -2440,7 +2440,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-30T15:33:49Z",
+   "zadnjiLogin": "2026-12-31T05:50:51Z",
    "izvor": "Blizzard API",
    "talenti": [
     13,
@@ -2585,7 +2585,7 @@
      "ime": "Death Mark",
      "rang": 1,
      "stablo": "Subtlety",
-     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 427 damage cap\r\n   2 points: 24% stored, 716 damage cap\r\n   3 points: 36% stored, 1,003 damage cap\r\n   4 points: 48% stored, 1,292 damage cap\r\n   5 points: 60% stored, 1,580 damage cap"
+     "opis": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 427 damage cap\r\n   2 points: 24% stored, 714 damage cap\r\n   3 points: 36% stored, 1,001 damage cap\r\n   4 points: 48% stored, 1,289 damage cap\r\n   5 points: 60% stored, 1,577 damage cap"
     }
    ],
    "oprema": [
@@ -2702,10 +2702,11 @@
     },
     {
      "slot": "Off Hand",
-     "ime": "Distracting Dagger",
-     "kvaliteta": "rare",
-     "wowhead": 18392,
-     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg"
+     "ime": "Felstriker",
+     "kvaliteta": "epic",
+     "wowhead": 12590,
+     "ikona": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
+     "enchant": "Enchanted: Crusader"
     },
     {
      "slot": "Ranged",
@@ -2752,20 +2753,20 @@
     "resurs": 100,
     "resursIme": "Energy",
     "str": 89,
-    "agi": 337,
+    "agi": 334,
     "sta": 215,
     "int": 33,
     "spi": 86,
-    "armor": 1749,
-    "ap": 714,
+    "armor": 1743,
+    "ap": 711,
     "spellPower": 0,
-    "crit": 22.67,
+    "crit": 22.52,
     "spellCrit": 10.0,
-    "rangedCrit": 16.79,
-    "dodge": 23.25,
+    "rangedCrit": 16.68,
+    "dodge": 23.05,
     "parry": 5.0,
     "block": 0.0,
-    "dps": 103.2
+    "dps": 103.0
    },
    "reputacije": [
     {
@@ -2805,15 +2806,15 @@
      "max": 12000
     },
     {
-     "ime": "Barkskin Burrow",
+     "ime": "The Watchers",
      "status": "Honored",
-     "vrijednost": 412,
+     "vrijednost": 457,
      "max": 12000
     },
     {
-     "ime": "Earthen Ring",
+     "ime": "Barkskin Burrow",
      "status": "Honored",
-     "vrijednost": 252,
+     "vrijednost": 412,
      "max": 12000
     }
    ],
@@ -2821,12 +2822,12 @@
     {
      "kat": "Character",
      "ime": "Times camped",
-     "n": 120
+     "n": 124
     },
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 174
+     "n": 176
     },
     {
      "kat": "Consumables",
@@ -2837,22 +2838,22 @@
     {
      "kat": "Consumables",
      "ime": "Health potions consumed",
-     "n": 233
+     "n": 244
     },
     {
      "kat": "Consumables",
      "ime": "Elixirs consumed",
-     "n": 23
+     "n": 31
     },
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 23
+     "n": 24
     },
     {
      "kat": "Consumables",
      "ime": "Food eaten",
-     "n": 322
+     "n": 334
     },
     {
      "kat": "Consumables",
@@ -2872,7 +2873,7 @@
     {
      "kat": "Reputation",
      "ime": "Most factions at Honored or higher",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Reputation",
@@ -2907,17 +2908,17 @@
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from other players",
-     "n": 61
+     "n": 63
     },
     {
      "kat": "Player vs. Player",
      "ime": "Total deaths from opposite faction",
-     "n": 58
+     "n": 60
     },
     {
      "kat": "Battlegrounds",
      "ime": "Battlegrounds played",
-     "n": 39
+     "n": 41
     },
     {
      "kat": "Battlegrounds",
@@ -2937,7 +2938,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Warsong Gulch battles",
-     "n": 6
+     "n": 8
     },
     {
      "kat": "Battlegrounds",
@@ -2947,7 +2948,12 @@
     {
      "kat": "World",
      "ime": "Duels won",
-     "n": 4
+     "n": 14
+    },
+    {
+     "kat": "World",
+     "ime": "Duels lost",
+     "n": 9
     },
     {
      "kat": "Dungeons & Raids",
@@ -2957,7 +2963,7 @@
     {
      "kat": "Dungeons & Raids",
      "ime": "Total 10-player raids entered",
-     "n": 24
+     "n": 27
     },
     {
      "kat": "Dungeons & Raids",
@@ -3072,7 +3078,7 @@
     {
      "kat": "Boss Kills",
      "ime": "General Drakkisath kills (Upper Blackrock Spire)",
-     "n": 10
+     "n": 12
     },
     {
      "kat": "Boss Kills",
@@ -3092,17 +3098,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 41442
+     "n": 42179
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 34018
+     "n": 34615
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 38083
+     "n": 38798
     },
     {
      "kat": "Creatures",
@@ -3112,18 +3118,18 @@
     {
      "kat": "Creatures",
      "ime": "Creature type killed the most",
-     "n": 20111,
+     "n": 20451,
      "opis": "Humanoid"
     },
     {
      "kat": "Creatures",
      "ime": "Critters killed",
-     "n": 525
+     "n": 539
     },
     {
      "kat": "Honorable Kills",
      "ime": "Total Honorable Kills",
-     "n": 2833
+     "n": 2841
     },
     {
      "kat": "Honorable Kills",
@@ -3139,7 +3145,7 @@
     {
      "kat": "Honorable Kills",
      "ime": "Battleground Honorable Kills",
-     "n": 2822
+     "n": 2830
     },
     {
      "kat": "Honorable Kills",
@@ -3155,28 +3161,28 @@
     {
      "kat": "Honorable Kills",
      "ime": "Warsong Gulch Honorable Kills",
-     "n": 39
+     "n": 47
     },
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 13662
+     "n": 13797
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 7091
+     "n": 7127
     },
     {
      "kat": "Killing Blows",
      "ime": "Continent with the most Killing Blows",
-     "n": 3872,
+     "n": 3905,
      "opis": "Eastern Kingdoms"
     },
     {
      "kat": "Killing Blows",
      "ime": "Battleground Killing Blows",
-     "n": 167
+     "n": 168
     },
     {
      "kat": "Killing Blows",
@@ -3192,12 +3198,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Warsong Gulch Killing Blows",
-     "n": 5
+     "n": 6
     },
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 237
+     "n": 258
     },
     {
      "kat": "Battlegrounds",
@@ -3207,7 +3213,7 @@
     {
      "kat": "Battlegrounds",
      "ime": "Deaths in Warsong Gulch",
-     "n": 15
+     "n": 17
     },
     {
      "kat": "Battlegrounds",
@@ -3217,7 +3223,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total raid and dungeon deaths",
-     "n": 79
+     "n": 96
     },
     {
      "kat": "Dungeons and Raids",
@@ -3227,7 +3233,7 @@
     {
      "kat": "Dungeons and Raids",
      "ime": "Total deaths in 10-player raids",
-     "n": 32
+     "n": 49
     },
     {
      "kat": "Dungeons and Raids",
@@ -3247,12 +3253,12 @@
     {
      "kat": "World",
      "ime": "Deaths from falling",
-     "n": 6
+     "n": 7
     },
     {
      "kat": "Resurrection",
      "ime": "Resurrected by priests",
-     "n": 4
+     "n": 10
     },
     {
      "kat": "Resurrection",
@@ -3267,7 +3273,7 @@
     {
      "kat": "Resurrection",
      "ime": "Spirit returned to body by shamans",
-     "n": 4
+     "n": 7
     },
     {
      "kat": "Resurrection",
@@ -3277,12 +3283,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1084
+     "n": 1106
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 22.122448979591837
+     "n": 22.571428571428573
     },
     {
      "kat": "Quests",
@@ -3317,7 +3323,7 @@
     {
      "kat": "Secondary Skills",
      "ime": "Cooking Recipes known",
-     "n": 80
+     "n": 82
     },
     {
      "kat": "Secondary Skills",
@@ -3362,17 +3368,17 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 443
+     "n": 446
     },
     {
      "kat": "Travel",
      "ime": "Summons accepted",
-     "n": 33
+     "n": 48
     },
     {
      "kat": "Travel",
      "ime": "Mage Portals taken",
-     "n": 31
+     "n": 32
     },
     {
      "kat": "Travel",
@@ -3383,7 +3389,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 105
+     "n": 107
     },
     {
      "kat": "Social",
@@ -3400,18 +3406,22 @@
     "uLogu": [
      "Lost Thunderbrew Recipe",
      "Mother's Milk",
+     "Demon Hunter's Hunter",
      "The Madness Within",
      "Operation: Death to Angerforge",
      "Ribbly Screwspigot",
      "Kirtonos the Herald",
      "Commander Gor'shak",
      "The Heart of the Mountain",
+     "Azsharite",
+     "Unsullied Owl Statuette",
+     "Field of Honor: Week 2",
      "The Gods of the Summit",
      "In Demand - Titan Relics",
      "Blackmaw Magic",
-     "Mechanical Romance"
+     "Rift Away"
     ],
-    "zavrseno": 1308
+    "zavrseno": 1330
    },
    "mountovi": [
     "Purple Skeletal Warhorse",
@@ -3429,12 +3439,12 @@
     "Zergling"
    ],
    "pvp": {
-    "hk": 2833,
+    "hk": 2841,
     "rang": 0
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg",
-   "azurirano": "2026-12-30T17:01:22Z"
+   "azurirano": "2026-12-31T07:20:39Z"
   },
   "Arsen Deadic": {
    "level": 60,
@@ -5198,7 +5208,7 @@
    "azurirano": "2026-12-31T05:16:49Z"
   }
  },
- "provjereno": "2026-12-31T05:16:49Z",
+ "provjereno": "2026-12-31T07:20:39Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 153,
@@ -5598,7 +5608,7 @@
     "rang": 3,
     "slug": "nikola-roguevic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T15:33:49Z",
+    "zadnjiLogin": "2026-12-31T05:50:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/14/3387662-avatar.jpg"
    },
    {
@@ -5917,7 +5927,7 @@
     "rang": 3,
     "slug": "petra-odgjorce",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T21:23:51Z",
+    "zadnjiLogin": "2026-12-31T06:42:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
    },
    {
@@ -6882,7 +6892,8 @@
     "rang": 5,
     "slug": "tih-jeziv",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T00:37:30Z"
+    "zadnjiLogin": "2026-12-31T00:37:30Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/110/197759854-avatar.jpg"
    }
   ]
  },
