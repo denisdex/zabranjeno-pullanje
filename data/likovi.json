@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-31T07:20:39Z",
+ "azurirano": "2026-12-31T09:24:36Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -5208,7 +5208,7 @@
    "azurirano": "2026-12-31T05:16:49Z"
   }
  },
- "provjereno": "2026-12-31T07:20:39Z",
+ "provjereno": "2026-12-31T09:24:36Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 153,
@@ -5476,7 +5476,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T00:21:06Z",
+    "zadnjiLogin": "2026-12-31T08:12:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5520,7 +5520,7 @@
     "rang": 2,
     "slug": "meglenia-uma",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T23:49:46Z",
+    "zadnjiLogin": "2026-12-31T08:39:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/126/11492734-avatar.jpg"
    },
    {
@@ -5718,7 +5718,7 @@
     "rang": 3,
     "slug": "luda-baba",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T19:55:57Z",
+    "zadnjiLogin": "2026-12-31T09:24:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/103/11434599-avatar.jpg"
    },
    {
@@ -5861,7 +5861,7 @@
     "rang": 3,
     "slug": "shamke-totemic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T21:18:17Z",
+    "zadnjiLogin": "2026-12-31T09:12:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/30/89071134-avatar.jpg"
    },
    {
@@ -5920,6 +5920,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/241/69348337-avatar.jpg"
    },
    {
+    "ime": "Metasploit Harness",
+    "level": 57,
+    "klasa": "Shaman",
+    "rasa": "Orc",
+    "rang": 3,
+    "slug": "metasploit-harness",
+    "ilvl": null,
+    "zadnjiLogin": "2026-12-31T08:06:37Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
+   },
+   {
     "ime": "Petra Odgjorce",
     "level": 56,
     "klasa": "Shaman",
@@ -5929,17 +5940,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-31T06:42:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/69783302-avatar.jpg"
-   },
-   {
-    "ime": "Metasploit Harness",
-    "level": 56,
-    "klasa": "Shaman",
-    "rasa": "Orc",
-    "rang": 3,
-    "slug": "metasploit-harness",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-30T22:39:21Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
    },
    {
     "ime": "Sathrian Lævateinn",
@@ -6199,7 +6199,7 @@
     "rang": 3,
     "slug": "nosinger-totemovic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T22:48:38Z",
+    "zadnjiLogin": "2026-12-31T09:11:25Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/61/17890365-avatar.jpg"
    },
    {
@@ -6254,7 +6254,7 @@
     "rang": 3,
     "slug": "necrox-magic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T20:40:41Z",
+    "zadnjiLogin": "2026-12-31T09:09:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/134/19777926-avatar.jpg"
    },
    {
@@ -6721,13 +6721,13 @@
    },
    {
     "ime": "Samnua Pala",
-    "level": 41,
+    "level": 42,
     "klasa": "Paladin",
     "rasa": "Undead",
     "rang": 5,
     "slug": "samnua-pala",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T20:41:19Z",
+    "zadnjiLogin": "2026-12-31T07:32:24Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/7/108772871-avatar.jpg"
    },
    {
@@ -6892,7 +6892,7 @@
     "rang": 5,
     "slug": "tih-jeziv",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T00:37:30Z",
+    "zadnjiLogin": "2026-12-31T09:17:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/110/197759854-avatar.jpg"
    }
   ]
