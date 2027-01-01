@@ -1,5 +1,5 @@
 {
- "azurirano": "2027-01-01T14:05:51Z",
+ "azurirano": "2027-01-01T16:08:15Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -5208,7 +5208,7 @@
    "azurirano": "2026-12-31T05:16:49Z"
   }
  },
- "provjereno": "2027-01-01T14:05:51Z",
+ "provjereno": "2027-01-01T16:08:15Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 154,
@@ -5256,7 +5256,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T10:34:58Z",
+    "zadnjiLogin": "2027-01-01T15:28:57Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -5278,18 +5278,18 @@
     "rang": 1,
     "slug": "oko-sakato",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T11:43:53Z",
+    "zadnjiLogin": "2027-01-01T15:05:58Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/217/13475545-avatar.jpg"
    },
    {
     "ime": "Trajanoff Druid",
-    "level": 37,
+    "level": 38,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 1,
     "slug": "trajanoff-druid",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T12:15:24Z",
+    "zadnjiLogin": "2027-01-01T15:27:55Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
    },
    {
@@ -5443,7 +5443,7 @@
     "rang": 2,
     "slug": "battlelord-woltrex",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T16:40:16Z",
+    "zadnjiLogin": "2027-01-01T14:54:29Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/136/17555336-avatar.jpg"
    },
    {
@@ -5476,7 +5476,7 @@
     "rang": 2,
     "slug": "japislav-lesvinski",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T11:06:11Z",
+    "zadnjiLogin": "2027-01-01T15:16:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/56/32798008-avatar.jpg"
    },
    {
@@ -5533,6 +5533,17 @@
     "ilvl": null,
     "zadnjiLogin": "2027-01-01T10:15:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/109/14159469-avatar.jpg"
+   },
+   {
+    "ime": "Shadowko Druid",
+    "level": 20,
+    "klasa": "Druid",
+    "rasa": "Tauren",
+    "rang": 2,
+    "slug": "shadowko-druid",
+    "ilvl": null,
+    "zadnjiLogin": "2027-01-01T15:00:32Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/31/196353311-avatar.jpg"
    },
    {
     "ime": "Halo Halomage",
@@ -5872,7 +5883,7 @@
     "rang": 3,
     "slug": "newto-healing",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T01:47:53Z",
+    "zadnjiLogin": "2027-01-01T14:54:11Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/37/65859365-avatar.jpg"
    },
    {
@@ -5921,24 +5932,24 @@
    },
    {
     "ime": "Tomatoboss Tomato",
-    "level": 58,
+    "level": 59,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 3,
     "slug": "tomatoboss-tomato",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T02:41:08Z",
+    "zadnjiLogin": "2027-01-01T15:44:33Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/241/69348337-avatar.jpg"
    },
    {
     "ime": "Metasploit Harness",
-    "level": 58,
+    "level": 59,
     "klasa": "Shaman",
     "rasa": "Orc",
     "rang": 3,
     "slug": "metasploit-harness",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T11:56:41Z",
+    "zadnjiLogin": "2027-01-01T14:58:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/80/141400912-avatar.jpg"
    },
    {
@@ -6115,6 +6126,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/42/9384490-avatar.jpg"
    },
    {
+    "ime": "Alerion Rottrage",
+    "level": 48,
+    "klasa": "Paladin",
+    "rasa": "Undead",
+    "rang": 3,
+    "slug": "alerion-rottrage",
+    "ilvl": null,
+    "zadnjiLogin": "2027-01-01T15:03:54Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
+   },
+   {
     "ime": "Block Elblock",
     "level": 48,
     "klasa": "Hunter",
@@ -6122,7 +6144,7 @@
     "rang": 3,
     "slug": "block-elblock",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T13:49:05Z",
+    "zadnjiLogin": "2027-01-01T14:52:22Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/231/115382503-avatar.jpg"
    },
    {
@@ -6133,19 +6155,8 @@
     "rang": 3,
     "slug": "mara-kamenot",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T19:40:30Z",
+    "zadnjiLogin": "2027-01-01T15:56:39Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/7/196439047-avatar.jpg"
-   },
-   {
-    "ime": "Alerion Rottrage",
-    "level": 47,
-    "klasa": "Paladin",
-    "rasa": "Undead",
-    "rang": 3,
-    "slug": "alerion-rottrage",
-    "ilvl": null,
-    "zadnjiLogin": "2026-12-31T18:34:04Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/22/59602198-avatar.jpg"
    },
    {
     "ime": "Sole Sensei",
@@ -6243,7 +6254,7 @@
     "rang": 3,
     "slug": "ambrose-mourne",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T13:50:01Z",
+    "zadnjiLogin": "2027-01-01T15:58:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/34/4147490-avatar.jpg"
    },
    {
@@ -6694,7 +6705,7 @@
     "rang": 5,
     "slug": "mate-bullic",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T00:01:00Z",
+    "zadnjiLogin": "2027-01-01T15:13:48Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/33/21412897-avatar.jpg"
    },
    {
@@ -6738,7 +6749,7 @@
     "rang": 5,
     "slug": "samnua-pala",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T13:14:00Z",
+    "zadnjiLogin": "2027-01-01T14:57:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/7/108772871-avatar.jpg"
    },
    {
@@ -6864,25 +6875,14 @@
    },
    {
     "ime": "Critty Litty",
-    "level": 20,
+    "level": 21,
     "klasa": "Rogue",
     "rasa": "Undead",
     "rang": 5,
     "slug": "critty-litty",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T08:25:57Z",
+    "zadnjiLogin": "2027-01-01T15:25:14Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/248/196154616-avatar.jpg"
-   },
-   {
-    "ime": "Shadowko Druid",
-    "level": 19,
-    "klasa": "Druid",
-    "rasa": "Tauren",
-    "rang": 5,
-    "slug": "shadowko-druid",
-    "ilvl": null,
-    "zadnjiLogin": "2027-01-01T13:01:48Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/31/196353311-avatar.jpg"
    },
    {
     "ime": "Occultist Lukadus",
