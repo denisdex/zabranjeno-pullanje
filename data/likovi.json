@@ -1,11 +1,11 @@
 {
- "azurirano": "2027-01-01T01:50:50Z",
+ "azurirano": "2027-01-01T03:54:16Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-31T21:07:51Z",
+   "zadnjiLogin": "2027-01-01T02:17:38Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -358,12 +358,12 @@
     {
      "kat": "Consumables",
      "ime": "Bandages used",
-     "n": 147
+     "n": 150
     },
     {
      "kat": "Consumables",
      "ime": "Bandage used most",
-     "n": 82,
+     "n": 85,
      "opis": "Heavy Runecloth Bandage"
     },
     {
@@ -384,7 +384,7 @@
     {
      "kat": "Consumables",
      "ime": "Beverages consumed",
-     "n": 1286
+     "n": 1306
     },
     {
      "kat": "Consumables",
@@ -424,7 +424,7 @@
     {
      "kat": "Gear",
      "ime": "Epic items acquired",
-     "n": 9
+     "n": 10
     },
     {
      "kat": "Gear",
@@ -624,17 +624,17 @@
     {
      "kat": "Kills",
      "ime": "Total kills",
-     "n": 31237
+     "n": 31395
     },
     {
      "kat": "Kills",
      "ime": "Total kills that grant experience or honor",
-     "n": 23518
+     "n": 23676
     },
     {
      "kat": "Creatures",
      "ime": "Creatures killed",
-     "n": 29948
+     "n": 30106
     },
     {
      "kat": "Creatures",
@@ -702,12 +702,12 @@
     {
      "kat": "Killing Blows",
      "ime": "Total Killing Blows",
-     "n": 12399
+     "n": 12557
     },
     {
      "kat": "Killing Blows",
      "ime": "World Killing Blows",
-     "n": 7966
+     "n": 8124
     },
     {
      "kat": "Killing Blows",
@@ -744,7 +744,7 @@
     {
      "kat": "Deaths",
      "ime": "Total deaths",
-     "n": 416
+     "n": 417
     },
     {
      "kat": "Battlegrounds",
@@ -829,12 +829,12 @@
     {
      "kat": "Quests",
      "ime": "Quests completed",
-     "n": 1035
+     "n": 1033
     },
     {
      "kat": "Quests",
      "ime": "Average quests completed per day",
-     "n": 24.642857142857142
+     "n": 24.023255813953487
     },
     {
      "kat": "Quests",
@@ -914,12 +914,12 @@
     {
      "kat": "Professions",
      "ime": "Leatherworking Patterns learned",
-     "n": 221
+     "n": 223
     },
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 586
+     "n": 590
     },
     {
      "kat": "Travel",
@@ -940,7 +940,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 69
+     "n": 70
     },
     {
      "kat": "Social",
@@ -1002,7 +1002,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg",
-   "azurirano": "2026-12-31T21:45:22Z"
+   "azurirano": "2027-01-01T03:54:16Z"
   },
   "Melee Kitic": {
    "level": 60,
@@ -5205,7 +5205,7 @@
    "azurirano": "2026-12-31T05:16:49Z"
   }
  },
- "provjereno": "2027-01-01T01:50:50Z",
+ "provjereno": "2027-01-01T03:54:16Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 154,
@@ -5220,7 +5220,7 @@
     "rang": 0,
     "slug": "shadowko-titan",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T01:05:06Z",
+    "zadnjiLogin": "2027-01-01T03:08:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/252/11552764-avatar.jpg"
    },
    {
@@ -5264,7 +5264,7 @@
     "rang": 1,
     "slug": "star-smite",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T01:46:24Z",
+    "zadnjiLogin": "2027-01-01T02:50:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/77011687-avatar.jpg"
    },
    {
@@ -5484,7 +5484,7 @@
     "rang": 2,
     "slug": "gangrena-stihija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T11:45:48Z",
+    "zadnjiLogin": "2027-01-01T03:42:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/97/82663521-avatar.jpg"
    },
    {
@@ -5561,7 +5561,7 @@
     "rang": 3,
     "slug": "saman-saulic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T21:07:51Z",
+    "zadnjiLogin": "2027-01-01T02:17:38Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/219/378075-avatar.jpg"
    },
    {
@@ -5638,7 +5638,7 @@
     "rang": 3,
     "slug": "jinu-spiritwalker",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T18:14:17Z",
+    "zadnjiLogin": "2027-01-01T03:40:53Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/24/6633752-avatar.jpg"
    },
    {
@@ -5836,7 +5836,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T23:29:30Z",
+    "zadnjiLogin": "2027-01-01T03:55:45Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -5880,7 +5880,7 @@
     "rang": 3,
     "slug": "lil-dzon",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T21:46:29Z",
+    "zadnjiLogin": "2027-01-01T02:03:02Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/137/13032841-avatar.jpg"
    },
    {
@@ -5924,7 +5924,7 @@
     "rang": 3,
     "slug": "tomatoboss-tomato",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T18:47:25Z",
+    "zadnjiLogin": "2027-01-01T02:41:08Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/241/69348337-avatar.jpg"
    },
    {
@@ -6872,13 +6872,13 @@
    },
    {
     "ime": "Shadowko Druid",
-    "level": 17,
+    "level": 18,
     "klasa": "Druid",
     "rasa": "Tauren",
     "rang": 5,
     "slug": "shadowko-druid",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T01:02:51Z",
+    "zadnjiLogin": "2027-01-01T02:17:06Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/31/196353311-avatar.jpg"
    },
    {
