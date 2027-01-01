@@ -1,5 +1,5 @@
 {
- "azurirano": "2027-01-01T03:54:16Z",
+ "azurirano": "2027-01-01T05:56:40Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -3447,7 +3447,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2026-12-31T20:21:38Z",
+   "zadnjiLogin": "2027-01-01T04:01:28Z",
    "izvor": "Blizzard API",
    "talenti": [
     0,
@@ -3754,7 +3754,7 @@
     {
      "ime": "Argent Dawn",
      "status": "Honored",
-     "vrijednost": 6872,
+     "vrijednost": 6922,
      "max": 12000
     },
     {
@@ -4202,7 +4202,7 @@
     {
      "kat": "Travel",
      "ime": "Flight paths taken",
-     "n": 338
+     "n": 339
     },
     {
      "kat": "Travel",
@@ -4223,7 +4223,7 @@
     {
      "kat": "Travel",
      "ime": "Number of times hearthed",
-     "n": 74
+     "n": 75
     },
     {
      "kat": "Social",
@@ -4286,7 +4286,7 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg",
-   "azurirano": "2026-12-31T21:45:22Z"
+   "azurirano": "2027-01-01T05:56:40Z"
   },
   "Venos Xx": {
    "level": 60,
@@ -5205,7 +5205,7 @@
    "azurirano": "2026-12-31T05:16:49Z"
   }
  },
- "provjereno": "2027-01-01T03:54:16Z",
+ "provjereno": "2027-01-01T05:56:40Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 154,
@@ -5253,7 +5253,7 @@
     "rang": 1,
     "slug": "trajanoff-warr",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T19:12:57Z",
+    "zadnjiLogin": "2027-01-01T05:35:10Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/83/20699731-avatar.jpg"
    },
    {
@@ -5286,7 +5286,7 @@
     "rang": 1,
     "slug": "trajanoff-druid",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T19:37:23Z",
+    "zadnjiLogin": "2027-01-01T05:53:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/228/154023140-avatar.jpg"
    },
    {
@@ -5297,7 +5297,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T18:49:49Z",
+    "zadnjiLogin": "2027-01-01T05:37:30Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5451,7 +5451,7 @@
     "rang": 2,
     "slug": "dzonin-thevein",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-30T23:19:37Z",
+    "zadnjiLogin": "2027-01-01T04:57:41Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/187/18504123-avatar.jpg"
    },
    {
@@ -5495,7 +5495,7 @@
     "rang": 2,
     "slug": "lastunicorn-bro",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T21:43:24Z",
+    "zadnjiLogin": "2027-01-01T05:55:36Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/242/134278130-avatar.jpg"
    },
    {
@@ -5594,7 +5594,7 @@
     "rang": 3,
     "slug": "arsen-deadic",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T20:21:38Z",
+    "zadnjiLogin": "2027-01-01T04:01:28Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/228/3387620-avatar.jpg"
    },
    {
@@ -5836,7 +5836,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T03:55:45Z",
+    "zadnjiLogin": "2027-01-01T04:31:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
