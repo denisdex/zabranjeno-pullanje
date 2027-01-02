@@ -1,5 +1,5 @@
 {
- "azurirano": "2027-01-02T04:28:55Z",
+ "azurirano": "2027-01-02T06:30:56Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -4287,7 +4287,7 @@
    "level": 60,
    "xp": 0,
    "guild": "TITAN FOREVER",
-   "zadnjiLogin": "2027-01-02T00:26:16Z",
+   "zadnjiLogin": "2027-01-02T05:58:51Z",
    "izvor": "Blizzard API",
    "talenti": [
     9,
@@ -5198,10 +5198,10 @@
    },
    "slika": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-main-raw.png",
    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg",
-   "azurirano": "2027-01-02T02:27:11Z"
+   "azurirano": "2027-01-02T06:30:56Z"
   }
  },
- "provjereno": "2027-01-02T04:28:55Z",
+ "provjereno": "2027-01-02T06:30:56Z",
  "guild": {
   "ime": "TITAN FOREVER",
   "clanova": 155,
@@ -5293,7 +5293,7 @@
     "rang": 1,
     "slug": "trajanoff-hunter",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T10:36:20Z",
+    "zadnjiLogin": "2027-01-02T04:37:43Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/229/139092965-avatar.jpg"
    },
    {
@@ -5403,7 +5403,7 @@
     "rang": 2,
     "slug": "rammyrez-darklight",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-02T03:49:01Z",
+    "zadnjiLogin": "2027-01-02T05:38:21Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/24/7622168-avatar.jpg"
    },
    {
@@ -5540,13 +5540,13 @@
    },
    {
     "ime": "Halo Halomage",
-    "level": 20,
+    "level": 21,
     "klasa": "Mage",
     "rasa": "Troll",
     "rang": 2,
     "slug": "halo-halomage",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-02T00:28:49Z",
+    "zadnjiLogin": "2027-01-02T05:47:00Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/202/18759626-avatar.jpg"
    },
    {
@@ -5755,7 +5755,7 @@
     "rang": 3,
     "slug": "venos-xx",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-02T00:26:16Z",
+    "zadnjiLogin": "2027-01-02T05:58:51Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/253/13774333-avatar.jpg"
    },
    {
@@ -5865,7 +5865,7 @@
     "rang": 3,
     "slug": "zla-magija",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T22:17:13Z",
+    "zadnjiLogin": "2027-01-02T06:31:09Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/7/63789063-avatar.jpg"
    },
    {
@@ -6049,7 +6049,7 @@
     "rang": 3,
     "slug": "samo-jako",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-02T00:02:03Z",
+    "zadnjiLogin": "2027-01-02T04:58:14Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/19/12819987-avatar.jpg"
    },
    {
@@ -6258,7 +6258,7 @@
     "rang": 3,
     "slug": "necrox-magic",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T22:15:21Z",
+    "zadnjiLogin": "2027-01-02T06:14:31Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/134/19777926-avatar.jpg"
    },
    {
@@ -6648,13 +6648,13 @@
    },
    {
     "ime": "Mash Ina",
-    "level": 15,
+    "level": 17,
     "klasa": "Warrior",
     "rasa": "Orc",
     "rang": 4,
     "slug": "mash-ina",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-02T03:51:06Z",
+    "zadnjiLogin": "2027-01-02T05:48:40Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/201/73522377-avatar.jpg"
    },
    {
@@ -6764,7 +6764,7 @@
     "rang": 5,
     "slug": "valen-erebus",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T21:55:41Z",
+    "zadnjiLogin": "2027-01-02T05:27:56Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/230/63316198-avatar.jpg"
    },
    {
@@ -6812,6 +6812,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/6/144492294-avatar.jpg"
    },
    {
+    "ime": "Mauzerinho Mauzerinhoo",
+    "level": 26,
+    "klasa": "Hunter",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "mauzerinho-mauzerinhoo",
+    "ilvl": null,
+    "zadnjiLogin": "2027-01-02T04:49:02Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/178790962-avatar.jpg"
+   },
+   {
     "ime": "Mali Milojko",
     "level": 25,
     "klasa": "Warrior",
@@ -6843,17 +6854,6 @@
     "ilvl": null,
     "zadnjiLogin": "2026-12-31T13:39:35Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/66/163253058-avatar.jpg"
-   },
-   {
-    "ime": "Mauzerinho Mauzerinhoo",
-    "level": 25,
-    "klasa": "Hunter",
-    "rasa": "Orc",
-    "rang": 5,
-    "slug": "mauzerinho-mauzerinhoo",
-    "ilvl": null,
-    "zadnjiLogin": "2027-01-01T18:14:17Z",
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/50/178790962-avatar.jpg"
    },
    {
     "ime": "Death Nearyou",
