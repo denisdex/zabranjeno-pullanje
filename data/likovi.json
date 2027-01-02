@@ -1,5 +1,5 @@
 {
- "azurirano": "2027-01-02T06:30:56Z",
+ "azurirano": "2027-01-02T08:32:29Z",
  "likovi": {
   "Saman Saulic": {
    "level": 60,
@@ -5201,10 +5201,10 @@
    "azurirano": "2027-01-02T06:30:56Z"
   }
  },
- "provjereno": "2027-01-02T06:30:56Z",
+ "provjereno": "2027-01-02T08:32:29Z",
  "guild": {
   "ime": "TITAN FOREVER",
-  "clanova": 155,
+  "clanova": 156,
   "osnovan": "2026-11-06T06:55:31Z",
   "ruleset": "Normal",
   "roster": [
@@ -5832,7 +5832,7 @@
     "rang": 3,
     "slug": "elenaria-darkwhisper",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T20:23:36Z",
+    "zadnjiLogin": "2027-01-02T08:05:01Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/213/39878357-avatar.jpg"
    },
    {
@@ -6027,7 +6027,7 @@
     "rang": 3,
     "slug": "saraon-san",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-01T19:32:02Z",
+    "zadnjiLogin": "2027-01-02T07:26:18Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/19216732-avatar.jpg"
    },
    {
@@ -6702,6 +6702,17 @@
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/75/25290827-avatar.jpg"
    },
    {
+    "ime": "Pushim Khurchinu",
+    "level": 60,
+    "klasa": "Warlock",
+    "rasa": "Orc",
+    "rang": 5,
+    "slug": "pushim-khurchinu",
+    "ilvl": null,
+    "zadnjiLogin": "2027-01-02T05:33:52Z",
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/89/21558361-avatar.jpg"
+   },
+   {
     "ime": "Truli Sushi",
     "level": 54,
     "klasa": "Mage",
@@ -6764,7 +6775,7 @@
     "rang": 5,
     "slug": "valen-erebus",
     "ilvl": null,
-    "zadnjiLogin": "2027-01-02T05:27:56Z",
+    "zadnjiLogin": "2027-01-02T07:13:50Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/230/63316198-avatar.jpg"
    },
    {
@@ -6852,7 +6863,7 @@
     "rang": 5,
     "slug": "red-nightt",
     "ilvl": null,
-    "zadnjiLogin": "2026-12-31T13:39:35Z",
+    "zadnjiLogin": "2027-01-02T07:33:37Z",
     "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/66/163253058-avatar.jpg"
    },
    {
